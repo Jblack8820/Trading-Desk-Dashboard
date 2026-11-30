@@ -16,8 +16,8 @@
     "sha256": "1658b42f1982f5fb86fd1e4927243adc513a82dc9283525957600757e7526756",
     "status": "ok"
   },
-  "built_at": "2026-11-30T08:00:02.365020-05:00",
-  "content_hash": "785e23d3e19e849c0221f7ba59dd7c2c0868cf06d548a919a9fa63ba31cd3c3a",
+  "built_at": "2026-11-30T08:15:02.540752-05:00",
+  "content_hash": "e9fa74c0d83e05ddcf13ce1b5103bd8913ead2e097b388a3f5f597ca6519e8f3",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -35,7 +35,7 @@
     },
     "approval_counts": {
       "PAPER_APPROVED": 5,
-      "REJECT": 85
+      "REJECT": 97
     },
     "approval_status": [
       {
@@ -909,6 +909,114 @@
         "live_eligible": false,
         "name": "Bertola down-day 1-day hold, 0.50% stop, SMA200, SPY/QQQ/EWJ/EWG/EWU/EWH",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE29",
+        "live_eligible": false,
+        "name": "QQQ Cutler RSI(3)<10 long, exit next open after first up close, no stop (t10_none_nostop)",
+        "score": 2
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE28",
+        "live_eligible": false,
+        "name": "QQQ RSI(3)<22 + rising EMA100 + <=99% 10d VWAP, exit RSI(3)>55, no stop (r22_d0.01_nostop)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE32",
+        "live_eligible": false,
+        "name": "Valenti open-anchored intraday asymmetry, SPY next-day open-to-close long (SPY_p20, reconstructed formula)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE31",
+        "live_eligible": false,
+        "name": "Third-Friday QQQ inverse: long PSQ open-to-close (f3_PSQlong_none)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE33",
+        "live_eligible": false,
+        "name": "Zarattini noise-area intraday momentum, QQQ 1m long only (lb14_k1.00_s30)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE30",
+        "live_eligible": false,
+        "name": "VWAP rebound after weak day, QQQ 5m long only (d10_b2.5_s0.0)",
+        "score": 2
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE34",
+        "live_eligible": false,
+        "name": "1m SMA(10) mean-reversion scalp, QQQ (n10_b0_s0.00)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-11-30T08:25:00-05:00",
+        "decision": "REJECT",
+        "id": "SE24",
+        "live_eligible": false,
+        "name": "Lunch-window long after morning selloff, QQQ 1m (x150_exit1300)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-11-30T08:25:00-05:00",
+        "decision": "REJECT",
+        "id": "SE23",
+        "live_eligible": false,
+        "name": "Zarattini-Aziz VWAP trend long-only, QQQ 1m (B_b02)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-11-30T08:25:00-05:00",
+        "decision": "REJECT",
+        "id": "SE26",
+        "live_eligible": false,
+        "name": "Intraday RSI(2) QQQ 15m (15m_T10_E1)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-11-30T08:25:00-05:00",
+        "decision": "REJECT",
+        "id": "SE25",
+        "live_eligible": false,
+        "name": "EMA9/EMA20/VWAP pullback QQQ 5m (VWAP_2R_Foff)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-11-30T08:25:00-05:00",
+        "decision": "REJECT",
+        "id": "SE27",
+        "live_eligible": false,
+        "name": "freqtrade ScalpingMARibbon port QQQ 1m (st15_tg30_s1_t30)",
+        "score": 1
       }
     ],
     "as_of": "2026-11-27 15:30:00 ET",
@@ -931,9 +1039,9 @@
       "tested": {
         "Crypto": 79,
         "Options": 27,
-        "Stocks & ETFs": 159
+        "Stocks & ETFs": 171
       },
-      "tested_total": 265
+      "tested_total": 277
     },
     "deterioration": {
       "flagged": [],
@@ -970,12 +1078,12 @@
     ],
     "funnel": [
       {
-        "count": 265,
+        "count": 277,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 90,
+        "count": 102,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1034,7 +1142,7 @@
       },
       {
         "format": "int",
-        "hint": "85 rejected in approved_strategies.json",
+        "hint": "97 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 5
       },
@@ -1165,7 +1273,7 @@
     },
     "min_account": [
       {
-        "count": 201,
+        "count": 213,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5498,6 +5606,10 @@
         "count": 6
       },
       {
+        "batch": "2026-11-30_SE23-27_intraday",
+        "count": 5
+      },
+      {
         "batch": "2026-10-30 (rescored 2026-10-30b)",
         "count": 4
       },
@@ -5507,6 +5619,10 @@
       },
       {
         "batch": "2026-11-26_CX19",
+        "count": 3
+      },
+      {
+        "batch": "2026-11-30_SE30_SE33_SE34",
         "count": 3
       },
       {
@@ -5632,11 +5748,27 @@
       {
         "batch": "2026-11-27_SE22",
         "count": 1
+      },
+      {
+        "batch": "2026-11-30_SE29",
+        "count": 1
+      },
+      {
+        "batch": "2026-11-30_SE28",
+        "count": 1
+      },
+      {
+        "batch": "2026-11-30_SE32",
+        "count": 1
+      },
+      {
+        "batch": "2026-11-30_SE31",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 114,
-      "2": 136,
+      "1": 124,
+      "2": 138,
       "3": 8,
       "4": 2,
       "5": 5
@@ -5923,9 +6055,9 @@
         "status": "ok"
       },
       {
-        "bytes": 66637,
+        "bytes": 76726,
         "path": "approved_strategies.json",
-        "sha256": "cc32a0f9bf22665435c5f71f57b4b05bd9eb50d0a8fb7e0890a68f387d8b5c27",
+        "sha256": "850655e5be4fe4c306e673721d72aa7c71637b0806b06733eb0136cf19eff18d",
         "status": "ok"
       },
       {
@@ -5989,9 +6121,9 @@
         "status": "ok"
       },
       {
-        "bytes": 169043,
+        "bytes": 178446,
         "path": "research/results_table.csv",
-        "sha256": "d5882376af09503cec5b01277114452c596a40fadd528377a4d4f2c3413ee227",
+        "sha256": "61ce19caa8e812c08c8e00933c320f2e4ef34154e01458bc91f7f818304af7ea",
         "status": "ok"
       },
       {
@@ -13483,7 +13615,7 @@
   "snapshot": {
     "approval_counts": {
       "PAPER_APPROVED": 5,
-      "REJECT": 85
+      "REJECT": 97
     },
     "approvals": [
       {
@@ -14205,6 +14337,102 @@
         "id": "SE22",
         "live_eligible": false,
         "name": "Bertola down-day 1-day hold, 0.50% stop, SMA200, SPY/QQQ/EWJ/EWG/EWU/EWH"
+      },
+      {
+        "backtest_score": 2,
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE29",
+        "live_eligible": false,
+        "name": "QQQ Cutler RSI(3)<10 long, exit next open after first up close, no stop (t10_none_nostop)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE28",
+        "live_eligible": false,
+        "name": "QQQ RSI(3)<22 + rising EMA100 + <=99% 10d VWAP, exit RSI(3)>55, no stop (r22_d0.01_nostop)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE32",
+        "live_eligible": false,
+        "name": "Valenti open-anchored intraday asymmetry, SPY next-day open-to-close long (SPY_p20, reconstructed formula)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE31",
+        "live_eligible": false,
+        "name": "Third-Friday QQQ inverse: long PSQ open-to-close (f3_PSQlong_none)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE33",
+        "live_eligible": false,
+        "name": "Zarattini noise-area intraday momentum, QQQ 1m long only (lb14_k1.00_s30)"
+      },
+      {
+        "backtest_score": 2,
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE30",
+        "live_eligible": false,
+        "name": "VWAP rebound after weak day, QQQ 5m long only (d10_b2.5_s0.0)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-11-30T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE34",
+        "live_eligible": false,
+        "name": "1m SMA(10) mean-reversion scalp, QQQ (n10_b0_s0.00)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-11-30T08:25:00-05:00",
+        "decision": "REJECT",
+        "id": "SE24",
+        "live_eligible": false,
+        "name": "Lunch-window long after morning selloff, QQQ 1m (x150_exit1300)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-11-30T08:25:00-05:00",
+        "decision": "REJECT",
+        "id": "SE23",
+        "live_eligible": false,
+        "name": "Zarattini-Aziz VWAP trend long-only, QQQ 1m (B_b02)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-11-30T08:25:00-05:00",
+        "decision": "REJECT",
+        "id": "SE26",
+        "live_eligible": false,
+        "name": "Intraday RSI(2) QQQ 15m (15m_T10_E1)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-11-30T08:25:00-05:00",
+        "decision": "REJECT",
+        "id": "SE25",
+        "live_eligible": false,
+        "name": "EMA9/EMA20/VWAP pullback QQQ 5m (VWAP_2R_Foff)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-11-30T08:25:00-05:00",
+        "decision": "REJECT",
+        "id": "SE27",
+        "live_eligible": false,
+        "name": "freqtrade ScalpingMARibbon port QQQ 1m (st15_tg30_s1_t30)"
       }
     ],
     "calculation_notes": [
