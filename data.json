@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30 09:30:00 ET",
+  "as_of": "2026-11-30 09:35:01 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -16,8 +16,8 @@
     "sha256": "4b923c56314ceb5b8405f48f491401627f1b57ff9d869b835db7419e123ba54b",
     "status": "ok"
   },
-  "built_at": "2026-11-30T09:30:02.182464-05:00",
-  "content_hash": "b3cd56734c976053f017623588c83e6f5653c169df7c0d086f5e00ee608a36e1",
+  "built_at": "2026-11-30T09:35:01.795119-05:00",
+  "content_hash": "395a5ec3b1ac5c337c22a3ac420508cf8a2e62e9e603c686317e8e68392f1073",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -25,9 +25,9 @@
       "cash_usd": 120.0,
       "current_tier": {},
       "deployed_usd": 80.0,
-      "mark_adjusted_equity": 197.8547,
+      "mark_adjusted_equity": 198.0471,
       "max_open_risk": null,
-      "open_unrealized_pnl": -2.1453,
+      "open_unrealized_pnl": -1.9529,
       "recorded_equity": 200.0,
       "recorded_equity_source": "risk_decisions.json account_equity",
       "total_open_risk": 8.0,
@@ -1019,7 +1019,7 @@
         "score": 1
       }
     ],
-    "as_of": "2026-11-30 09:30:00 ET",
+    "as_of": "2026-11-30 09:35:01 ET",
     "as_of_source": "mark PT-SB29-2026-10-30-001",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
@@ -1119,13 +1119,13 @@
         "format": "money",
         "hint": "Recorded equity plus open production-book unrealized P&L from the freshest sourced mark. Not a brokerage stream.",
         "label": "Mark-adjusted equity",
-        "value": 197.8547
+        "value": 198.0471
       },
       {
         "format": "pnl",
         "hint": "Open production paper trades only",
         "label": "Open unrealized P&L",
-        "value": -2.1453
+        "value": -1.9529
       },
       {
         "format": "money",
@@ -1215,9 +1215,9 @@
           "id": "SB29",
           "losses": 0,
           "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
-          "open_mark_as_of": "2026-11-30 09:30:00 ET",
+          "open_mark_as_of": "2026-11-30 09:35:01 ET",
           "open_trades": 1,
-          "open_unrealized_pnl_usd": -2.1453,
+          "open_unrealized_pnl_usd": -1.9529,
           "reachable_by_trade_50": true,
           "realized_pnl_usd": 0,
           "score": 3,
@@ -1315,9 +1315,9 @@
         "executed_at": null,
         "legs": [
           {
-            "change_pct": -3.0903006473331485,
+            "change_pct": -2.6206015607847752,
             "fill_price": 751.545,
-            "last_price": 728.32,
+            "last_price": 731.85,
             "notional_usd": 33.68,
             "price_time": "2026-10-30T14:43:21-04:00 (latest available Yahoo print; feed stale)",
             "shares": 0.044814,
@@ -1326,9 +1326,9 @@
             "weight_pct": 42.1
           },
           {
-            "change_pct": -0.4044117647058803,
+            "change_pct": -0.3590686274509708,
             "fill_price": 81.6,
-            "last_price": 81.27,
+            "last_price": 81.307,
             "notional_usd": 31.76,
             "price_time": "2026-10-30T15:44:57-04:00",
             "shares": 0.389216,
@@ -1337,9 +1337,9 @@
             "weight_pct": 39.7
           },
           {
-            "change_pct": -6.701028024221949,
+            "change_pct": -6.565272496831433,
             "fill_price": 355.05,
-            "last_price": 331.258,
+            "last_price": 331.74,
             "notional_usd": 14.56,
             "price_time": "2026-10-30T15:44:04-04:00",
             "shares": 0.041008,
@@ -1349,12 +1349,12 @@
           }
         ],
         "mark": {
-          "as_of": "2026-11-30 09:30:00 ET",
-          "basket_value_usd": 77.8547,
+          "as_of": "2026-11-30 09:35:01 ET",
+          "basket_value_usd": 78.0471,
           "freshness": "recent",
           "mark_source": "alerts/poll.log",
           "realized_pnl_net_fees_usd": null,
-          "unrealized_pnl_usd": -2.1453
+          "unrealized_pnl_usd": -1.9529
         },
         "mode": "paper",
         "name": null,
@@ -6161,21 +6161,21 @@
         }
       ],
       "mark": {
-        "as_of": "2026-11-30 09:30:00 ET",
-        "basket_value_usd": 77.8547,
+        "as_of": "2026-11-30 09:35:01 ET",
+        "basket_value_usd": 78.0471,
         "leg_prices": {
-          "GLD": 331.258,
-          "SPY": 728.32,
-          "TLT": 81.27
+          "GLD": 331.74,
+          "SPY": 731.85,
+          "TLT": 81.307
         },
-        "mark_as_of": "2026-11-30 09:30:00 ET",
+        "mark_as_of": "2026-11-30 09:35:01 ET",
         "mark_source": "alerts/poll.log",
         "price_source": "alerts poller output",
-        "unrealized_pnl_usd": -2.1453
+        "unrealized_pnl_usd": -1.9529
       },
       "mark_freshness": {
-        "et": "2026-11-30T09:30:00-05:00",
-        "source": "2026-11-30 09:30:00 ET",
+        "et": "2026-11-30T09:35:01-05:00",
+        "source": "2026-11-30 09:35:01 ET",
         "status": "recent"
       },
       "mode": "paper",
@@ -14446,21 +14446,21 @@
           }
         ],
         "mark": {
-          "as_of": "2026-11-30 09:30:00 ET",
-          "basket_value_usd": 77.8547,
+          "as_of": "2026-11-30 09:35:01 ET",
+          "basket_value_usd": 78.0471,
           "leg_prices": {
-            "GLD": 331.258,
-            "SPY": 728.32,
-            "TLT": 81.27
+            "GLD": 331.74,
+            "SPY": 731.85,
+            "TLT": 81.307
           },
-          "mark_as_of": "2026-11-30 09:30:00 ET",
+          "mark_as_of": "2026-11-30 09:35:01 ET",
           "mark_source": "alerts/poll.log",
           "price_source": "alerts poller output",
-          "unrealized_pnl_usd": -2.1453
+          "unrealized_pnl_usd": -1.9529
         },
         "mark_freshness": {
-          "et": "2026-11-30T09:30:00-05:00",
-          "source": "2026-11-30 09:30:00 ET",
+          "et": "2026-11-30T09:35:01-05:00",
+          "source": "2026-11-30 09:35:01 ET",
           "status": "recent"
         },
         "mode": "paper",
