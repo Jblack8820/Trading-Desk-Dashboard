@@ -16,8 +16,8 @@
     "sha256": "4b923c56314ceb5b8405f48f491401627f1b57ff9d869b835db7419e123ba54b",
     "status": "ok"
   },
-  "built_at": "2026-11-30T16:10:03.506133-05:00",
-  "content_hash": "4b9994e5110c42c7bc28b058312b8bf5457e6f2c95cd3106d3e62b5b36f69f35",
+  "built_at": "2026-11-30T16:15:03.647605-05:00",
+  "content_hash": "2fc2b8d7ec68524f8d7b2357b86bf121b5c79b4643ace66a386c4facb5c01381",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -1104,7 +1104,6 @@
       }
     ],
     "issues": [
-      "mark_stale · PT-SB29-2026-10-30-001 · source paper_trades.json",
       "mark_stale · PT-SE01-2026-11-02-001 · source paper_trades.json",
       "mark_missing · PT-SB11-2026-11-18-001 · source paper_trades.json"
     ],
@@ -1373,7 +1372,7 @@
         "time_exits": [
           {
             "action": "month-end rebalance",
-            "date": "2026-11-30",
+            "date": "2026-12-31",
             "time": "16:00"
           }
         ],
@@ -1462,11 +1461,11 @@
         "oos_win": 1.0,
         "paper": {
           "closed_trades": 0,
-          "notes": "Initial month-end allocation Oct 30 2026; next rebalance Nov 30.",
+          "notes": "Initial month-end allocation Oct 30 2026 at $80. Rebalanced Nov 30 2026 official close to inverse-60d-vol weights SPY 28.0 / TLT 49.7 / GLD 22.3 on current equity $78.14 (not topped up; unproven, $80/$8 cap and $72 stop unchanged). Next rebalance Dec 31 2026 close.",
           "open_trades": 1,
-          "realized_pnl_usd": 0,
+          "realized_pnl_usd": -0.2963,
           "trades": 1,
-          "unrealized_pnl_usd": 0.1178,
+          "unrealized_pnl_usd": -1.5685,
           "wins": 0
         },
         "replay_cagr_pct": 2.68,
@@ -6043,15 +6042,15 @@
   "input_fingerprint": {
     "files": [
       {
-        "bytes": 9871,
+        "bytes": 13909,
         "path": "paper_trades.json",
-        "sha256": "97e4504bfea4548c85a48347f8a972b1fbfb4f348e3f420bd61ea09a7782b75b",
+        "sha256": "4e465d3e26a78f247b5bd970a44e4f0c730e9ac04c48b6ceed45fb618fe61f9d",
         "status": "ok"
       },
       {
-        "bytes": 1871,
+        "bytes": 2043,
         "path": "live_positions.json",
-        "sha256": "b01398ff358355db08d1802ff5b36e9efca471add63c29a2276605fcf3a455be",
+        "sha256": "cfb6fbb6dda83bc76e5694abdf6a8bb130751723cd0045a08a160ae6032ff27d",
         "status": "ok"
       },
       {
@@ -6067,9 +6066,9 @@
         "status": "ok"
       },
       {
-        "bytes": 2117,
+        "bytes": 2379,
         "path": "strategy_performance.json",
-        "sha256": "e54e22988bd326cfceb73ec8e9fb25abf9b9d6bb0f8295efc987f850e5518999",
+        "sha256": "e58b8269b546ac184112b9f1e7ddb13c604d47fc4a3d00c0efcfd991b8893bd1",
         "status": "ok"
       },
       {
@@ -6145,9 +6144,9 @@
         "status": "ok"
       },
       {
-        "bytes": 662,
+        "bytes": 811,
         "path": "alerts/alert_levels.json",
-        "sha256": "715255259d5ab3c9cc75d978b1586b88748b2b7527d26ba0141cb857fb36f36d",
+        "sha256": "e0563fad03dcebcc2333f5b1e968991c38206cd5c4b3077952ad5c6e3184f14f",
         "status": "ok"
       }
     ]
@@ -6218,7 +6217,11 @@
         },
         "mark_as_of": "2026-11-30 16:10:00 ET",
         "mark_source": "alerts/poll.log",
+        "price_kind": "official_close",
         "price_source": "alerts poller output",
+        "realized_pnl_usd": -0.2963,
+        "total_pnl_pct": -2.331,
+        "total_pnl_usd": -1.8648,
         "unrealized_pnl_usd": -1.8648
       },
       "mark_freshness": {
@@ -13546,12 +13549,13 @@
   "position_legs_paper_or_unspecified": [
     {
       "avg_price": 751.545,
-      "cost_basis_usd": 33.68,
+      "cost_basis_usd": 22.482,
+      "last_rebalance_at": "2026-11-30T16:00:00-05:00",
       "mode": "paper",
-      "next_action": "Rebalance at Nov 30 2026 month-end close",
+      "next_action": "Rebalance at Dec 31 2026 month-end close",
       "opened_at": "2026-10-30T15:52:52-04:00",
       "setup_id": "SB29-2026-10-30-MONTHEND",
-      "shares": 0.044814,
+      "shares": 0.029914,
       "stop": {
         "level_usd": 72.0,
         "rule": "Close all three SB29 legs if combined basket value at the daily close is <= $72.00 (-10%, = $8 risk)",
@@ -13564,13 +13568,14 @@
       "trade_id": "PT-SB29-2026-10-30-001"
     },
     {
-      "avg_price": 81.6,
-      "cost_basis_usd": 31.76,
+      "avg_price": 81.5835,
+      "cost_basis_usd": 38.8749,
+      "last_rebalance_at": "2026-11-30T16:00:00-05:00",
       "mode": "paper",
-      "next_action": "Rebalance at Nov 30 2026 month-end close",
+      "next_action": "Rebalance at Dec 31 2026 month-end close",
       "opened_at": "2026-10-30T15:52:52-04:00",
       "setup_id": "SB29-2026-10-30-MONTHEND",
-      "shares": 0.389216,
+      "shares": 0.476505,
       "stop": {
         "level_usd": 72.0,
         "rule": "Close all three SB29 legs if combined basket value at the daily close is <= $72.00 (-10%, = $8 risk)",
@@ -13583,13 +13588,14 @@
       "trade_id": "PT-SB29-2026-10-30-001"
     },
     {
-      "avg_price": 355.05,
-      "cost_basis_usd": 14.56,
+      "avg_price": 350.0748,
+      "cost_basis_usd": 18.3471,
+      "last_rebalance_at": "2026-11-30T16:00:00-05:00",
       "mode": "paper",
-      "next_action": "Rebalance at Nov 30 2026 month-end close",
+      "next_action": "Rebalance at Dec 31 2026 month-end close",
       "opened_at": "2026-10-30T15:52:52-04:00",
       "setup_id": "SB29-2026-10-30-MONTHEND",
-      "shares": 0.041008,
+      "shares": 0.052409,
       "stop": {
         "level_usd": 72.0,
         "rule": "Close all three SB29 legs if combined basket value at the daily close is <= $72.00 (-10%, = $8 risk)",
@@ -14447,11 +14453,6 @@
       {
         "issue": "mark_stale",
         "source": "paper_trades.json",
-        "trade_id": "PT-SB29-2026-10-30-001"
-      },
-      {
-        "issue": "mark_stale",
-        "source": "paper_trades.json",
         "trade_id": "PT-SE01-2026-11-02-001"
       },
       {
@@ -14503,7 +14504,11 @@
           },
           "mark_as_of": "2026-11-30 16:10:00 ET",
           "mark_source": "alerts/poll.log",
+          "price_kind": "official_close",
           "price_source": "alerts poller output",
+          "realized_pnl_usd": -0.2963,
+          "total_pnl_pct": -2.331,
+          "total_pnl_usd": -1.8648,
           "unrealized_pnl_usd": -1.8648
         },
         "mark_freshness": {
@@ -14650,17 +14655,18 @@
       "SB29": {
         "closed_trades": 0,
         "initialized_at": "2026-10-30T15:52:52-04:00",
-        "last_marked_at": "2026-11-06T16:00:00-05:00",
+        "last_marked_at": "2026-11-30T16:00:00-05:00",
+        "last_rebalance_at": "2026-11-30T16:00:00-05:00",
         "losses": 0,
         "mode": "paper",
-        "notes": "Initial month-end allocation Oct 30 2026; next rebalance Nov 30.",
+        "notes": "Initial month-end allocation Oct 30 2026 at $80. Rebalanced Nov 30 2026 official close to inverse-60d-vol weights SPY 28.0 / TLT 49.7 / GLD 22.3 on current equity $78.14 (not topped up; unproven, $80/$8 cap and $72 stop unchanged). Next rebalance Dec 31 2026 close.",
         "open_trades": 1,
         "proven": false,
-        "realized_pnl_usd": 0,
+        "realized_pnl_usd": -0.2963,
         "starting_notional_usd": 80,
         "strategy": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
         "trades": 1,
-        "unrealized_pnl_usd": 0.1178,
+        "unrealized_pnl_usd": -1.5685,
         "wins": 0
       },
       "SE01": {
@@ -14690,12 +14696,13 @@
     "positions": [
       {
         "avg_price": 751.545,
-        "cost_basis_usd": 33.68,
+        "cost_basis_usd": 22.482,
+        "last_rebalance_at": "2026-11-30T16:00:00-05:00",
         "mode": "paper",
-        "next_action": "Rebalance at Nov 30 2026 month-end close",
+        "next_action": "Rebalance at Dec 31 2026 month-end close",
         "opened_at": "2026-10-30T15:52:52-04:00",
         "setup_id": "SB29-2026-10-30-MONTHEND",
-        "shares": 0.044814,
+        "shares": 0.029914,
         "stop": {
           "level_usd": 72.0,
           "rule": "Close all three SB29 legs if combined basket value at the daily close is <= $72.00 (-10%, = $8 risk)",
@@ -14708,13 +14715,14 @@
         "trade_id": "PT-SB29-2026-10-30-001"
       },
       {
-        "avg_price": 81.6,
-        "cost_basis_usd": 31.76,
+        "avg_price": 81.5835,
+        "cost_basis_usd": 38.8749,
+        "last_rebalance_at": "2026-11-30T16:00:00-05:00",
         "mode": "paper",
-        "next_action": "Rebalance at Nov 30 2026 month-end close",
+        "next_action": "Rebalance at Dec 31 2026 month-end close",
         "opened_at": "2026-10-30T15:52:52-04:00",
         "setup_id": "SB29-2026-10-30-MONTHEND",
-        "shares": 0.389216,
+        "shares": 0.476505,
         "stop": {
           "level_usd": 72.0,
           "rule": "Close all three SB29 legs if combined basket value at the daily close is <= $72.00 (-10%, = $8 risk)",
@@ -14727,13 +14735,14 @@
         "trade_id": "PT-SB29-2026-10-30-001"
       },
       {
-        "avg_price": 355.05,
-        "cost_basis_usd": 14.56,
+        "avg_price": 350.0748,
+        "cost_basis_usd": 18.3471,
+        "last_rebalance_at": "2026-11-30T16:00:00-05:00",
         "mode": "paper",
-        "next_action": "Rebalance at Nov 30 2026 month-end close",
+        "next_action": "Rebalance at Dec 31 2026 month-end close",
         "opened_at": "2026-10-30T15:52:52-04:00",
         "setup_id": "SB29-2026-10-30-MONTHEND",
-        "shares": 0.041008,
+        "shares": 0.052409,
         "stop": {
           "level_usd": 72.0,
           "rule": "Close all three SB29 legs if combined basket value at the daily close is <= $72.00 (-10%, = $8 risk)",
