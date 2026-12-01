@@ -16,8 +16,8 @@
     "sha256": "4b923c56314ceb5b8405f48f491401627f1b57ff9d869b835db7419e123ba54b",
     "status": "ok"
   },
-  "built_at": "2026-12-01T08:10:05.918916-05:00",
-  "content_hash": "b447cc4b98a7d2a5095ccc48db9fa5f90b3087f6ffeab6ccab31f6556df28ebd",
+  "built_at": "2026-12-01T08:15:05.886281-05:00",
+  "content_hash": "86c4af7edc11fcc12be8b49fdc56eedfe4deb5d5e4aede1ba51e4989ffd3e1bd",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -35,7 +35,7 @@
     },
     "approval_counts": {
       "PAPER_APPROVED": 5,
-      "REJECT": 100
+      "REJECT": 105
     },
     "approval_status": [
       {
@@ -1044,6 +1044,51 @@
         "live_eligible": false,
         "name": "SPY week up >=4% -> buy BTC Sat open, hold 7d (BTC_x4_N1)",
         "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-01T08:15:00-05:00",
+        "decision": "REJECT",
+        "id": "CX22",
+        "live_eligible": false,
+        "name": "BTC 17:00 NY 2h calendar trade",
+        "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-01T08:15:00-05:00",
+        "decision": "REJECT",
+        "id": "CX23",
+        "live_eligible": false,
+        "name": "Turn-of-the-candle crypto",
+        "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-01T08:15:00-05:00",
+        "decision": "REJECT",
+        "id": "CX24",
+        "live_eligible": false,
+        "name": "First-to-last half-hour momentum crypto",
+        "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-01T08:15:00-05:00",
+        "decision": "REJECT",
+        "id": "CX25",
+        "live_eligible": false,
+        "name": "ema_pullback_3x spot, $150 stake",
+        "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-01T08:15:00-05:00",
+        "decision": "REJECT",
+        "id": "CX26",
+        "live_eligible": false,
+        "name": "Taker-buy order-flow crypto",
+        "score": 1
       }
     ],
     "as_of": "2026-11-30 16:10:00 ET",
@@ -1110,7 +1155,7 @@
         "source": "research/results_table.csv"
       },
       {
-        "count": 105,
+        "count": 110,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1168,7 +1213,7 @@
       },
       {
         "format": "int",
-        "hint": "100 rejected in approved_strategies.json",
+        "hint": "105 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 5
       },
@@ -6097,9 +6142,9 @@
         "status": "ok"
       },
       {
-        "bytes": 79400,
+        "bytes": 82789,
         "path": "approved_strategies.json",
-        "sha256": "03e6ae6dbc15ee20de80d3728979c7f4ca303074e655f7448f4897d1ded7ecad",
+        "sha256": "a8572c6c1d7ea649a2adc773f60457bb6ef25461aa2f95fa2594c032e3a22a87",
         "status": "ok"
       },
       {
@@ -13664,7 +13709,7 @@
   "snapshot": {
     "approval_counts": {
       "PAPER_APPROVED": 5,
-      "REJECT": 100
+      "REJECT": 105
     },
     "approvals": [
       {
@@ -14506,6 +14551,46 @@
         "id": "CX27",
         "live_eligible": false,
         "name": "SPY week up >=4% -> buy BTC Sat open, hold 7d (BTC_x4_N1)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-01T08:15:00-05:00",
+        "decision": "REJECT",
+        "id": "CX22",
+        "live_eligible": false,
+        "name": "BTC 17:00 NY 2h calendar trade"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-01T08:15:00-05:00",
+        "decision": "REJECT",
+        "id": "CX23",
+        "live_eligible": false,
+        "name": "Turn-of-the-candle crypto"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-01T08:15:00-05:00",
+        "decision": "REJECT",
+        "id": "CX24",
+        "live_eligible": false,
+        "name": "First-to-last half-hour momentum crypto"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-01T08:15:00-05:00",
+        "decision": "REJECT",
+        "id": "CX25",
+        "live_eligible": false,
+        "name": "ema_pullback_3x spot, $150 stake"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-01T08:15:00-05:00",
+        "decision": "REJECT",
+        "id": "CX26",
+        "live_eligible": false,
+        "name": "Taker-buy order-flow crypto"
       }
     ],
     "calculation_notes": [
