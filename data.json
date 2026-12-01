@@ -16,8 +16,8 @@
     "sha256": "4b923c56314ceb5b8405f48f491401627f1b57ff9d869b835db7419e123ba54b",
     "status": "ok"
   },
-  "built_at": "2026-12-01T07:55:05.964700-05:00",
-  "content_hash": "71f47db6bcdedc913a3703773c18b6787eb4924b5262fa11ea31737420f34da0",
+  "built_at": "2026-12-01T08:05:05.785847-05:00",
+  "content_hash": "5dbafbe568d9cfc572bd93ea996b68259fd0066e49d98486c7fa7aa8b5432153",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -35,7 +35,7 @@
     },
     "approval_counts": {
       "PAPER_APPROVED": 5,
-      "REJECT": 97
+      "REJECT": 100
     },
     "approval_status": [
       {
@@ -1017,6 +1017,33 @@
         "live_eligible": false,
         "name": "freqtrade ScalpingMARibbon port QQQ 1m (st15_tg30_s1_t30)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-01T08:05:00-05:00",
+        "decision": "REJECT",
+        "id": "SE35",
+        "live_eligible": false,
+        "name": "Opening-gap fade SPY+QQQ 50/50 (S: short, $1000+ tier; L: long PSQ+SH, $200 variant)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-01T08:05:00-05:00",
+        "decision": "REJECT",
+        "id": "SE36",
+        "live_eligible": false,
+        "name": "ETF day/night momentum top-k (A overnight close->open; B daytime open->close)",
+        "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-01T08:05:00-05:00",
+        "decision": "REJECT",
+        "id": "CX27",
+        "live_eligible": false,
+        "name": "SPY week up >=4% -> buy BTC Sat open, hold 7d (BTC_x4_N1)",
+        "score": 1
       }
     ],
     "as_of": "2026-11-30 16:10:00 ET",
@@ -1037,11 +1064,11 @@
       "paper_approved_total": 5,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 79,
+        "Crypto": 80,
         "Options": 27,
-        "Stocks & ETFs": 171
+        "Stocks & ETFs": 175
       },
-      "tested_total": 277
+      "tested_total": 282
     },
     "deterioration": {
       "flagged": [],
@@ -1078,12 +1105,12 @@
     ],
     "funnel": [
       {
-        "count": 277,
+        "count": 282,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 102,
+        "count": 105,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1141,7 +1168,7 @@
       },
       {
         "format": "int",
-        "hint": "97 rejected in approved_strategies.json",
+        "hint": "100 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 5
       },
@@ -1272,7 +1299,7 @@
     },
     "min_account": [
       {
-        "count": 213,
+        "count": 217,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -1282,7 +1309,7 @@
         "tier": "500_1000"
       },
       {
-        "count": 16,
+        "count": 17,
         "label": "$1,000+",
         "tier": "1000_plus"
       },
@@ -5589,6 +5616,14 @@
         "count": 2
       },
       {
+        "batch": "2026-12-01_SE35",
+        "count": 2
+      },
+      {
+        "batch": "2026-12-01_SE36",
+        "count": 2
+      },
+      {
         "batch": "2026-10-31e",
         "count": 1
       },
@@ -5715,11 +5750,15 @@
       {
         "batch": "2026-11-30_SE31",
         "count": 1
+      },
+      {
+        "batch": "2026-12-01_CX27",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 124,
-      "2": 138,
+      "1": 128,
+      "2": 139,
       "3": 8,
       "4": 2,
       "5": 5
@@ -6054,9 +6093,9 @@
         "status": "ok"
       },
       {
-        "bytes": 76726,
+        "bytes": 79400,
         "path": "approved_strategies.json",
-        "sha256": "850655e5be4fe4c306e673721d72aa7c71637b0806b06733eb0136cf19eff18d",
+        "sha256": "03e6ae6dbc15ee20de80d3728979c7f4ca303074e655f7448f4897d1ded7ecad",
         "status": "ok"
       },
       {
@@ -6120,9 +6159,9 @@
         "status": "ok"
       },
       {
-        "bytes": 178446,
+        "bytes": 182574,
         "path": "research/results_table.csv",
-        "sha256": "61ce19caa8e812c08c8e00933c320f2e4ef34154e01458bc91f7f818304af7ea",
+        "sha256": "26f9260a18f0f2d09f29f78e251322010dd3ace81fb24469f41e949205e0736a",
         "status": "ok"
       },
       {
@@ -13621,7 +13660,7 @@
   "snapshot": {
     "approval_counts": {
       "PAPER_APPROVED": 5,
-      "REJECT": 97
+      "REJECT": 100
     },
     "approvals": [
       {
@@ -14439,6 +14478,30 @@
         "id": "SE27",
         "live_eligible": false,
         "name": "freqtrade ScalpingMARibbon port QQQ 1m (st15_tg30_s1_t30)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-01T08:05:00-05:00",
+        "decision": "REJECT",
+        "id": "SE35",
+        "live_eligible": false,
+        "name": "Opening-gap fade SPY+QQQ 50/50 (S: short, $1000+ tier; L: long PSQ+SH, $200 variant)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-01T08:05:00-05:00",
+        "decision": "REJECT",
+        "id": "SE36",
+        "live_eligible": false,
+        "name": "ETF day/night momentum top-k (A overnight close->open; B daytime open->close)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-01T08:05:00-05:00",
+        "decision": "REJECT",
+        "id": "CX27",
+        "live_eligible": false,
+        "name": "SPY week up >=4% -> buy BTC Sat open, hold 7d (BTC_x4_N1)"
       }
     ],
     "calculation_notes": [
