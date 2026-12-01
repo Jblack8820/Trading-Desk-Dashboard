@@ -16,8 +16,8 @@
     "sha256": "193ca753b5184f6fe5072cc8264a88f939747f6daee2cb3d2e5840c8c44b1cfd",
     "status": "ok"
   },
-  "built_at": "2026-12-01T08:30:10.376928-05:00",
-  "content_hash": "02eadcd9695e7d8d50a2d0a9464d13c89c16619af33ed0743da842bc388b4360",
+  "built_at": "2026-12-01T09:00:05.573144-05:00",
+  "content_hash": "655464f9a158aa65370a338ef58b554d78e6ce3e481d175d2c4f7d78ff4d80cd",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -34,22 +34,11 @@
       "updated_at": "2026-11-09T13:20:00-05:00"
     },
     "approval_counts": {
-      "PAPER_APPROVED": 5,
+      "PAPER_APPROVED": 4,
+      "PAUSED": 1,
       "REJECT": 105
     },
     "approval_status": [
-      {
-        "category": "Stocks & ETFs",
-        "decided_at": "2026-10-30T14:40:00-04:00",
-        "decision": "PAPER_APPROVED",
-        "id": "SB11",
-        "kind": "info",
-        "live_eligible": false,
-        "name": "TJR NY-open liquidity sweep + 5m BOS reversal with ES/NQ SMT gate",
-        "reason": "",
-        "score": 3,
-        "status": "ON WATCH"
-      },
       {
         "category": "Crypto",
         "decided_at": "2026-10-30T14:40:00-04:00",
@@ -192,8 +181,8 @@
       },
       {
         "category": "Stocks & ETFs",
-        "decided_at": "2026-10-30T14:40:00-04:00",
-        "decision": "PAPER_APPROVED",
+        "decided_at": "2026-12-01T09:00:00-05:00",
+        "decision": "PAUSED",
         "id": "SB11",
         "live_eligible": false,
         "name": "TJR NY-open liquidity sweep + 5m BOS reversal with ES/NQ SMT gate",
@@ -1097,16 +1086,16 @@
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
       "note": "Values come from desk files and the alerts poller marks (newest timestamp wins). This is not a brokerage stream. Intraday market color is quoted only from desk files and is not updated after those files.",
-      "summary": "Paper-only desk · 1 open production paper trade · 0 live real-order legs · 5 paper-approved strategies.",
+      "summary": "Paper-only desk · 1 open production paper trade · 0 live real-order legs · 4 paper-approved strategies.",
       "title": "Trading Desk Dashboard"
     },
     "categories": {
       "paper_approved": {
         "Crypto": 2,
         "Options": 0,
-        "Stocks & ETFs": 3
+        "Stocks & ETFs": 2
       },
-      "paper_approved_total": 5,
+      "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
         "Crypto": 85,
@@ -1160,7 +1149,7 @@
         "source": "approved_strategies.json"
       },
       {
-        "count": 5,
+        "count": 4,
         "label": "Paper approved",
         "source": "approved_strategies.json"
       },
@@ -1215,7 +1204,7 @@
         "format": "int",
         "hint": "105 rejected in approved_strategies.json",
         "label": "Paper approved",
-        "value": 5
+        "value": 4
       },
       {
         "format": "int",
@@ -1238,26 +1227,6 @@
         "win_rate": 0.8
       },
       "rows": [
-        {
-          "closed_trades": 1,
-          "closed_trades_auto_logger": 0,
-          "closed_trades_trade_manager": 1,
-          "gate_met": false,
-          "id": "SB11",
-          "losses": 1,
-          "name": "TJR NY-open liquidity sweep + 5m BOS reversal with ES/NQ SMT gate",
-          "open_trades": 0,
-          "open_unrealized_pnl_usd": null,
-          "reachable_by_trade_50": true,
-          "realized_pnl_usd": -0.4671,
-          "score": 3,
-          "score_ok": false,
-          "status": "needs score 5 + 49 more trades, 40 more wins",
-          "trades_to_50": 49,
-          "win_rate": 0.0,
-          "wins": 0,
-          "wins_needed_for_80pct": 40
-        },
         {
           "closed_trades": 0,
           "closed_trades_auto_logger": 0,
@@ -1483,29 +1452,6 @@
         "replay_end_equity": null,
         "replay_max_drawdown_pct": null,
         "score": 5
-      },
-      {
-        "decision": "PAPER_APPROVED",
-        "has_open_desk_trade": false,
-        "id": "SB11",
-        "name": "TJR NY-open liquidity sweep + 5m BOS reversal with ES/NQ SMT gate",
-        "oos_cagr": 0.17693202203635727,
-        "oos_maxdd": -0.0009311042006485692,
-        "oos_sharpe": 3.612888986017903,
-        "oos_win": 0.5,
-        "paper": {
-          "closed_trades": 1,
-          "notes": "First paper trade PT-SB11-2026-11-18-001 closed 2026-11-18 11:20 ET on NQ=F alt-stop for -0.681R / -$0.4671. QQQ cash stop 652.15 and 2R target 663.89 were not traded.",
-          "open_trades": 0,
-          "realized_pnl_usd": -0.4671,
-          "trades": 1,
-          "unrealized_pnl_usd": 0.0,
-          "wins": 0
-        },
-        "replay_cagr_pct": null,
-        "replay_end_equity": 199.05,
-        "replay_max_drawdown_pct": -1.54,
-        "score": 3
       },
       {
         "decision": "PAPER_APPROVED",
@@ -6142,9 +6088,9 @@
         "status": "ok"
       },
       {
-        "bytes": 82789,
+        "bytes": 83566,
         "path": "approved_strategies.json",
-        "sha256": "a8572c6c1d7ea649a2adc773f60457bb6ef25461aa2f95fa2594c032e3a22a87",
+        "sha256": "4e28f2b455604544fa41ac4826e43ca25656003fe54f174e5ea04eefabd96010",
         "status": "ok"
       },
       {
@@ -13708,7 +13654,8 @@
   "schema_version": 2,
   "snapshot": {
     "approval_counts": {
-      "PAPER_APPROVED": 5,
+      "PAPER_APPROVED": 4,
+      "PAUSED": 1,
       "REJECT": 105
     },
     "approvals": [
@@ -13794,8 +13741,8 @@
       },
       {
         "backtest_score": 3,
-        "decided_at": "2026-10-30T14:40:00-04:00",
-        "decision": "PAPER_APPROVED",
+        "decided_at": "2026-12-01T09:00:00-05:00",
+        "decision": "PAUSED",
         "id": "SB11",
         "live_eligible": false,
         "name": "TJR NY-open liquidity sweep + 5m BOS reversal with ES/NQ SMT gate"
