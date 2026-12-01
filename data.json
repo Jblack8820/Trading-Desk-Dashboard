@@ -16,8 +16,8 @@
     "sha256": "4b923c56314ceb5b8405f48f491401627f1b57ff9d869b835db7419e123ba54b",
     "status": "ok"
   },
-  "built_at": "2026-12-01T08:05:05.785847-05:00",
-  "content_hash": "5dbafbe568d9cfc572bd93ea996b68259fd0066e49d98486c7fa7aa8b5432153",
+  "built_at": "2026-12-01T08:10:05.918916-05:00",
+  "content_hash": "b447cc4b98a7d2a5095ccc48db9fa5f90b3087f6ffeab6ccab31f6556df28ebd",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -1064,11 +1064,11 @@
       "paper_approved_total": 5,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 80,
+        "Crypto": 85,
         "Options": 27,
         "Stocks & ETFs": 175
       },
-      "tested_total": 282
+      "tested_total": 287
     },
     "deterioration": {
       "flagged": [],
@@ -1105,7 +1105,7 @@
     ],
     "funnel": [
       {
-        "count": 282,
+        "count": 287,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
@@ -1299,7 +1299,7 @@
     },
     "min_account": [
       {
-        "count": 217,
+        "count": 222,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5588,6 +5588,10 @@
         "count": 5
       },
       {
+        "batch": "2026-12-01_CX22-26",
+        "count": 5
+      },
+      {
         "batch": "2026-10-30 (rescored 2026-10-30b)",
         "count": 4
       },
@@ -5757,7 +5761,7 @@
       }
     ],
     "score_counts": {
-      "1": 128,
+      "1": 133,
       "2": 139,
       "3": 8,
       "4": 2,
@@ -6159,9 +6163,9 @@
         "status": "ok"
       },
       {
-        "bytes": 182574,
+        "bytes": 187143,
         "path": "research/results_table.csv",
-        "sha256": "26f9260a18f0f2d09f29f78e251322010dd3ace81fb24469f41e949205e0736a",
+        "sha256": "e24e70027bdea19661518a10f405da5e50a75a0347afef1604f7e9f23b7d880e",
         "status": "ok"
       },
       {
