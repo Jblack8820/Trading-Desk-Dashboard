@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02 10:38:24 ET",
+  "as_of": "2026-12-02 10:40:00 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -16,8 +16,8 @@
     "sha256": "175ac2f02758ea76be6147a7a4aef98fb2053811422793dcd7d5ec309d506a62",
     "status": "ok"
   },
-  "built_at": "2026-12-02T10:39:07.427847-05:00",
-  "content_hash": "148c1068fadc7cdb587e2850a64330f19bf5e370c9070c965445781cb6735996",
+  "built_at": "2026-12-02T10:40:05.332150-05:00",
+  "content_hash": "b8bb755d0ac40beba03e9638b2d0ed3c35daa2bf72a15ba28abeff1312b1d3e7",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -25,9 +25,9 @@
       "cash_usd": 120.0,
       "current_tier": {},
       "deployed_usd": 80.0,
-      "mark_adjusted_equity": 197.6113,
+      "mark_adjusted_equity": 197.6261,
       "max_open_risk": null,
-      "open_unrealized_pnl": -2.3887,
+      "open_unrealized_pnl": -2.3739,
       "recorded_equity": 200.0,
       "recorded_equity_source": "risk_decisions.json account_equity",
       "total_open_risk": 8.0,
@@ -1116,8 +1116,8 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-02 10:38:24 ET",
-    "as_of_source": "watch_levels.json generated_at",
+    "as_of": "2026-12-02 10:40:00 ET",
+    "as_of_source": "mark PT-SB29-2026-10-30-001",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
@@ -1216,13 +1216,13 @@
         "format": "money",
         "hint": "Recorded equity plus open production-book unrealized P&L from the freshest sourced mark. Not a brokerage stream.",
         "label": "Mark-adjusted equity",
-        "value": 197.6113
+        "value": 197.6261
       },
       {
         "format": "pnl",
         "hint": "Open production paper trades only",
         "label": "Open unrealized P&L",
-        "value": -2.3887
+        "value": -2.3739
       },
       {
         "format": "money",
@@ -1292,9 +1292,9 @@
           "id": "SB29",
           "losses": 0,
           "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
-          "open_mark_as_of": "2026-12-02 10:30:55 ET",
+          "open_mark_as_of": "2026-12-02 10:40:00 ET",
           "open_trades": 1,
-          "open_unrealized_pnl_usd": -2.3887,
+          "open_unrealized_pnl_usd": -2.3739,
           "reachable_by_trade_50": true,
           "realized_pnl_usd": 0,
           "score": 3,
@@ -1392,9 +1392,9 @@
         "executed_at": null,
         "legs": [
           {
-            "change_pct": -1.8674863115315743,
+            "change_pct": -1.886247663147241,
             "fill_price": 751.545,
-            "last_price": 737.51,
+            "last_price": 737.369,
             "notional_usd": 33.68,
             "price_time": "2026-10-30T14:43:21-04:00 (latest available Yahoo print; feed stale)",
             "shares": 0.044814,
@@ -1403,9 +1403,9 @@
             "weight_pct": 42.1
           },
           {
-            "change_pct": -2.064950980392142,
+            "change_pct": -2.0833333333333197,
             "fill_price": 81.6,
-            "last_price": 79.915,
+            "last_price": 79.9,
             "notional_usd": 31.76,
             "price_time": "2026-10-30T15:44:57-04:00",
             "shares": 0.389216,
@@ -1414,9 +1414,9 @@
             "weight_pct": 39.7
           },
           {
-            "change_pct": -6.117448246725821,
+            "change_pct": -5.976623010843551,
             "fill_price": 355.05,
-            "last_price": 333.33,
+            "last_price": 333.83,
             "notional_usd": 14.56,
             "price_time": "2026-10-30T15:44:04-04:00",
             "shares": 0.041008,
@@ -1426,12 +1426,12 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-02 10:30:55 ET",
-          "basket_value_usd": 77.6113,
+          "as_of": "2026-12-02 10:40:00 ET",
+          "basket_value_usd": 77.6261,
           "freshness": "recent",
           "mark_source": "alerts/poll.log",
           "realized_pnl_net_fees_usd": null,
-          "unrealized_pnl_usd": -2.3887
+          "unrealized_pnl_usd": -2.3739
         },
         "mode": "paper",
         "name": null,
@@ -6232,25 +6232,25 @@
         }
       ],
       "mark": {
-        "as_of": "2026-12-02 10:30:55 ET",
-        "basket_value_usd": 77.6113,
+        "as_of": "2026-12-02 10:40:00 ET",
+        "basket_value_usd": 77.6261,
         "leg_prices": {
-          "GLD": 333.33,
-          "SPY": 737.51,
-          "TLT": 79.915
+          "GLD": 333.83,
+          "SPY": 737.369,
+          "TLT": 79.9
         },
-        "mark_as_of": "2026-12-02 10:30:55 ET",
+        "mark_as_of": "2026-12-02 10:40:00 ET",
         "mark_source": "alerts/poll.log",
         "price_kind": "official_close",
         "price_source": "alerts poller output",
         "realized_pnl_usd": -0.2963,
         "total_pnl_pct": -2.331,
         "total_pnl_usd": -1.8648,
-        "unrealized_pnl_usd": -2.3887
+        "unrealized_pnl_usd": -2.3739
       },
       "mark_freshness": {
-        "et": "2026-12-02T10:30:55-05:00",
-        "source": "2026-12-02 10:30:55 ET",
+        "et": "2026-12-02T10:40:00-05:00",
+        "source": "2026-12-02 10:40:00 ET",
         "status": "recent"
       },
       "mode": "paper",
@@ -14621,25 +14621,25 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-02 10:30:55 ET",
-          "basket_value_usd": 77.6113,
+          "as_of": "2026-12-02 10:40:00 ET",
+          "basket_value_usd": 77.6261,
           "leg_prices": {
-            "GLD": 333.33,
-            "SPY": 737.51,
-            "TLT": 79.915
+            "GLD": 333.83,
+            "SPY": 737.369,
+            "TLT": 79.9
           },
-          "mark_as_of": "2026-12-02 10:30:55 ET",
+          "mark_as_of": "2026-12-02 10:40:00 ET",
           "mark_source": "alerts/poll.log",
           "price_kind": "official_close",
           "price_source": "alerts poller output",
           "realized_pnl_usd": -0.2963,
           "total_pnl_pct": -2.331,
           "total_pnl_usd": -1.8648,
-          "unrealized_pnl_usd": -2.3887
+          "unrealized_pnl_usd": -2.3739
         },
         "mark_freshness": {
-          "et": "2026-12-02T10:30:55-05:00",
-          "source": "2026-12-02 10:30:55 ET",
+          "et": "2026-12-02T10:40:00-05:00",
+          "source": "2026-12-02 10:40:00 ET",
           "status": "recent"
         },
         "mode": "paper",
