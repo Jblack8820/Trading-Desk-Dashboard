@@ -16,8 +16,8 @@
     "sha256": "193ca753b5184f6fe5072cc8264a88f939747f6daee2cb3d2e5840c8c44b1cfd",
     "status": "ok"
   },
-  "built_at": "2026-12-02T08:00:02.412628-05:00",
-  "content_hash": "275821b5e48eacd5d9ba4d926275888832bcb44910b1ec90172dd298fe739434",
+  "built_at": "2026-12-02T08:10:05.689126-05:00",
+  "content_hash": "b3524f26b983d55931684fde237c20991b506727c81e5ad77eb56b0334cb0a91",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 105
+      "REJECT": 106
     },
     "approval_status": [
       {
@@ -1078,6 +1078,15 @@
         "live_eligible": false,
         "name": "Taker-buy order-flow crypto",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-02T08:07:00-05:00",
+        "decision": "REJECT",
+        "id": "SE40",
+        "live_eligible": false,
+        "name": "Sector ETF overnight-gap reversal (most-negative ETF, buy open, exit close)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-01 15:30:01 ET",
@@ -1100,9 +1109,9 @@
       "tested": {
         "Crypto": 85,
         "Options": 27,
-        "Stocks & ETFs": 175
+        "Stocks & ETFs": 176
       },
-      "tested_total": 287
+      "tested_total": 288
     },
     "deterioration": {
       "flagged": [],
@@ -1139,12 +1148,12 @@
     ],
     "funnel": [
       {
-        "count": 287,
+        "count": 288,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 110,
+        "count": 111,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1203,7 +1212,7 @@
       },
       {
         "format": "int",
-        "hint": "105 rejected in approved_strategies.json",
+        "hint": "106 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1314,7 +1323,7 @@
     },
     "min_account": [
       {
-        "count": 222,
+        "count": 223,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5750,10 +5759,14 @@
       {
         "batch": "2026-12-01_CX27",
         "count": 1
+      },
+      {
+        "batch": "2026-12-02_SE37-SE40",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 133,
+      "1": 134,
       "2": 139,
       "3": 8,
       "4": 2,
@@ -6034,9 +6047,9 @@
         "status": "ok"
       },
       {
-        "bytes": 83566,
+        "bytes": 84568,
         "path": "approved_strategies.json",
-        "sha256": "4e28f2b455604544fa41ac4826e43ca25656003fe54f174e5ea04eefabd96010",
+        "sha256": "36f33a95acc982f2b125210adc699d99cf3077235dc0e9e80e81c2398165216d",
         "status": "ok"
       },
       {
@@ -6100,9 +6113,9 @@
         "status": "ok"
       },
       {
-        "bytes": 187143,
+        "bytes": 187979,
         "path": "research/results_table.csv",
-        "sha256": "e24e70027bdea19661518a10f405da5e50a75a0347afef1604f7e9f23b7d880e",
+        "sha256": "f5c9b079f2bc4361afbd3a7fc6fa51df731b169cb2b3c7daf31baa8cc16fb2b8",
         "status": "ok"
       },
       {
@@ -13602,7 +13615,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 105
+      "REJECT": 106
     },
     "approvals": [
       {
@@ -14484,6 +14497,14 @@
         "id": "CX26",
         "live_eligible": false,
         "name": "Taker-buy order-flow crypto"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-02T08:07:00-05:00",
+        "decision": "REJECT",
+        "id": "SE40",
+        "live_eligible": false,
+        "name": "Sector ETF overnight-gap reversal (most-negative ETF, buy open, exit close)"
       }
     ],
     "calculation_notes": [
