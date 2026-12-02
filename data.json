@@ -11,13 +11,13 @@
     "TRADE_MANAGER"
   ],
   "briefing_head": {
-    "head": "# Morning Briefing — Tue Dec 1, 2026 (first trading day of Dec)\nWritten ~8:30 AM ET by BRIEFING. Live ES/NQ/VIX/BTC/ETH/CL/GC come from the Yahoo chart, fetched directly (delayed ~10 min; ES/NQ ~8:09 AM ET). Mon Nov 30 RTH bars and the month-end figures come from the prefetch cache (built 8:15 AM ET; status live, no errors; RTH session 2026-11-30 9:30–16:00 ET).\n\n## ES/NQ bias, levels, overnight\n- **Bias: cautiously bullish, NQ ≥ ES.** Chips are being dip-bought after a ~10% XLK drawdown in Nov, the third straight losing month (Yahoo Finance, AP). NVDA is higher ahead of Huang's closed-door House hearing today; the public hearing is Thu (Yahoo Finance). ES is ~+0.5% and NQ ~+0.7% vs settle. VIX is 20.68 (prev 21.96). Longs are favored above Mon's RTH high. A loss of the ON low negates.\n- ES: last 7388.0 | ON H/L 7408.0 / 7342.25 (6 PM–8:09 AM) | Mon RTH O/H/L/C 7346.0 / 7383.75 / 7314.5 / 7346.5 | prev settle-ref 7351.0\n- NQ: last 27274.75 | ON H/L 27421.75 / 27036.75 | Mon RTH O/H/L/C 26996.75 / 27239.5 / 26892.75 / 27082.25 | prev settle-ref 27100.5\n- Other: the 10y is 4.97% (+4bp, CNBC 3:56 AM). WTI is 84.32 (ON 82.70–84.40). Gold futures are 3692.9 (ON 3650–3704). Markets are pricing Fed hikes (ING via CNBC: 42bp by Jan).\n\n## Prior-day recap (Mon Nov 30, month-end)\nES held a 69-point RTH range and closed at 7346.5, near its open. NQ closed at 27082.25 (range 347). Official closes: SPY 731.66, TLT 81.51, GLD 332.17 (desk mark). November closed with QQQ at $658.15, **below** its 10-month SMA (see regime).\n\n## Desk activity\n- No fills. SB29 was rebalanced at the Nov 30 close (paper) to SPY 28.0 / TLT 49.7 / GLD 22.3 on equity of $78.14. The next rebalance is the Dec 31 close.\n- approved_strategies.json was updated 08:02–08:10 today (CX22–27, SE35–36 batches, per backups). Verdict details were not re-tallied.\n- **Month-end regime flipped:** QQQ is BELOW its 10-month SMA (-3.5%) and breadth is 4/22, down from ABOVE, +1.8%, 8/22 in Oct. RISK_MANAGER should note this.",
+    "head": "# Morning Briefing — Wed Dec 2, 2026\nWritten ~8:25 AM ET by BRIEFING. Live ES/NQ/VIX/CL/GC/BTC/ETH come straight from the Yahoo chart, which is delayed ~10 min. ES/NQ/CL/GC are as of ~8:04 AM ET, VIX 7:59, crypto 8:14. ON = 6 PM–8:04 AM ET. Tue Dec 1 RTH bars and ETF closes come from the prefetch cache, built 8:10 AM ET with status live, no errors and completed bars.\n\n## ES/NQ bias, levels, overnight\n- **Bias: mixed, ES neutral, NQ weak.** NQ is -0.7% vs settle 27563.25 and ES is -0.03% (settle 7415.25). Lawmakers accused Huang of \"willful blindness\" over chips diverted to China, and NVDA is down ~2.5% premarket (Investing.com 6:31 AM, Barron's). MRVL is -4–7% after hours on Lumentum deal worries despite a beat (MarketWatch, Investing.com), and MDB is weak (Investing.com). ES is holding near its high, so rotation out of tech is likely. Fade NQ rallies below the ON midpoint, ~27390. A reclaim of 27544 negates.\n- ES: last 7413.5 | ON H/L 7423.75 / 7380.5 | Tue RTH O/H/L/C 7381.0 / 7428.25 / 7359.25 / 7418.0 | settle-ref 7415.25\n- NQ: last 27376.0 | ON H/L 27544.25 / 27233.75 | Tue RTH O/H/L/C 27218.25 / 27613.25 / 27140.5 / 27571.75 | settle-ref 27563.25\n- VIX 19.30 (prev 19.26). WTI 87.43 (ON 86.03–87.99, +1.2%). Gold futures 3660.3 (ON 3594.8–3668.2). The 10y yield fetch failed, so it is UNVERIFIED today.\n\n## Prior-day recap (Tue Dec 1)\nIt was a strong rebound day. ES held a 69-pt RTH range and closed at 7418, near the high. NQ ran 473 pts and closed at 27571.75, its highest settle since mid-Nov (X news). Cache closes: SPY 739.05 (+0.8%), TLT 79.88 (-2.0%, yields up), GLD 330.62 (-0.5%). VIX fell from 21.96 to 19.26. An X news summary puts ISM Mfg at 55.4 (consensus 55.0). That figure is UNVERIFIED against the primary source.\n\n## Desk activity\n- No fills, and paper_trades.json is unchanged since Nov 30. approved_strategies.json was updated at 08:13 today. Verdicts were not re-tallied.\n- Month-end regime is unchanged (Nov): QQQ is BELOW its 10-mo SMA (-3.5%) and breadth is 4/22.\n",
     "path": "desk/daily_briefing.md",
-    "sha256": "193ca753b5184f6fe5072cc8264a88f939747f6daee2cb3d2e5840c8c44b1cfd",
+    "sha256": "175ac2f02758ea76be6147a7a4aef98fb2053811422793dcd7d5ec309d506a62",
     "status": "ok"
   },
-  "built_at": "2026-12-02T08:10:05.689126-05:00",
-  "content_hash": "b3524f26b983d55931684fde237c20991b506727c81e5ad77eb56b0334cb0a91",
+  "built_at": "2026-12-02T08:22:33.406249-05:00",
+  "content_hash": "a537bfb7b5dc5c6694070544dc35728ad8ac368ee8e7708e2aaf7944e9374da6",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 106
+      "REJECT": 109
     },
     "approval_status": [
       {
@@ -1087,6 +1087,33 @@
         "live_eligible": false,
         "name": "Sector ETF overnight-gap reversal (most-negative ETF, buy open, exit close)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-02T08:14:00-05:00",
+        "decision": "REJECT",
+        "id": "SE37",
+        "live_eligible": false,
+        "name": "QQQ prior-day last-hour low reversal (buy open, exit 11:30 ET; L long-only, S long+short)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-02T08:14:00-05:00",
+        "decision": "REJECT",
+        "id": "SE38",
+        "live_eligible": false,
+        "name": "QQQ gap-down rebound after RSI(5)>70 (A exit 60 min, B exit close)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-02T08:14:00-05:00",
+        "decision": "REJECT",
+        "id": "SE39",
+        "live_eligible": false,
+        "name": "QQQ afternoon momentum reconstruction (buy 13:20, exit 15:59)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-01 15:30:01 ET",
@@ -1109,9 +1136,9 @@
       "tested": {
         "Crypto": 85,
         "Options": 27,
-        "Stocks & ETFs": 176
+        "Stocks & ETFs": 181
       },
-      "tested_total": 288
+      "tested_total": 293
     },
     "deterioration": {
       "flagged": [],
@@ -1131,7 +1158,7 @@
         "source": "watch_levels.json"
       },
       {
-        "as_of": "Tue Dec 1, 2026 ~8:30 AM ET. Live prices: Yahoo chart (delayed ~10 min, ~8:09 AM ET). For SETUP_FINDER.",
+        "as_of": null,
         "label": "Daily regime",
         "source": "daily_regime.md"
       },
@@ -1148,12 +1175,12 @@
     ],
     "funnel": [
       {
-        "count": 288,
+        "count": 293,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 111,
+        "count": 114,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1212,7 +1239,7 @@
       },
       {
         "format": "int",
-        "hint": "106 rejected in approved_strategies.json",
+        "hint": "109 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1323,7 +1350,7 @@
     },
     "min_account": [
       {
-        "count": 223,
+        "count": 227,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -1333,7 +1360,7 @@
         "tier": "500_1000"
       },
       {
-        "count": 17,
+        "count": 18,
         "label": "$1,000+",
         "tier": "1000_plus"
       },
@@ -5219,7 +5246,7 @@
       }
     ],
     "regime": {
-      "briefing_head": "# Morning Briefing — Tue Dec 1, 2026 (first trading day of Dec)\nWritten ~8:30 AM ET by BRIEFING. Live ES/NQ/VIX/BTC/ETH/CL/GC come from the Yahoo chart, fetched directly (delayed ~10 min; ES/NQ ~8:09 AM ET). Mon Nov 30 RTH bars and the month-end figures come from the prefetch cache (built 8:15 AM ET; status live, no errors; RTH session 2026-11-30 9:30–16:00 ET).\n\n## ES/NQ bias, levels, overnight\n- **Bias: cautiously bullish, NQ ≥ ES.** Chips are being dip-bought after a ~10% XLK drawdown in Nov, the third straight losing month (Yahoo Finance, AP). NVDA is higher ahead of Huang's closed-door House hearing today; the public hearing is Thu (Yahoo Finance). ES is ~+0.5% and NQ ~+0.7% vs settle. VIX is 20.68 (prev 21.96). Longs are favored above Mon's RTH high. A loss of the ON low negates.\n- ES: last 7388.0 | ON H/L 7408.0 / 7342.25 (6 PM–8:09 AM) | Mon RTH O/H/L/C 7346.0 / 7383.75 / 7314.5 / 7346.5 | prev settle-ref 7351.0\n- NQ: last 27274.75 | ON H/L 27421.75 / 27036.75 | Mon RTH O/H/L/C 26996.75 / 27239.5 / 26892.75 / 27082.25 | prev settle-ref 27100.5\n- Other: the 10y is 4.97% (+4bp, CNBC 3:56 AM). WTI is 84.32 (ON 82.70–84.40). Gold futures are 3692.9 (ON 3650–3704). Markets are pricing Fed hikes (ING via CNBC: 42bp by Jan).\n\n## Prior-day recap (Mon Nov 30, month-end)\nES held a 69-point RTH range and closed at 7346.5, near its open. NQ closed at 27082.25 (range 347). Official closes: SPY 731.66, TLT 81.51, GLD 332.17 (desk mark). November closed with QQQ at $658.15, **below** its 10-month SMA (see regime).\n\n## Desk activity\n- No fills. SB29 was rebalanced at the Nov 30 close (paper) to SPY 28.0 / TLT 49.7 / GLD 22.3 on equity of $78.14. The next rebalance is the Dec 31 close.\n- approved_strategies.json was updated 08:02–08:10 today (CX22–27, SE35–36 batches, per backups). Verdict details were not re-tallied.\n- **Month-end regime flipped:** QQQ is BELOW its 10-month SMA (-3.5%) and breadth is 4/22, down from ABOVE, +1.8%, 8/22 in Oct. RISK_MANAGER should note this.\n\n## Strategy recap\n| Strategy | Trades | W/L | Win rate | P&L | Flag |\n|---|---|---|---|---|---|\n| SB29 risk-premia (paper) | 1 open | 0/0 | n/a | -$1.86 (-2.3%); basket $78.14 | **Watch:** $6.14 above the $72 stop |\n| SB11 NY-open sweep (paper) | 1 closed | 0/1 | 0% | -$0.47 (-0.68R) | No pause flag (n=1) |\n| SE01 (tester only, closed) | 1 | 1/0 | 100% | +$3.51 | Not desk-approved |\n",
+      "briefing_head": "# Morning Briefing — Wed Dec 2, 2026\nWritten ~8:25 AM ET by BRIEFING. Live ES/NQ/VIX/CL/GC/BTC/ETH come straight from the Yahoo chart, which is delayed ~10 min. ES/NQ/CL/GC are as of ~8:04 AM ET, VIX 7:59, crypto 8:14. ON = 6 PM–8:04 AM ET. Tue Dec 1 RTH bars and ETF closes come from the prefetch cache, built 8:10 AM ET with status live, no errors and completed bars.\n\n## ES/NQ bias, levels, overnight\n- **Bias: mixed, ES neutral, NQ weak.** NQ is -0.7% vs settle 27563.25 and ES is -0.03% (settle 7415.25). Lawmakers accused Huang of \"willful blindness\" over chips diverted to China, and NVDA is down ~2.5% premarket (Investing.com 6:31 AM, Barron's). MRVL is -4–7% after hours on Lumentum deal worries despite a beat (MarketWatch, Investing.com), and MDB is weak (Investing.com). ES is holding near its high, so rotation out of tech is likely. Fade NQ rallies below the ON midpoint, ~27390. A reclaim of 27544 negates.\n- ES: last 7413.5 | ON H/L 7423.75 / 7380.5 | Tue RTH O/H/L/C 7381.0 / 7428.25 / 7359.25 / 7418.0 | settle-ref 7415.25\n- NQ: last 27376.0 | ON H/L 27544.25 / 27233.75 | Tue RTH O/H/L/C 27218.25 / 27613.25 / 27140.5 / 27571.75 | settle-ref 27563.25\n- VIX 19.30 (prev 19.26). WTI 87.43 (ON 86.03–87.99, +1.2%). Gold futures 3660.3 (ON 3594.8–3668.2). The 10y yield fetch failed, so it is UNVERIFIED today.\n\n## Prior-day recap (Tue Dec 1)\nIt was a strong rebound day. ES held a 69-pt RTH range and closed at 7418, near the high. NQ ran 473 pts and closed at 27571.75, its highest settle since mid-Nov (X news). Cache closes: SPY 739.05 (+0.8%), TLT 79.88 (-2.0%, yields up), GLD 330.62 (-0.5%). VIX fell from 21.96 to 19.26. An X news summary puts ISM Mfg at 55.4 (consensus 55.0). That figure is UNVERIFIED against the primary source.\n\n## Desk activity\n- No fills, and paper_trades.json is unchanged since Nov 30. approved_strategies.json was updated at 08:13 today. Verdicts were not re-tallied.\n- Month-end regime is unchanged (Nov): QQQ is BELOW its 10-mo SMA (-3.5%) and breadth is 4/22.\n\n## Strategy recap\n| Strategy | Trades | W/L | Win rate | P&L | Flag |\n|---|---|---|---|---|---|\n| SB29 risk-premia (paper) | 1 open | 0/0 | n/a | Basket ≈ $77.50 at Dec 1 closes (my mark; the file was last marked Nov 30 at $78.14) | **Watch:** $5.50 above the $72 stop. TLT drag. |\n| SB11 NY-open sweep (paper) | 1 closed | 0/1 | 0% | -$0.47 (-0.68R) | No pause flag (n=1) |\n| SE01 (tester only, closed) | 1 | 1/0 | 100% | +$3.51 | Not desk-approved |\n\n## News for held names (SPY/TLT/GLD)",
       "briefing_source": "daily_briefing.md",
       "events": [
         {
@@ -5352,7 +5379,7 @@
         }
       ],
       "events_updated": "Mon Nov 30, 2026, ~8:30 AM ET (by BRIEFING). Next refresh: Mon Dec 7 (weekly).",
-      "head": "# Daily Regime — Tue Dec 1, 2026\nWritten: Tue Dec 1, 2026 ~8:30 AM ET. Live prices: Yahoo chart (delayed ~10 min, ~8:09 AM ET). For SETUP_FINDER.\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Risk-off month-end, short-term rebound.** QQQ closed Nov below its 10-month SMA after the third straight losing month. Chips are being dip-bought today. ES ≈ +0.5%, NQ ≈ +0.7% premarket.\n- Risk: **Moderate–elevated.** VIX 20.7 (prev 21.96). The 10y is 4.97% and hike pricing is building before the Dec 8–9 FOMC. NFP is Fri.\n\n## Bias\n- Short-term: **Cautiously bullish** above Mon's RTH highs (ES 7383.75 / NQ 27239.5). Losing the ON lows (7342.25 / 27036.75) negates. The trend filter is now BELOW, so size trend-long setups down.\n\n## Key levels (ES=F / NQ=F)\nES: last 7388.0 | ON H/L 7408.0 / 7342.25 | Mon RTH H/L/C 7383.75 / 7314.5 / 7346.5 | settle-ref 7351.0\nNQ: last 27274.75 | ON H/L 27421.75 / 27036.75 | Mon RTH H/L/C 27239.5 / 26892.75 / 27082.25 | settle-ref 27100.5\n\n## Notes for SETUP_FINDER\n1. 10 AM ISM and JOLTS: expect volatility in the SB11 NY-open window.\n2. The QQQ 10-mo filter is BELOW. Any strategy gated on it should be flat or reduced.\n3. Headline names: NVDA (Huang hearing), MRVL (AMC), GOOG, MU, BE.",
+      "head": "# Daily Regime — Wed Dec 2, 2026\nWritten ~8:25 AM ET. Live prices: Yahoo chart (delayed ~10 min, ~8:04 AM ET). For SETUP_FINDER.\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Risk-off month-end trend, short-term rebound being tested.** Tue was a strong up day, and SPY reclaimed its 200-dma. This morning tech is lagging on the NVDA/Huang backlash: NQ -0.7%, ES flat.\n- Risk: **Moderate.** VIX 19.3 (prev 19.26). Oil is up. Hike pricing is building before the Dec 8–9 FOMC. NFP is Fri.\n\n## Bias\n- ES is neutral in a 7380.5–7428.25 range (ON low to Tue RTH high). NQ is weak below ~27390. NQ downside reference is 27233.75 (ON low), then 27140.5 (Tue RTH low). A reclaim of 27544.25 negates.\n\n## Key levels (ES=F / NQ=F)\nES: last 7413.5 | ON H/L 7423.75 / 7380.5 | Tue RTH H/L/C 7428.25 / 7359.25 / 7418.0 | settle-ref 7415.25\nNQ: last 27376.0 | ON H/L 27544.25 / 27233.75 | Tue RTH H/L/C 27613.25 / 27140.5 / 27571.75 | settle-ref 27563.25\n\n## Notes for SETUP_FINDER\n1. ES/NQ divergence: favor ES over NQ for longs today.\n2. The QQQ 10-mo filter is BELOW. Gated strategies stay flat or reduced.\n3. Headline names: NVDA, MRVL, MDB, GTLB, CRM (AMC).",
       "source": "daily_regime.md"
     },
     "rejected_high_score": [
@@ -5593,6 +5620,10 @@
         "count": 5
       },
       {
+        "batch": "2026-12-02_SE37-39",
+        "count": 5
+      },
+      {
         "batch": "2026-10-30 (rescored 2026-10-30b)",
         "count": 4
       },
@@ -5766,7 +5797,7 @@
       }
     ],
     "score_counts": {
-      "1": 134,
+      "1": 139,
       "2": 139,
       "3": 8,
       "4": 2,
@@ -6047,9 +6078,9 @@
         "status": "ok"
       },
       {
-        "bytes": 84568,
+        "bytes": 87021,
         "path": "approved_strategies.json",
-        "sha256": "36f33a95acc982f2b125210adc699d99cf3077235dc0e9e80e81c2398165216d",
+        "sha256": "ec8710078d34b13eee61aa23d4ac829d5ccae81c80ffbdee076bad4f2a5a3704",
         "status": "ok"
       },
       {
@@ -6071,15 +6102,15 @@
         "status": "ok"
       },
       {
-        "bytes": 4355,
+        "bytes": 4040,
         "path": "daily_briefing.md",
-        "sha256": "193ca753b5184f6fe5072cc8264a88f939747f6daee2cb3d2e5840c8c44b1cfd",
+        "sha256": "175ac2f02758ea76be6147a7a4aef98fb2053811422793dcd7d5ec309d506a62",
         "status": "ok"
       },
       {
-        "bytes": 1866,
+        "bytes": 1790,
         "path": "daily_regime.md",
-        "sha256": "a3d3727747d44f8c55d6dba8d1a197a21c5c0da6cebe470b6978777af54f1c91",
+        "sha256": "cf902a8e63b25b2e82012ccb4561bc4cd399e81b63b8e0d52183c5f20f6bfb1f",
         "status": "ok"
       },
       {
@@ -6113,9 +6144,9 @@
         "status": "ok"
       },
       {
-        "bytes": 187979,
+        "bytes": 192022,
         "path": "research/results_table.csv",
-        "sha256": "f5c9b079f2bc4361afbd3a7fc6fa51df731b169cb2b3c7daf31baa8cc16fb2b8",
+        "sha256": "b25ea5ca99d05b791fc937b617c8e60502df92a604258bd26def7dd7d8790ee3",
         "status": "ok"
       },
       {
@@ -13605,9 +13636,9 @@
   "publish_blocker": "No non-AI publish path: pages.grok.bot Pages are updated only by a Bot (official docs: https://cursor.com/help/grok-bot/pages). No wrangler/CLI or stored publish credential found on this box. Live URL is login-gated (HTTP 302 apps-gate). Canvas a875f485 is private and must not be modified. Local generator is ready; republish remains a parent/Bot-in-chat step.",
   "publish_status": "blocked_no_non_ai_path",
   "regime_head": {
-    "head": "# Daily Regime — Tue Dec 1, 2026\nWritten: Tue Dec 1, 2026 ~8:30 AM ET. Live prices: Yahoo chart (delayed ~10 min, ~8:09 AM ET). For SETUP_FINDER.\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Risk-off month-end, short-term rebound.** QQQ closed Nov below its 10-month SMA after the third straight losing month. Chips are being dip-bought today. ES ≈ +0.5%, NQ ≈ +0.7% premarket.\n- Risk: **Moderate–elevated.** VIX 20.7 (prev 21.96). The 10y is 4.97% and hike pricing is building before the Dec 8–9 FOMC. NFP is Fri.\n\n## Bias\n- Short-term: **Cautiously bullish** above Mon's RTH highs (ES 7383.75 / NQ 27239.5). Losing the ON lows (7342.25 / 27036.75) negates. The trend filter is now BELOW, so size trend-long setups down.\n\n## Key levels (ES=F / NQ=F)",
+    "head": "# Daily Regime — Wed Dec 2, 2026\nWritten ~8:25 AM ET. Live prices: Yahoo chart (delayed ~10 min, ~8:04 AM ET). For SETUP_FINDER.\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Risk-off month-end trend, short-term rebound being tested.** Tue was a strong up day, and SPY reclaimed its 200-dma. This morning tech is lagging on the NVDA/Huang backlash: NQ -0.7%, ES flat.\n- Risk: **Moderate.** VIX 19.3 (prev 19.26). Oil is up. Hike pricing is building before the Dec 8–9 FOMC. NFP is Fri.\n\n## Bias\n- ES is neutral in a 7380.5–7428.25 range (ON low to Tue RTH high). NQ is weak below ~27390. NQ downside reference is 27233.75 (ON low), then 27140.5 (Tue RTH low). A reclaim of 27544.25 negates.\n\n## Key levels (ES=F / NQ=F)",
     "path": "desk/daily_regime.md",
-    "sha256": "a3d3727747d44f8c55d6dba8d1a197a21c5c0da6cebe470b6978777af54f1c91",
+    "sha256": "cf902a8e63b25b2e82012ccb4561bc4cd399e81b63b8e0d52183c5f20f6bfb1f",
     "status": "ok"
   },
   "schema_version": 2,
@@ -13615,7 +13646,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 106
+      "REJECT": 109
     },
     "approvals": [
       {
@@ -14505,6 +14536,30 @@
         "id": "SE40",
         "live_eligible": false,
         "name": "Sector ETF overnight-gap reversal (most-negative ETF, buy open, exit close)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-02T08:14:00-05:00",
+        "decision": "REJECT",
+        "id": "SE37",
+        "live_eligible": false,
+        "name": "QQQ prior-day last-hour low reversal (buy open, exit 11:30 ET; L long-only, S long+short)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-02T08:14:00-05:00",
+        "decision": "REJECT",
+        "id": "SE38",
+        "live_eligible": false,
+        "name": "QQQ gap-down rebound after RSI(5)>70 (A exit 60 min, B exit close)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-02T08:14:00-05:00",
+        "decision": "REJECT",
+        "id": "SE39",
+        "live_eligible": false,
+        "name": "QQQ afternoon momentum reconstruction (buy 13:20, exit 15:59)"
       }
     ],
     "calculation_notes": [
