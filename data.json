@@ -16,8 +16,8 @@
     "sha256": "175ac2f02758ea76be6147a7a4aef98fb2053811422793dcd7d5ec309d506a62",
     "status": "ok"
   },
-  "built_at": "2026-12-04T08:05:26.180575-05:00",
-  "content_hash": "53ceb8cb9888545824143633c82212e7cfafb78f076bb54c48b0ad078aeca43b",
+  "built_at": "2026-12-04T08:15:04.952826-05:00",
+  "content_hash": "1918b74c89adac543508693ba02755700b037ab5e760819450a454adf39f9110",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 111
+      "REJECT": 112
     },
     "approval_status": [
       {
@@ -1132,6 +1132,15 @@
         "live_eligible": false,
         "name": "SPY first-half-hour reversal into close (buy 15:30, sell close)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-04T08:11:00-05:00",
+        "decision": "REJECT",
+        "id": "SE41",
+        "live_eligible": false,
+        "name": "SPY daily ML direction classifier (logistic/xgboost on gap and recent returns; trade open->close)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-03 15:35:00 ET",
@@ -1154,9 +1163,9 @@
       "tested": {
         "Crypto": 85,
         "Options": 27,
-        "Stocks & ETFs": 183
+        "Stocks & ETFs": 184
       },
-      "tested_total": 295
+      "tested_total": 296
     },
     "deterioration": {
       "flagged": [],
@@ -1193,12 +1202,12 @@
     ],
     "funnel": [
       {
-        "count": 295,
+        "count": 296,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 116,
+        "count": 117,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1257,7 +1266,7 @@
       },
       {
         "format": "int",
-        "hint": "111 rejected in approved_strategies.json",
+        "hint": "112 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1368,7 +1377,7 @@
     },
     "min_account": [
       {
-        "count": 229,
+        "count": 230,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5816,10 +5825,14 @@
       {
         "batch": "2026-12-02_SE37-SE40",
         "count": 1
+      },
+      {
+        "batch": "2026-12-03_SE41",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 141,
+      "1": 142,
       "2": 139,
       "3": 8,
       "4": 2,
@@ -6100,9 +6113,9 @@
         "status": "ok"
       },
       {
-        "bytes": 88701,
+        "bytes": 89868,
         "path": "approved_strategies.json",
-        "sha256": "754d71ddd8c10a6ce85eaa9d4d9ad2d3ce3a899a6e00a2de25cb1eb2b08b9b06",
+        "sha256": "ed9428845a24dec20ac255ebb44d4552645e91dd3900b57f9f73c31962cbc041",
         "status": "ok"
       },
       {
@@ -6166,9 +6179,9 @@
         "status": "ok"
       },
       {
-        "bytes": 193769,
+        "bytes": 194668,
         "path": "research/results_table.csv",
-        "sha256": "da8cfabecd972102ae5681b3c461014a04c7527e4d7013405aed273ccf0eedad",
+        "sha256": "94462cedc2fe62dab195fee66726be369d19fdec5856b5e3073fc0e51196561a",
         "status": "ok"
       },
       {
@@ -13668,7 +13681,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 111
+      "REJECT": 112
     },
     "approvals": [
       {
@@ -14598,6 +14611,14 @@
         "id": "SE44-SPY",
         "live_eligible": false,
         "name": "SPY first-half-hour reversal into close (buy 15:30, sell close)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-04T08:11:00-05:00",
+        "decision": "REJECT",
+        "id": "SE41",
+        "live_eligible": false,
+        "name": "SPY daily ML direction classifier (logistic/xgboost on gap and recent returns; trade open->close)"
       }
     ],
     "calculation_notes": [
