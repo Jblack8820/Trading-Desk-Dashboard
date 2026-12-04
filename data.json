@@ -16,8 +16,8 @@
     "sha256": "175ac2f02758ea76be6147a7a4aef98fb2053811422793dcd7d5ec309d506a62",
     "status": "ok"
   },
-  "built_at": "2026-12-04T08:15:04.952826-05:00",
-  "content_hash": "1918b74c89adac543508693ba02755700b037ab5e760819450a454adf39f9110",
+  "built_at": "2026-12-04T08:20:05.157276-05:00",
+  "content_hash": "7815104103e91e60a639813bcea28e877fae0d6e8a4dad261de10b1ef91e556e",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 112
+      "REJECT": 113
     },
     "approval_status": [
       {
@@ -1141,6 +1141,15 @@
         "live_eligible": false,
         "name": "SPY daily ML direction classifier (logistic/xgboost on gap and recent returns; trade open->close)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-04T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE43",
+        "live_eligible": false,
+        "name": "QQQ 5m intraday volatility reversion z-score (Prat617 Pine port, long-only)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-03 15:35:00 ET",
@@ -1163,9 +1172,9 @@
       "tested": {
         "Crypto": 85,
         "Options": 27,
-        "Stocks & ETFs": 184
+        "Stocks & ETFs": 185
       },
-      "tested_total": 296
+      "tested_total": 297
     },
     "deterioration": {
       "flagged": [],
@@ -1202,12 +1211,12 @@
     ],
     "funnel": [
       {
-        "count": 296,
+        "count": 297,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 117,
+        "count": 118,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1266,7 +1275,7 @@
       },
       {
         "format": "int",
-        "hint": "112 rejected in approved_strategies.json",
+        "hint": "113 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1377,7 +1386,7 @@
     },
     "min_account": [
       {
-        "count": 230,
+        "count": 231,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5829,10 +5838,14 @@
       {
         "batch": "2026-12-03_SE41",
         "count": 1
+      },
+      {
+        "batch": "2026-12-04_SE43",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 142,
+      "1": 143,
       "2": 139,
       "3": 8,
       "4": 2,
@@ -6113,9 +6126,9 @@
         "status": "ok"
       },
       {
-        "bytes": 89868,
+        "bytes": 90700,
         "path": "approved_strategies.json",
-        "sha256": "ed9428845a24dec20ac255ebb44d4552645e91dd3900b57f9f73c31962cbc041",
+        "sha256": "cbd6c035c206f6e7840678f6d9238eaa7ef944db6d9a96b0904a71e2108f8ed4",
         "status": "ok"
       },
       {
@@ -6179,9 +6192,9 @@
         "status": "ok"
       },
       {
-        "bytes": 194668,
+        "bytes": 195509,
         "path": "research/results_table.csv",
-        "sha256": "94462cedc2fe62dab195fee66726be369d19fdec5856b5e3073fc0e51196561a",
+        "sha256": "1055b20ed8c6cc69cd3a331ecff0d94102102a5c87d4f61a4493b98967215f8f",
         "status": "ok"
       },
       {
@@ -13681,7 +13694,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 112
+      "REJECT": 113
     },
     "approvals": [
       {
@@ -14619,6 +14632,14 @@
         "id": "SE41",
         "live_eligible": false,
         "name": "SPY daily ML direction classifier (logistic/xgboost on gap and recent returns; trade open->close)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-04T08:20:00-05:00",
+        "decision": "REJECT",
+        "id": "SE43",
+        "live_eligible": false,
+        "name": "QQQ 5m intraday volatility reversion z-score (Prat617 Pine port, long-only)"
       }
     ],
     "calculation_notes": [
