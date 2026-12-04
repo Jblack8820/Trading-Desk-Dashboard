@@ -16,8 +16,8 @@
     "sha256": "175ac2f02758ea76be6147a7a4aef98fb2053811422793dcd7d5ec309d506a62",
     "status": "ok"
   },
-  "built_at": "2026-12-04T07:55:02.586031-05:00",
-  "content_hash": "a0a92f5d11972d69e51cde768dc71082e58dbe51d6320e4e7ba04be48a419c06",
+  "built_at": "2026-12-04T08:05:26.180575-05:00",
+  "content_hash": "53ceb8cb9888545824143633c82212e7cfafb78f076bb54c48b0ad078aeca43b",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 109
+      "REJECT": 111
     },
     "approval_status": [
       {
@@ -1114,6 +1114,24 @@
         "live_eligible": false,
         "name": "QQQ afternoon momentum reconstruction (buy 13:20, exit 15:59)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-04T08:03:00-05:00",
+        "decision": "REJECT",
+        "id": "SE42-N",
+        "live_eligible": false,
+        "name": "SPY 5m ORB + Trend-Day Score + LaRSI (no-A/D variant, retest entry, 1R target, longs only)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-04T08:03:00-05:00",
+        "decision": "REJECT",
+        "id": "SE44-SPY",
+        "live_eligible": false,
+        "name": "SPY first-half-hour reversal into close (buy 15:30, sell close)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-03 15:35:00 ET",
@@ -1136,9 +1154,9 @@
       "tested": {
         "Crypto": 85,
         "Options": 27,
-        "Stocks & ETFs": 181
+        "Stocks & ETFs": 183
       },
-      "tested_total": 293
+      "tested_total": 295
     },
     "deterioration": {
       "flagged": [],
@@ -1175,12 +1193,12 @@
     ],
     "funnel": [
       {
-        "count": 293,
+        "count": 295,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 114,
+        "count": 116,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1239,7 +1257,7 @@
       },
       {
         "format": "int",
-        "hint": "109 rejected in approved_strategies.json",
+        "hint": "111 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1350,7 +1368,7 @@
     },
     "min_account": [
       {
-        "count": 227,
+        "count": 229,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5660,6 +5678,10 @@
         "count": 2
       },
       {
+        "batch": "2026-12-04_SE42_SE44",
+        "count": 2
+      },
+      {
         "batch": "2026-10-31e",
         "count": 1
       },
@@ -5797,7 +5819,7 @@
       }
     ],
     "score_counts": {
-      "1": 139,
+      "1": 141,
       "2": 139,
       "3": 8,
       "4": 2,
@@ -6078,9 +6100,9 @@
         "status": "ok"
       },
       {
-        "bytes": 87021,
+        "bytes": 88701,
         "path": "approved_strategies.json",
-        "sha256": "ec8710078d34b13eee61aa23d4ac829d5ccae81c80ffbdee076bad4f2a5a3704",
+        "sha256": "754d71ddd8c10a6ce85eaa9d4d9ad2d3ce3a899a6e00a2de25cb1eb2b08b9b06",
         "status": "ok"
       },
       {
@@ -6144,9 +6166,9 @@
         "status": "ok"
       },
       {
-        "bytes": 192022,
+        "bytes": 193769,
         "path": "research/results_table.csv",
-        "sha256": "b25ea5ca99d05b791fc937b617c8e60502df92a604258bd26def7dd7d8790ee3",
+        "sha256": "da8cfabecd972102ae5681b3c461014a04c7527e4d7013405aed273ccf0eedad",
         "status": "ok"
       },
       {
@@ -13646,7 +13668,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 109
+      "REJECT": 111
     },
     "approvals": [
       {
@@ -14560,6 +14582,22 @@
         "id": "SE39",
         "live_eligible": false,
         "name": "QQQ afternoon momentum reconstruction (buy 13:20, exit 15:59)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-04T08:03:00-05:00",
+        "decision": "REJECT",
+        "id": "SE42-N",
+        "live_eligible": false,
+        "name": "SPY 5m ORB + Trend-Day Score + LaRSI (no-A/D variant, retest entry, 1R target, longs only)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-04T08:03:00-05:00",
+        "decision": "REJECT",
+        "id": "SE44-SPY",
+        "live_eligible": false,
+        "name": "SPY first-half-hour reversal into close (buy 15:30, sell close)"
       }
     ],
     "calculation_notes": [
