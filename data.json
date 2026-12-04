@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04 13:25:00 ET",
+  "as_of": "2026-12-04 13:45:01 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -16,8 +16,8 @@
     "sha256": "aed6f5aff0fd4258664f0803870ad1042b02d4f5d7b0fa6c741371743628e30e",
     "status": "ok"
   },
-  "built_at": "2026-12-04T13:25:25.100964-05:00",
-  "content_hash": "b9f5fe3b49b902166b9f6932b82fa17aff29e2070216157bb6d81d4e5d9e463e",
+  "built_at": "2026-12-04T13:45:06.452372-05:00",
+  "content_hash": "2971006f340344cc706107a58a69e09281bfaebd41593a84596aeed2ae558e11",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -25,9 +25,9 @@
       "cash_usd": 120.0,
       "current_tier": {},
       "deployed_usd": 80.0,
-      "mark_adjusted_equity": 198.22,
+      "mark_adjusted_equity": 198.1902,
       "max_open_risk": null,
-      "open_unrealized_pnl": -1.78,
+      "open_unrealized_pnl": -1.8098,
       "recorded_equity": 200.0,
       "recorded_equity_source": "risk_decisions.json account_equity",
       "total_open_risk": 8.0,
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 113
+      "REJECT": 115
     },
     "approval_status": [
       {
@@ -1150,9 +1150,27 @@
         "live_eligible": false,
         "name": "QQQ 5m intraday volatility reversion z-score (Prat617 Pine port, long-only)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-04T13:43:00-05:00",
+        "decision": "REJECT",
+        "id": "SE45",
+        "live_eligible": false,
+        "name": "ATLAS v1.0 opening range breakout + retest (SPY port, long-only)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-04T13:43:00-05:00",
+        "decision": "REJECT",
+        "id": "SE46",
+        "live_eligible": false,
+        "name": "ATLAS v1.0 VWAP reclaim + retest (SPY port, long-only)",
+        "score": 1
       }
     ],
-    "as_of": "2026-12-04 13:25:00 ET",
+    "as_of": "2026-12-04 13:45:01 ET",
     "as_of_source": "mark PT-SB29-2026-10-30-001",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
@@ -1172,9 +1190,9 @@
       "tested": {
         "Crypto": 85,
         "Options": 27,
-        "Stocks & ETFs": 185
+        "Stocks & ETFs": 187
       },
-      "tested_total": 297
+      "tested_total": 299
     },
     "deterioration": {
       "flagged": [],
@@ -1211,12 +1229,12 @@
     ],
     "funnel": [
       {
-        "count": 297,
+        "count": 299,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 118,
+        "count": 120,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1252,13 +1270,13 @@
         "format": "money",
         "hint": "Recorded equity plus open production-book unrealized P&L from the freshest sourced mark. Not a brokerage stream.",
         "label": "Mark-adjusted equity",
-        "value": 198.22
+        "value": 198.1902
       },
       {
         "format": "pnl",
         "hint": "Open production paper trades only",
         "label": "Open unrealized P&L",
-        "value": -1.78
+        "value": -1.8098
       },
       {
         "format": "money",
@@ -1275,7 +1293,7 @@
       },
       {
         "format": "int",
-        "hint": "113 rejected in approved_strategies.json",
+        "hint": "115 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1328,9 +1346,9 @@
           "id": "SB29",
           "losses": 0,
           "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
-          "open_mark_as_of": "2026-12-04 13:25:00 ET",
+          "open_mark_as_of": "2026-12-04 13:45:01 ET",
           "open_trades": 1,
-          "open_unrealized_pnl_usd": -1.78,
+          "open_unrealized_pnl_usd": -1.8098,
           "reachable_by_trade_50": true,
           "realized_pnl_usd": 0,
           "score": 3,
@@ -1386,7 +1404,7 @@
     },
     "min_account": [
       {
-        "count": 231,
+        "count": 233,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -1428,9 +1446,9 @@
         "executed_at": null,
         "legs": [
           {
-            "change_pct": -2.97387381993093,
+            "change_pct": -3.057035839503943,
             "fill_price": 751.545,
-            "last_price": 729.195,
+            "last_price": 728.57,
             "notional_usd": 33.68,
             "price_time": "2026-10-30T14:43:21-04:00 (latest available Yahoo print; feed stale)",
             "shares": 0.044814,
@@ -1439,9 +1457,9 @@
             "weight_pct": 42.1
           },
           {
-            "change_pct": -1.3235294117647038,
+            "change_pct": -1.3541666666666543,
             "fill_price": 81.6,
-            "last_price": 80.52,
+            "last_price": 80.495,
             "notional_usd": 31.76,
             "price_time": "2026-10-30T15:44:57-04:00",
             "shares": 0.389216,
@@ -1450,9 +1468,9 @@
             "weight_pct": 39.7
           },
           {
-            "change_pct": -3.0587241233629103,
+            "change_pct": -3.054499366286446,
             "fill_price": 355.05,
-            "last_price": 344.19,
+            "last_price": 344.205,
             "notional_usd": 14.56,
             "price_time": "2026-10-30T15:44:04-04:00",
             "shares": 0.041008,
@@ -1462,12 +1480,12 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-04 13:25:00 ET",
-          "basket_value_usd": 78.22,
+          "as_of": "2026-12-04 13:45:01 ET",
+          "basket_value_usd": 78.1902,
           "freshness": "recent",
           "mark_source": "alerts/poll.log",
           "realized_pnl_net_fees_usd": null,
-          "unrealized_pnl_usd": -1.78
+          "unrealized_pnl_usd": -1.8098
         },
         "mode": "paper",
         "name": null,
@@ -5700,6 +5718,10 @@
         "count": 2
       },
       {
+        "batch": "2026-12-04_SE45_SE46",
+        "count": 2
+      },
+      {
         "batch": "2026-10-31e",
         "count": 1
       },
@@ -5845,7 +5867,7 @@
       }
     ],
     "score_counts": {
-      "1": 143,
+      "1": 145,
       "2": 139,
       "3": 8,
       "4": 2,
@@ -6126,9 +6148,9 @@
         "status": "ok"
       },
       {
-        "bytes": 90700,
+        "bytes": 92396,
         "path": "approved_strategies.json",
-        "sha256": "cbd6c035c206f6e7840678f6d9238eaa7ef944db6d9a96b0904a71e2108f8ed4",
+        "sha256": "5dc0e6421e99397e833153395b03f21758bb822f753ac2b97183ae190b3d4a6a",
         "status": "ok"
       },
       {
@@ -6192,9 +6214,9 @@
         "status": "ok"
       },
       {
-        "bytes": 195509,
+        "bytes": 197176,
         "path": "research/results_table.csv",
-        "sha256": "1055b20ed8c6cc69cd3a331ecff0d94102102a5c87d4f61a4493b98967215f8f",
+        "sha256": "3f45884e5bc442c0babf884b01fbb65f507de90b422d51d0e3946d5facd6b549",
         "status": "ok"
       },
       {
@@ -6280,25 +6302,25 @@
         }
       ],
       "mark": {
-        "as_of": "2026-12-04 13:25:00 ET",
-        "basket_value_usd": 78.22,
+        "as_of": "2026-12-04 13:45:01 ET",
+        "basket_value_usd": 78.1902,
         "leg_prices": {
-          "GLD": 344.19,
-          "SPY": 729.195,
-          "TLT": 80.52
+          "GLD": 344.205,
+          "SPY": 728.57,
+          "TLT": 80.495
         },
-        "mark_as_of": "2026-12-04 13:25:00 ET",
+        "mark_as_of": "2026-12-04 13:45:01 ET",
         "mark_source": "alerts/poll.log",
         "price_kind": "official_close",
         "price_source": "alerts poller output",
         "realized_pnl_usd": -0.2963,
         "total_pnl_pct": -2.331,
         "total_pnl_usd": -1.8648,
-        "unrealized_pnl_usd": -1.78
+        "unrealized_pnl_usd": -1.8098
       },
       "mark_freshness": {
-        "et": "2026-12-04T13:25:00-05:00",
-        "source": "2026-12-04 13:25:00 ET",
+        "et": "2026-12-04T13:45:01-05:00",
+        "source": "2026-12-04 13:45:01 ET",
         "status": "recent"
       },
       "mode": "paper",
@@ -13694,7 +13716,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 113
+      "REJECT": 115
     },
     "approvals": [
       {
@@ -14640,6 +14662,22 @@
         "id": "SE43",
         "live_eligible": false,
         "name": "QQQ 5m intraday volatility reversion z-score (Prat617 Pine port, long-only)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-04T13:43:00-05:00",
+        "decision": "REJECT",
+        "id": "SE45",
+        "live_eligible": false,
+        "name": "ATLAS v1.0 opening range breakout + retest (SPY port, long-only)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-04T13:43:00-05:00",
+        "decision": "REJECT",
+        "id": "SE46",
+        "live_eligible": false,
+        "name": "ATLAS v1.0 VWAP reclaim + retest (SPY port, long-only)"
       }
     ],
     "calculation_notes": [
@@ -14701,25 +14739,25 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-04 13:25:00 ET",
-          "basket_value_usd": 78.22,
+          "as_of": "2026-12-04 13:45:01 ET",
+          "basket_value_usd": 78.1902,
           "leg_prices": {
-            "GLD": 344.19,
-            "SPY": 729.195,
-            "TLT": 80.52
+            "GLD": 344.205,
+            "SPY": 728.57,
+            "TLT": 80.495
           },
-          "mark_as_of": "2026-12-04 13:25:00 ET",
+          "mark_as_of": "2026-12-04 13:45:01 ET",
           "mark_source": "alerts/poll.log",
           "price_kind": "official_close",
           "price_source": "alerts poller output",
           "realized_pnl_usd": -0.2963,
           "total_pnl_pct": -2.331,
           "total_pnl_usd": -1.8648,
-          "unrealized_pnl_usd": -1.78
+          "unrealized_pnl_usd": -1.8098
         },
         "mark_freshness": {
-          "et": "2026-12-04T13:25:00-05:00",
-          "source": "2026-12-04 13:25:00 ET",
+          "et": "2026-12-04T13:45:01-05:00",
+          "source": "2026-12-04 13:45:01 ET",
           "status": "recent"
         },
         "mode": "paper",
