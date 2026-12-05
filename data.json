@@ -16,8 +16,8 @@
     "sha256": "aed6f5aff0fd4258664f0803870ad1042b02d4f5d7b0fa6c741371743628e30e",
     "status": "ok"
   },
-  "built_at": "2026-12-05T11:32:44.574677-05:00",
-  "content_hash": "b5ddec70ecf37a225f2741d8291fed10f694f801d42c99a0678a030b259a3762",
+  "built_at": "2026-12-05T15:30:34.919329-05:00",
+  "content_hash": "117e2050eb996024e943be17c1862e306ca8796594416cdf55521072ad8cb861",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -1482,7 +1482,7 @@
         "mark": {
           "as_of": "2026-12-04 15:30:01 ET",
           "basket_value_usd": 78.2711,
-          "freshness": "recent",
+          "freshness": "stale",
           "mark_source": "alerts/poll.log",
           "realized_pnl_net_fees_usd": null,
           "unrealized_pnl_usd": -1.7289
@@ -6321,7 +6321,7 @@
       "mark_freshness": {
         "et": "2026-12-04T15:30:01-05:00",
         "source": "2026-12-04 15:30:01 ET",
-        "status": "recent"
+        "status": "stale"
       },
       "mode": "paper",
       "owner": null,
@@ -14758,7 +14758,7 @@
         "mark_freshness": {
           "et": "2026-12-04T15:30:01-05:00",
           "source": "2026-12-04 15:30:01 ET",
-          "status": "recent"
+          "status": "stale"
         },
         "mode": "paper",
         "owner": null,
