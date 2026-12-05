@@ -16,8 +16,8 @@
     "sha256": "aed6f5aff0fd4258664f0803870ad1042b02d4f5d7b0fa6c741371743628e30e",
     "status": "ok"
   },
-  "built_at": "2026-12-04T15:30:44.963721-05:00",
-  "content_hash": "a202c93e75a91ccc828a27a19fcd1b8a0ea7761686ee5ce0285cb3586304de33",
+  "built_at": "2026-12-05T11:32:44.574677-05:00",
+  "content_hash": "b5ddec70ecf37a225f2741d8291fed10f694f801d42c99a0678a030b259a3762",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -5987,7 +5987,7 @@
     ],
     "usage_source": "USAGE_RULES.md",
     "watcher": {
-      "freshness": "recent",
+      "freshness": "stale",
       "generated_at": "2026-12-04T10:39:28.098350-05:00",
       "level_count": 8,
       "levels": [
@@ -15015,7 +15015,7 @@
       "freshness": {
         "et": "2026-12-04T10:39:28.098350-05:00",
         "source": "2026-12-04T10:39:28.098350-05:00",
-        "status": "recent"
+        "status": "stale"
       },
       "gaps": null,
       "generated_at": "2026-12-04T10:39:28.098350-05:00",
