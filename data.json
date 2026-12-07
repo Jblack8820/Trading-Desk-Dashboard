@@ -16,8 +16,8 @@
     "sha256": "aed6f5aff0fd4258664f0803870ad1042b02d4f5d7b0fa6c741371743628e30e",
     "status": "ok"
   },
-  "built_at": "2026-12-07T08:04:23.926940-05:00",
-  "content_hash": "d31eab7eb48b5760de05b407248225c1b753c9508c13e59a2ffff59e31e11b56",
+  "built_at": "2026-12-07T08:20:04.201325-05:00",
+  "content_hash": "bec51d06c107dd01270d840a91570b247b26f5f260056acd9be651ff730b182a",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -496,12 +496,12 @@
       },
       {
         "category": "Stocks & ETFs",
-        "decided_at": "2026-10-31T14:05:00-04:00",
+        "decided_at": "2026-12-07T08:25:00-05:00",
         "decision": "REJECT",
         "id": "NE06",
-        "live_eligible": null,
+        "live_eligible": false,
         "name": "Jason Kelly 9Sig (TQQQ/AGG quarterly rebalance to a 9% growth target)",
-        "score": 4
+        "score": 3
       },
       {
         "category": "Crypto",
@@ -514,19 +514,19 @@
       },
       {
         "category": "Crypto",
-        "decided_at": "2026-10-31T16:30:00-04:00",
+        "decided_at": "2026-12-07T08:25:00-05:00",
         "decision": "REJECT",
         "id": "CX06",
-        "live_eligible": null,
+        "live_eligible": false,
         "name": "Turtle-style breakout on BTC/ETH/SOL with stop-defined risk sizing (Original Turtle Rules, System 2 adapted to daily crypto closes)",
-        "score": 5
+        "score": 3
       },
       {
         "category": "Crypto",
-        "decided_at": "2026-10-31T16:30:00-04:00",
+        "decided_at": "2026-12-07T08:25:00-05:00",
         "decision": "REJECT",
         "id": "CX02",
-        "live_eligible": null,
+        "live_eligible": false,
         "name": "Multi-coin trend with inverse-vol risk parity and a portfolio vol cap (6 Robinhood majors: BTC ETH XRP SOL DOGE ADA), weekly",
         "score": 4
       },
@@ -2213,7 +2213,7 @@
             "weak_benchmark_caveat": false
           },
           "batch": "2026-10-31c",
-          "decided_at": "2026-10-31T14:05:00-04:00",
+          "decided_at": "2026-12-07T08:25:00-05:00",
           "decided_by": "STRATEGY_APPROVER",
           "decision": "REJECT",
           "decision_source": "approved_strategies.json",
@@ -2989,7 +2989,7 @@
             "weak_benchmark_caveat": false
           },
           "batch": "2026-10-31-crypto",
-          "decided_at": "2026-10-31T16:30:00-04:00",
+          "decided_at": "2026-12-07T08:25:00-05:00",
           "decided_by": "STRATEGY_APPROVER",
           "decision": "REJECT",
           "decision_source": "approved_strategies.json",
@@ -3612,7 +3612,7 @@
             "weak_benchmark_caveat": false
           },
           "batch": "2026-10-31-crypto",
-          "decided_at": "2026-10-31T16:30:00-04:00",
+          "decided_at": "2026-12-07T08:25:00-05:00",
           "decided_by": "STRATEGY_APPROVER",
           "decision": "REJECT",
           "decision_source": "approved_strategies.json",
@@ -5447,21 +5447,7 @@
     },
     "rejected_high_score": [
       {
-        "decided_at": "2026-10-31T14:05:00-04:00",
-        "id": "NE06",
-        "name": "Jason Kelly 9Sig (TQQQ/AGG quarterly rebalance to a 9% growth target)",
-        "reason": "",
-        "score": 4
-      },
-      {
-        "decided_at": "2026-10-31T16:30:00-04:00",
-        "id": "CX06",
-        "name": "Turtle-style breakout on BTC/ETH/SOL with stop-defined risk sizing (Original Turtle Rules, System 2 adapted to daily crypto closes)",
-        "reason": "",
-        "score": 5
-      },
-      {
-        "decided_at": "2026-10-31T16:30:00-04:00",
+        "decided_at": "2026-12-07T08:25:00-05:00",
         "id": "CX02",
         "name": "Multi-coin trend with inverse-vol risk parity and a portfolio vol cap (6 Robinhood majors: BTC ETH XRP SOL DOGE ADA), weekly",
         "reason": "",
@@ -6169,9 +6155,9 @@
         "status": "ok"
       },
       {
-        "bytes": 93303,
+        "bytes": 99173,
         "path": "approved_strategies.json",
-        "sha256": "e8511e7e93bf29b1936b37eb56f0cc9a41c8b81c9778c628b618604c31a09d46",
+        "sha256": "f393c6d4f9df7630531c13bd049d4a1a327ed22b8b278b9e253852444b1a7c1f",
         "status": "ok"
       },
       {
@@ -6975,7 +6961,7 @@
         "weak_benchmark_caveat": false
       },
       "batch": "2026-10-31c",
-      "decided_at": "2026-10-31T14:05:00-04:00",
+      "decided_at": "2026-12-07T08:25:00-05:00",
       "decided_by": "STRATEGY_APPROVER",
       "decision": "REJECT",
       "decision_source": "approved_strategies.json",
@@ -7751,7 +7737,7 @@
         "weak_benchmark_caveat": false
       },
       "batch": "2026-10-31-crypto",
-      "decided_at": "2026-10-31T16:30:00-04:00",
+      "decided_at": "2026-12-07T08:25:00-05:00",
       "decided_by": "STRATEGY_APPROVER",
       "decision": "REJECT",
       "decision_source": "approved_strategies.json",
@@ -8374,7 +8360,7 @@
         "weak_benchmark_caveat": false
       },
       "batch": "2026-10-31-crypto",
-      "decided_at": "2026-10-31T16:30:00-04:00",
+      "decided_at": "2026-12-07T08:25:00-05:00",
       "decided_by": "STRATEGY_APPROVER",
       "decision": "REJECT",
       "decision_source": "approved_strategies.json",
@@ -10628,7 +10614,7 @@
         "weak_benchmark_caveat": false
       },
       "batch": "2026-10-31c",
-      "decided_at": "2026-10-31T14:05:00-04:00",
+      "decided_at": "2026-12-07T08:25:00-05:00",
       "decided_by": "STRATEGY_APPROVER",
       "decision": "REJECT",
       "decision_source": "approved_strategies.json",
@@ -11404,7 +11390,7 @@
         "weak_benchmark_caveat": false
       },
       "batch": "2026-10-31-crypto",
-      "decided_at": "2026-10-31T16:30:00-04:00",
+      "decided_at": "2026-12-07T08:25:00-05:00",
       "decided_by": "STRATEGY_APPROVER",
       "decision": "REJECT",
       "decision_source": "approved_strategies.json",
@@ -12027,7 +12013,7 @@
         "weak_benchmark_caveat": false
       },
       "batch": "2026-10-31-crypto",
-      "decided_at": "2026-10-31T16:30:00-04:00",
+      "decided_at": "2026-12-07T08:25:00-05:00",
       "decided_by": "STRATEGY_APPROVER",
       "decision": "REJECT",
       "decision_source": "approved_strategies.json",
@@ -14101,11 +14087,11 @@
         "name": "Treasury end-of-month effect (TLT last 5 trading days, T-bills otherwise)"
       },
       {
-        "backtest_score": 4,
-        "decided_at": "2026-10-31T14:05:00-04:00",
+        "backtest_score": 3,
+        "decided_at": "2026-12-07T08:25:00-05:00",
         "decision": "REJECT",
         "id": "NE06",
-        "live_eligible": null,
+        "live_eligible": false,
         "name": "Jason Kelly 9Sig (TQQQ/AGG quarterly rebalance to a 9% growth target)"
       },
       {
@@ -14117,19 +14103,19 @@
         "name": "CX06 on BTC + ETH only (the two coins Robinhood has listed continuously since its 2018 crypto launch): Turtle-style breakout with stop-defined sizing"
       },
       {
-        "backtest_score": 5,
-        "decided_at": "2026-10-31T16:30:00-04:00",
+        "backtest_score": 3,
+        "decided_at": "2026-12-07T08:25:00-05:00",
         "decision": "REJECT",
         "id": "CX06",
-        "live_eligible": null,
+        "live_eligible": false,
         "name": "Turtle-style breakout on BTC/ETH/SOL with stop-defined risk sizing (Original Turtle Rules, System 2 adapted to daily crypto closes)"
       },
       {
         "backtest_score": 4,
-        "decided_at": "2026-10-31T16:30:00-04:00",
+        "decided_at": "2026-12-07T08:25:00-05:00",
         "decision": "REJECT",
         "id": "CX02",
-        "live_eligible": null,
+        "live_eligible": false,
         "name": "Multi-coin trend with inverse-vol risk parity and a portfolio vol cap (6 Robinhood majors: BTC ETH XRP SOL DOGE ADA), weekly"
       },
       {
