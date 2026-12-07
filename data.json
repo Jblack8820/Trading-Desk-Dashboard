@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07 08:34:34 ET",
+  "as_of": "2026-12-07 09:00:00 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -16,8 +16,8 @@
     "sha256": "5c50253a7f914b76d2ab282eb8e0b13c8645ed20f91614a1216f494a8ae394d6",
     "status": "ok"
   },
-  "built_at": "2026-12-07T08:35:04.003948-05:00",
-  "content_hash": "adbf05f38445bc53ab8ac402dd2229d826358cfd0a83a430e23e51fbe7180a69",
+  "built_at": "2026-12-07T09:00:02.638855-05:00",
+  "content_hash": "61c690e34495ecf296e5fe6bed08673c42d10afe443257069bdee3bf187c570c",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -31,7 +31,7 @@
       "recorded_equity": 200.0,
       "recorded_equity_source": "risk_decisions.json account_equity",
       "total_open_risk": 8.0,
-      "updated_at": "2026-11-09T13:20:00-05:00"
+      "updated_at": "2026-12-07T09:00:00-05:00"
     },
     "approval_counts": {
       "PAPER_APPROVED": 4,
@@ -1188,8 +1188,8 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-07 08:34:34 ET",
-    "as_of_source": "watch_levels.json generated_at",
+    "as_of": "2026-12-07 09:00:00 ET",
+    "as_of_source": "risk_decisions.json updated_at",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
@@ -1220,7 +1220,7 @@
     "event_flags": [],
     "file_freshness": [
       {
-        "as_of": "2026-11-09T13:20:00-05:00",
+        "as_of": "2026-12-07T09:00:00-05:00",
         "label": "Risk file",
         "source": "risk_decisions.json"
       },
@@ -6194,9 +6194,9 @@
         "status": "ok"
       },
       {
-        "bytes": 6831,
+        "bytes": 8811,
         "path": "risk_decisions.json",
-        "sha256": "5392899f4ded4d4e20bcc71bee1c73ad52fdb1e0e99ba22cc9574d9c6cce44cc",
+        "sha256": "2a4c9675f9a123c37f74ab207c5179c132b85512802ca6c084aff9524debdd75",
         "status": "ok"
       },
       {
@@ -15047,12 +15047,12 @@
       "account_equity": 200,
       "account_mode": "paper",
       "freshness": {
-        "et": "2026-11-09T13:20:00-05:00",
-        "source": "2026-11-09T13:20:00-05:00",
-        "status": "stale"
+        "et": "2026-12-07T09:00:00-05:00",
+        "source": "2026-12-07T09:00:00-05:00",
+        "status": "recent"
       },
       "total_open_risk": 8.0,
-      "updated_at": "2026-11-09T13:20:00-05:00"
+      "updated_at": "2026-12-07T09:00:00-05:00"
     },
     "watch": {
       "coverage_complete": null,
