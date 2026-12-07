@@ -16,8 +16,8 @@
     "sha256": "aed6f5aff0fd4258664f0803870ad1042b02d4f5d7b0fa6c741371743628e30e",
     "status": "ok"
   },
-  "built_at": "2026-12-05T15:30:34.919329-05:00",
-  "content_hash": "117e2050eb996024e943be17c1862e306ca8796594416cdf55521072ad8cb861",
+  "built_at": "2026-12-07T08:04:23.926940-05:00",
+  "content_hash": "d31eab7eb48b5760de05b407248225c1b753c9508c13e59a2ffff59e31e11b56",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 115
+      "REJECT": 116
     },
     "approval_status": [
       {
@@ -1168,6 +1168,15 @@
         "live_eligible": false,
         "name": "ATLAS v1.0 VWAP reclaim + retest (SPY port, long-only)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-07T08:00:00-05:00",
+        "decision": "REJECT",
+        "id": "SE47",
+        "live_eligible": false,
+        "name": "GEKO Scalp QQQ 5m VWAP 2-sigma band fade in chop regime (MIT Pine port, long-only)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-04 15:30:01 ET",
@@ -1188,11 +1197,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 85,
+        "Crypto": 88,
         "Options": 27,
-        "Stocks & ETFs": 187
+        "Stocks & ETFs": 190
       },
-      "tested_total": 299
+      "tested_total": 305
     },
     "deterioration": {
       "flagged": [],
@@ -1229,12 +1238,12 @@
     ],
     "funnel": [
       {
-        "count": 299,
+        "count": 305,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 120,
+        "count": 121,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1293,7 +1302,7 @@
       },
       {
         "format": "int",
-        "hint": "115 rejected in approved_strategies.json",
+        "hint": "116 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1404,7 +1413,7 @@
     },
     "min_account": [
       {
-        "count": 233,
+        "count": 239,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5694,6 +5703,10 @@
         "count": 3
       },
       {
+        "batch": "2026-12-06_retest_CRYPTO_TESTER",
+        "count": 3
+      },
+      {
         "batch": "2026-11-13_KR01",
         "count": 2
       },
@@ -5719,6 +5732,10 @@
       },
       {
         "batch": "2026-12-04_SE45_SE46",
+        "count": 2
+      },
+      {
+        "batch": "2026-12-06_RETEST",
         "count": 2
       },
       {
@@ -5864,12 +5881,16 @@
       {
         "batch": "2026-12-04_SE43",
         "count": 1
+      },
+      {
+        "batch": "2026-12-07_SE47",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 145,
-      "2": 139,
-      "3": 8,
+      "1": 146,
+      "2": 141,
+      "3": 11,
       "4": 2,
       "5": 5
     },
@@ -6148,9 +6169,9 @@
         "status": "ok"
       },
       {
-        "bytes": 92396,
+        "bytes": 93303,
         "path": "approved_strategies.json",
-        "sha256": "5dc0e6421e99397e833153395b03f21758bb822f753ac2b97183ae190b3d4a6a",
+        "sha256": "e8511e7e93bf29b1936b37eb56f0cc9a41c8b81c9778c628b618604c31a09d46",
         "status": "ok"
       },
       {
@@ -6214,15 +6235,15 @@
         "status": "ok"
       },
       {
-        "bytes": 197176,
+        "bytes": 202798,
         "path": "research/results_table.csv",
-        "sha256": "3f45884e5bc442c0babf884b01fbb65f507de90b422d51d0e3946d5facd6b549",
+        "sha256": "e212e4f9c5b5b061ad1a3cf5d74aa0d233aed2600842c9c6074a3188666c3391",
         "status": "ok"
       },
       {
-        "bytes": 5446,
+        "bytes": 8140,
         "path": "research/queue.md",
-        "sha256": "eca02c76368f5819b7d70d4c641b0a07bbf17e42617bd3724874a5bc2312add6",
+        "sha256": "3d5db7ce2e4dfb5dfd9d36b07ba03759e85b88b09f8f590660a8a30c81c3dfb1",
         "status": "ok"
       },
       {
@@ -13716,7 +13737,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 115
+      "REJECT": 116
     },
     "approvals": [
       {
@@ -14678,6 +14699,14 @@
         "id": "SE46",
         "live_eligible": false,
         "name": "ATLAS v1.0 VWAP reclaim + retest (SPY port, long-only)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-07T08:00:00-05:00",
+        "decision": "REJECT",
+        "id": "SE47",
+        "live_eligible": false,
+        "name": "GEKO Scalp QQQ 5m VWAP 2-sigma band fade in chop regime (MIT Pine port, long-only)"
       }
     ],
     "calculation_notes": [
