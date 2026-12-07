@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04 15:30:01 ET",
+  "as_of": "2026-12-07 08:34:34 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -16,8 +16,8 @@
     "sha256": "5c50253a7f914b76d2ab282eb8e0b13c8645ed20f91614a1216f494a8ae394d6",
     "status": "ok"
   },
-  "built_at": "2026-12-07T08:25:02.880231-05:00",
-  "content_hash": "7a7483e87e66a4c1ba8f05970f6caaef967793a082b942cacfd46bb410a54135",
+  "built_at": "2026-12-07T08:35:04.003948-05:00",
+  "content_hash": "adbf05f38445bc53ab8ac402dd2229d826358cfd0a83a430e23e51fbe7180a69",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 116
+      "REJECT": 117
     },
     "approval_status": [
       {
@@ -1177,10 +1177,19 @@
         "live_eligible": false,
         "name": "GEKO Scalp QQQ 5m VWAP 2-sigma band fade in chop regime (MIT Pine port, long-only)",
         "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-07T08:32:00-05:00",
+        "decision": "REJECT",
+        "id": "CX28",
+        "live_eligible": false,
+        "name": "CX06B Turtle rules on Robinhood-listed crypto baskets (FULL15, NAMED7, PRE2026; not retuned)",
+        "score": 1
       }
     ],
-    "as_of": "2026-12-04 15:30:01 ET",
-    "as_of_source": "mark PT-SB29-2026-10-30-001",
+    "as_of": "2026-12-07 08:34:34 ET",
+    "as_of_source": "watch_levels.json generated_at",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
@@ -1197,11 +1206,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 88,
+        "Crypto": 89,
         "Options": 27,
         "Stocks & ETFs": 190
       },
-      "tested_total": 305
+      "tested_total": 306
     },
     "deterioration": {
       "flagged": [],
@@ -1216,7 +1225,7 @@
         "source": "risk_decisions.json"
       },
       {
-        "as_of": "2026-12-04T10:39:28.098350-05:00",
+        "as_of": "2026-12-07T08:34:34.532466-05:00",
         "label": "Watch levels",
         "source": "watch_levels.json"
       },
@@ -1238,12 +1247,12 @@
     ],
     "funnel": [
       {
-        "count": 305,
+        "count": 306,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 121,
+        "count": 122,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1302,7 +1311,7 @@
       },
       {
         "format": "int",
-        "hint": "116 rejected in approved_strategies.json",
+        "hint": "117 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1413,7 +1422,7 @@
     },
     "min_account": [
       {
-        "count": 239,
+        "count": 240,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5879,10 +5888,14 @@
       {
         "batch": "2026-12-07_SE47",
         "count": 1
+      },
+      {
+        "batch": "2026-12-07_CX28_CRYPTO_TESTER",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 146,
+      "1": 147,
       "2": 141,
       "3": 11,
       "4": 2,
@@ -6002,8 +6015,8 @@
     ],
     "usage_source": "USAGE_RULES.md",
     "watcher": {
-      "freshness": "stale",
-      "generated_at": "2026-12-04T10:39:28.098350-05:00",
+      "freshness": "recent",
+      "generated_at": "2026-12-07T08:34:34.532466-05:00",
       "level_count": 8,
       "levels": [
         {
@@ -6011,7 +6024,7 @@
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-BTC-USD-ENTRY-20261203",
+          "id": "CX06B-BTC-USD-ENTRY-20261206",
           "kind": "entry",
           "level": 84011.969,
           "strategy_id": "CX06B",
@@ -6023,9 +6036,9 @@
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-ETH-USD-ENTRY-20261203",
+          "id": "CX06B-ETH-USD-ENTRY-20261206",
           "kind": "entry",
-          "level": 2534.699,
+          "level": 2496.625,
           "strategy_id": "CX06B",
           "ticker": "ETH-USD",
           "trigger": "cross_above"
@@ -6061,7 +6074,7 @@
           "enabled": true,
           "id": "NC06-TLT-WINDOW-2026-12-23",
           "kind": "calendar_window",
-          "level": 79.87,
+          "level": 80.51,
           "strategy_id": "NC06",
           "ticker": "TLT",
           "trigger": "calendar"
@@ -6073,7 +6086,7 @@
           "enabled": true,
           "id": "SB29-SPY-REBALANCE-20261130",
           "kind": "monthly_rebalance_window",
-          "level": 739.179993,
+          "level": 728.080017,
           "strategy_id": "SB29",
           "ticker": "SPY",
           "trigger": "calendar"
@@ -6085,7 +6098,7 @@
           "enabled": true,
           "id": "SB29-TLT-REBALANCE-20261130",
           "kind": "monthly_rebalance_window",
-          "level": 79.870003,
+          "level": 80.510002,
           "strategy_id": "SB29",
           "ticker": "TLT",
           "trigger": "calendar"
@@ -6097,7 +6110,7 @@
           "enabled": true,
           "id": "SB29-GLD-REBALANCE-20261130",
           "kind": "monthly_rebalance_window",
-          "level": 342.820007,
+          "level": 346.910004,
           "strategy_id": "SB29",
           "ticker": "GLD",
           "trigger": "calendar"
@@ -6163,15 +6176,15 @@
         "status": "ok"
       },
       {
-        "bytes": 99173,
+        "bytes": 100070,
         "path": "approved_strategies.json",
-        "sha256": "f393c6d4f9df7630531c13bd049d4a1a327ed22b8b278b9e253852444b1a7c1f",
+        "sha256": "3bb26e2263075b7c8d7d4257eed28a3cf829db81d8cdd4dc502c8dff8a97a9ce",
         "status": "ok"
       },
       {
-        "bytes": 9938,
+        "bytes": 9935,
         "path": "watch_levels.json",
-        "sha256": "12199404eac8acc970b5ba863b40f7353e40acca20029e6e2007fa4958cd017b",
+        "sha256": "8917ac4d03be51d70802a9ec9398edfebecd1f15852e8c862c516a8295ac5207",
         "status": "ok"
       },
       {
@@ -6229,9 +6242,9 @@
         "status": "ok"
       },
       {
-        "bytes": 202798,
+        "bytes": 203954,
         "path": "research/results_table.csv",
-        "sha256": "e212e4f9c5b5b061ad1a3cf5d74aa0d233aed2600842c9c6074a3188666c3391",
+        "sha256": "72283b0fc3d57c2f74408c2ade716b08c35f230353ec84e4a1d110cdc3d2dc68",
         "status": "ok"
       },
       {
@@ -13731,7 +13744,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 116
+      "REJECT": 117
     },
     "approvals": [
       {
@@ -14701,6 +14714,14 @@
         "id": "SE47",
         "live_eligible": false,
         "name": "GEKO Scalp QQQ 5m VWAP 2-sigma band fade in chop regime (MIT Pine port, long-only)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-07T08:32:00-05:00",
+        "decision": "REJECT",
+        "id": "CX28",
+        "live_eligible": false,
+        "name": "CX06B Turtle rules on Robinhood-listed crypto baskets (FULL15, NAMED7, PRE2026; not retuned)"
       }
     ],
     "calculation_notes": [
@@ -15036,52 +15057,52 @@
     "watch": {
       "coverage_complete": null,
       "freshness": {
-        "et": "2026-12-04T10:39:28.098350-05:00",
-        "source": "2026-12-04T10:39:28.098350-05:00",
-        "status": "stale"
+        "et": "2026-12-07T08:34:34.532466-05:00",
+        "source": "2026-12-07T08:34:34.532466-05:00",
+        "status": "recent"
       },
       "gaps": null,
-      "generated_at": "2026-12-04T10:39:28.098350-05:00",
+      "generated_at": "2026-12-07T08:34:34.532466-05:00",
       "levels": [
         {
           "bar": "daily_close",
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-BTC-USD-ENTRY-20261203",
+          "id": "CX06B-BTC-USD-ENTRY-20261206",
           "invalidation_rule": "After a genuine entry, daily close below entry close - 2*N (N = 20-day mean absolute daily change), or below prior-20-day close low",
           "kind": "entry",
-          "last_full_close_utc": "2026-12-03T00:00:00+00:00",
+          "last_full_close_utc": "2026-12-06T00:00:00+00:00",
           "level": 84011.969,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1284.224,
+          "reference_atr": 1653.51,
           "strategy_id": "CX06B",
           "target_rule": "None; exit uses closing stop or channel exit. 25% per coin cap.",
           "ticker": "BTC-USD",
           "trigger": "cross_above",
-          "valid_from_utc": "2026-12-03T00:00:00+00:00"
+          "valid_from_utc": "2026-12-06T00:00:00+00:00"
         },
         {
           "bar": "daily_close",
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-ETH-USD-ENTRY-20261203",
+          "id": "CX06B-ETH-USD-ENTRY-20261206",
           "invalidation_rule": "After a genuine entry, daily close below entry close - 2*N (N = 20-day mean absolute daily change), or below prior-20-day close low",
           "kind": "entry",
-          "last_full_close_utc": "2026-12-03T00:00:00+00:00",
-          "level": 2534.699,
+          "last_full_close_utc": "2026-12-06T00:00:00+00:00",
+          "level": 2496.625,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 36.018,
+          "reference_atr": 43.288,
           "strategy_id": "CX06B",
           "target_rule": "None; exit uses closing stop or channel exit. 25% per coin cap.",
           "ticker": "ETH-USD",
           "trigger": "cross_above",
-          "valid_from_utc": "2026-12-03T00:00:00+00:00"
+          "valid_from_utc": "2026-12-06T00:00:00+00:00"
         },
         {
           "bar": "weekly_close",
@@ -15095,7 +15116,7 @@
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1284.224,
+          "reference_atr": 1653.51,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_above"
@@ -15112,7 +15133,7 @@
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1284.224,
+          "reference_atr": 1653.51,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_below"
@@ -15126,7 +15147,7 @@
           "id": "NC06-TLT-WINDOW-2026-12-23",
           "invalidation_rule": "Always-invested calendar strategy; official last-five-session timing. No fabricated price stop.",
           "kind": "calendar_window",
-          "level": 79.87,
+          "level": 80.51,
           "near_pct": 0,
           "price_source": "Yahoo",
           "start": "2026-12-23T16:00:00-05:00",
@@ -15143,11 +15164,11 @@
           "id": "SB29-SPY-REBALANCE-20261130",
           "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
           "kind": "monthly_rebalance_window",
-          "level": 739.179993,
+          "level": 728.080017,
           "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=739.18; TLT=79.87; GLD=342.82",
+          "reference_leg_prices_soft": "SPY=728.08; TLT=80.51; GLD=346.91",
           "start": "2026-11-30T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "SPY",
@@ -15162,11 +15183,11 @@
           "id": "SB29-TLT-REBALANCE-20261130",
           "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
           "kind": "monthly_rebalance_window",
-          "level": 79.870003,
+          "level": 80.510002,
           "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=739.18; TLT=79.87; GLD=342.82",
+          "reference_leg_prices_soft": "SPY=728.08; TLT=80.51; GLD=346.91",
           "start": "2026-11-30T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "TLT",
@@ -15181,11 +15202,11 @@
           "id": "SB29-GLD-REBALANCE-20261130",
           "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
           "kind": "monthly_rebalance_window",
-          "level": 342.820007,
+          "level": 346.910004,
           "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=739.18; TLT=79.87; GLD=342.82",
+          "reference_leg_prices_soft": "SPY=728.08; TLT=80.51; GLD=346.91",
           "start": "2026-11-30T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "GLD",
