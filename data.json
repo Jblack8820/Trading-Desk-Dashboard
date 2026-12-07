@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07 09:00:00 ET",
+  "as_of": "2026-12-07 10:40:43 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -16,8 +16,8 @@
     "sha256": "5c50253a7f914b76d2ab282eb8e0b13c8645ed20f91614a1216f494a8ae394d6",
     "status": "ok"
   },
-  "built_at": "2026-12-07T09:00:02.638855-05:00",
-  "content_hash": "61c690e34495ecf296e5fe6bed08673c42d10afe443257069bdee3bf187c570c",
+  "built_at": "2026-12-07T10:45:03.286091-05:00",
+  "content_hash": "c75146adc57f4e3111e6a94eced617b2582667f787c41762aa1bdea36f856a8f",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -1188,8 +1188,8 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-07 09:00:00 ET",
-    "as_of_source": "risk_decisions.json updated_at",
+    "as_of": "2026-12-07 10:40:43 ET",
+    "as_of_source": "watch_levels.json generated_at",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
@@ -1225,7 +1225,7 @@
         "source": "risk_decisions.json"
       },
       {
-        "as_of": "2026-12-07T08:34:34.532466-05:00",
+        "as_of": "2026-12-07T10:40:43.855130-05:00",
         "label": "Watch levels",
         "source": "watch_levels.json"
       },
@@ -6016,7 +6016,7 @@
     "usage_source": "USAGE_RULES.md",
     "watcher": {
       "freshness": "recent",
-      "generated_at": "2026-12-07T08:34:34.532466-05:00",
+      "generated_at": "2026-12-07T10:40:43.855130-05:00",
       "level_count": 8,
       "levels": [
         {
@@ -6184,7 +6184,7 @@
       {
         "bytes": 9935,
         "path": "watch_levels.json",
-        "sha256": "8917ac4d03be51d70802a9ec9398edfebecd1f15852e8c862c516a8295ac5207",
+        "sha256": "4aa122510920e135289403aeb3916bc76fe0a0377a3e4e47c6801ca6aa9903bb",
         "status": "ok"
       },
       {
@@ -15057,12 +15057,12 @@
     "watch": {
       "coverage_complete": null,
       "freshness": {
-        "et": "2026-12-07T08:34:34.532466-05:00",
-        "source": "2026-12-07T08:34:34.532466-05:00",
+        "et": "2026-12-07T10:40:43.855130-05:00",
+        "source": "2026-12-07T10:40:43.855130-05:00",
         "status": "recent"
       },
       "gaps": null,
-      "generated_at": "2026-12-07T08:34:34.532466-05:00",
+      "generated_at": "2026-12-07T10:40:43.855130-05:00",
       "levels": [
         {
           "bar": "daily_close",
