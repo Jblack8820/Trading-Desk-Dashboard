@@ -16,8 +16,8 @@
     "sha256": "5c50253a7f914b76d2ab282eb8e0b13c8645ed20f91614a1216f494a8ae394d6",
     "status": "ok"
   },
-  "built_at": "2026-12-08T07:55:05.544156-05:00",
-  "content_hash": "86bd6234745d06de2239f9237c4dd9de1e75556fb5efdbcf0053f1cc748c0d6e",
+  "built_at": "2026-12-08T08:05:02.671263-05:00",
+  "content_hash": "388abdd5f6c7e20086603495a69170f5b33f6d28eaf838a353defeb9cc5a8616",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 118
+      "REJECT": 119
     },
     "approval_status": [
       {
@@ -1195,6 +1195,15 @@
         "live_eligible": false,
         "name": "Senior-insider Form 4 open-market buys >= $100k, ADV >= $20M, next-open entry, 2xATR stop, 5-day hold",
         "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-08T08:05:00-05:00",
+        "decision": "REJECT",
+        "id": "CX29",
+        "live_eligible": false,
+        "name": "Wu & Pinsky day/night session reversal, long-only spot BTC+ETH",
+        "score": 1
       }
     ],
     "as_of": "2026-12-07 16:42:20 ET",
@@ -1215,11 +1224,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 89,
+        "Crypto": 90,
         "Options": 27,
         "Stocks & ETFs": 191
       },
-      "tested_total": 307
+      "tested_total": 308
     },
     "deterioration": {
       "flagged": [],
@@ -1256,12 +1265,12 @@
     ],
     "funnel": [
       {
-        "count": 307,
+        "count": 308,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 123,
+        "count": 124,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1319,7 +1328,7 @@
       },
       {
         "format": "int",
-        "hint": "118 rejected in approved_strategies.json",
+        "hint": "119 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1430,7 +1439,7 @@
     },
     "min_account": [
       {
-        "count": 241,
+        "count": 242,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5904,10 +5913,14 @@
       {
         "batch": "2026-12-08_SE09",
         "count": 1
+      },
+      {
+        "batch": "2026-12-08_CX29_CRYPTO_TESTER",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 148,
+      "1": 149,
       "2": 141,
       "3": 11,
       "4": 2,
@@ -6188,9 +6201,9 @@
         "status": "ok"
       },
       {
-        "bytes": 101075,
+        "bytes": 101968,
         "path": "approved_strategies.json",
-        "sha256": "18f4fa8321c29d2731c998f34498bbf1e36910caf524acbb2ee29d0395c68770",
+        "sha256": "c1964d0288b705ae07753f22d65b7427887c6c67e394c6bdd2ff97cc9efb5c69",
         "status": "ok"
       },
       {
@@ -6254,9 +6267,9 @@
         "status": "ok"
       },
       {
-        "bytes": 204977,
+        "bytes": 206142,
         "path": "research/results_table.csv",
-        "sha256": "18d91d261c4d995a0f79081e26cdf407101784d724efb99e04a7170760d67331",
+        "sha256": "19a254470d46ebbda3607c14199795fcc31d11ea5ea35e20b55ca2a573345fdc",
         "status": "ok"
       },
       {
@@ -13756,7 +13769,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 118
+      "REJECT": 119
     },
     "approvals": [
       {
@@ -14742,6 +14755,14 @@
         "id": "SE09",
         "live_eligible": false,
         "name": "Senior-insider Form 4 open-market buys >= $100k, ADV >= $20M, next-open entry, 2xATR stop, 5-day hold"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-08T08:05:00-05:00",
+        "decision": "REJECT",
+        "id": "CX29",
+        "live_eligible": false,
+        "name": "Wu & Pinsky day/night session reversal, long-only spot BTC+ETH"
       }
     ],
     "calculation_notes": [
