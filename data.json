@@ -16,8 +16,8 @@
     "sha256": "5c50253a7f914b76d2ab282eb8e0b13c8645ed20f91614a1216f494a8ae394d6",
     "status": "ok"
   },
-  "built_at": "2026-12-08T08:05:02.671263-05:00",
-  "content_hash": "388abdd5f6c7e20086603495a69170f5b33f6d28eaf838a353defeb9cc5a8616",
+  "built_at": "2026-12-08T08:10:05.996918-05:00",
+  "content_hash": "af1668ae196d651be4a1bb6f5be70281b8535c0becfc656a6ea705c5fa5b06d0",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 119
+      "REJECT": 120
     },
     "approval_status": [
       {
@@ -1204,6 +1204,15 @@
         "live_eligible": false,
         "name": "Wu & Pinsky day/night session reversal, long-only spot BTC+ETH",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-08T08:10:00-05:00",
+        "decision": "REJECT",
+        "id": "SE48",
+        "live_eligible": false,
+        "name": "TriAnchor Elastic Reversion (exlux Pine v6 defaults), SPY 60m long-only, Exit B flat by close",
+        "score": 1
       }
     ],
     "as_of": "2026-12-07 16:42:20 ET",
@@ -1226,9 +1235,9 @@
       "tested": {
         "Crypto": 90,
         "Options": 27,
-        "Stocks & ETFs": 191
+        "Stocks & ETFs": 192
       },
-      "tested_total": 308
+      "tested_total": 309
     },
     "deterioration": {
       "flagged": [],
@@ -1265,12 +1274,12 @@
     ],
     "funnel": [
       {
-        "count": 308,
+        "count": 309,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 124,
+        "count": 125,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1328,7 +1337,7 @@
       },
       {
         "format": "int",
-        "hint": "119 rejected in approved_strategies.json",
+        "hint": "120 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1439,7 +1448,7 @@
     },
     "min_account": [
       {
-        "count": 242,
+        "count": 243,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5917,11 +5926,15 @@
       {
         "batch": "2026-12-08_CX29_CRYPTO_TESTER",
         "count": 1
+      },
+      {
+        "batch": "2026-12-08_SE48",
+        "count": 1
       }
     ],
     "score_counts": {
       "1": 149,
-      "2": 141,
+      "2": 142,
       "3": 11,
       "4": 2,
       "5": 5
@@ -6201,9 +6214,9 @@
         "status": "ok"
       },
       {
-        "bytes": 101968,
+        "bytes": 102935,
         "path": "approved_strategies.json",
-        "sha256": "c1964d0288b705ae07753f22d65b7427887c6c67e394c6bdd2ff97cc9efb5c69",
+        "sha256": "4d3c63bcdc77f63d61995fca3e279a49806d04386ffed82fdf2a646d5401c0b8",
         "status": "ok"
       },
       {
@@ -6267,9 +6280,9 @@
         "status": "ok"
       },
       {
-        "bytes": 206142,
+        "bytes": 207101,
         "path": "research/results_table.csv",
-        "sha256": "19a254470d46ebbda3607c14199795fcc31d11ea5ea35e20b55ca2a573345fdc",
+        "sha256": "418afdb64deafff2f610805b7237e42241814d50d8dd4fca7ea4b4e2c0b307c8",
         "status": "ok"
       },
       {
@@ -13769,7 +13782,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 119
+      "REJECT": 120
     },
     "approvals": [
       {
@@ -14763,6 +14776,14 @@
         "id": "CX29",
         "live_eligible": false,
         "name": "Wu & Pinsky day/night session reversal, long-only spot BTC+ETH"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-08T08:10:00-05:00",
+        "decision": "REJECT",
+        "id": "SE48",
+        "live_eligible": false,
+        "name": "TriAnchor Elastic Reversion (exlux Pine v6 defaults), SPY 60m long-only, Exit B flat by close"
       }
     ],
     "calculation_notes": [
