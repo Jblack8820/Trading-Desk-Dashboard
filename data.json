@@ -16,8 +16,8 @@
     "sha256": "5c50253a7f914b76d2ab282eb8e0b13c8645ed20f91614a1216f494a8ae394d6",
     "status": "ok"
   },
-  "built_at": "2026-12-08T00:50:03.817575-05:00",
-  "content_hash": "26c6fe77e67642cf21ba42c2cf65c595421a0caace55ca8676ecba9882459ac8",
+  "built_at": "2026-12-08T01:33:18.956821-05:00",
+  "content_hash": "c268cc768804853006c283a1b42b197e88ecf45afa556eb576baf36f98ae3f05",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 117
+      "REJECT": 118
     },
     "approval_status": [
       {
@@ -1186,6 +1186,15 @@
         "live_eligible": false,
         "name": "CX06B Turtle rules on Robinhood-listed crypto baskets (FULL15, NAMED7, PRE2026; not retuned)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-08T00:52:00-05:00",
+        "decision": "REJECT",
+        "id": "SE09",
+        "live_eligible": false,
+        "name": "Senior-insider Form 4 open-market buys >= $100k, ADV >= $20M, next-open entry, 2xATR stop, 5-day hold",
+        "score": 1
       }
     ],
     "as_of": "2026-12-07 16:42:20 ET",
@@ -1252,7 +1261,7 @@
         "source": "research/results_table.csv"
       },
       {
-        "count": 122,
+        "count": 123,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1310,7 +1319,7 @@
       },
       {
         "format": "int",
-        "hint": "117 rejected in approved_strategies.json",
+        "hint": "118 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -6179,9 +6188,9 @@
         "status": "ok"
       },
       {
-        "bytes": 100070,
+        "bytes": 101075,
         "path": "approved_strategies.json",
-        "sha256": "3bb26e2263075b7c8d7d4257eed28a3cf829db81d8cdd4dc502c8dff8a97a9ce",
+        "sha256": "18f4fa8321c29d2731c998f34498bbf1e36910caf524acbb2ee29d0395c68770",
         "status": "ok"
       },
       {
@@ -6251,9 +6260,9 @@
         "status": "ok"
       },
       {
-        "bytes": 8610,
+        "bytes": 9383,
         "path": "research/queue.md",
-        "sha256": "b9f74a85c27c6e986c7fba7ea6202ab84e6736fa2b73b4927e04e3cd70172a7d",
+        "sha256": "b5c7de02a7d5d008111b1e0f01a42aaf8e56e6e93226a9ae008b883e51361802",
         "status": "ok"
       },
       {
@@ -13747,7 +13756,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 117
+      "REJECT": 118
     },
     "approvals": [
       {
@@ -14725,6 +14734,14 @@
         "id": "CX28",
         "live_eligible": false,
         "name": "CX06B Turtle rules on Robinhood-listed crypto baskets (FULL15, NAMED7, PRE2026; not retuned)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-08T00:52:00-05:00",
+        "decision": "REJECT",
+        "id": "SE09",
+        "live_eligible": false,
+        "name": "Senior-insider Form 4 open-market buys >= $100k, ADV >= $20M, next-open entry, 2xATR stop, 5-day hold"
       }
     ],
     "calculation_notes": [
