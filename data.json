@@ -16,8 +16,8 @@
     "sha256": "5bdd042d9abd371f9a7110bcadcc76188bd4d1f524f4cd4a41d6f0814bbed316",
     "status": "ok"
   },
-  "built_at": "2026-12-08T14:35:09.907369-05:00",
-  "content_hash": "97a331e7bb513904d069344c1246dc0b0c1ab2a71cf3e9cfa2a779043fe2f889",
+  "built_at": "2026-12-08T16:26:42.992848-05:00",
+  "content_hash": "e1aa813f75b51dc5fc6d8448cf9e7bef2955ef57901e9b63606932021f661bd1",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -1300,6 +1300,7 @@
       }
     ],
     "issues": [
+      "mark_stale · PT-SB29-2026-10-30-001 · source paper_trades.json",
       "mark_stale · PT-SE01-2026-11-02-001 · source paper_trades.json",
       "mark_missing · PT-SB11-2026-11-18-001 · source paper_trades.json"
     ],
@@ -14795,6 +14796,11 @@
       "pending_strategies.json entries that already appear in approved_strategies.json (or a rejected/decided file) are shown with their decided status, not as pending."
     ],
     "issues": [
+      {
+        "issue": "mark_stale",
+        "source": "paper_trades.json",
+        "trade_id": "PT-SB29-2026-10-30-001"
+      },
       {
         "issue": "mark_stale",
         "source": "paper_trades.json",
