@@ -16,8 +16,8 @@
     "sha256": "5c50253a7f914b76d2ab282eb8e0b13c8645ed20f91614a1216f494a8ae394d6",
     "status": "ok"
   },
-  "built_at": "2026-12-07T16:45:02.542943-05:00",
-  "content_hash": "cd6f7caf7d81de668a32ab04d286ccbf06a7d37ab5bf0dc1f1e48aebbc53d592",
+  "built_at": "2026-12-08T00:50:03.817575-05:00",
+  "content_hash": "26c6fe77e67642cf21ba42c2cf65c595421a0caace55ca8676ecba9882459ac8",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -1208,9 +1208,9 @@
       "tested": {
         "Crypto": 89,
         "Options": 27,
-        "Stocks & ETFs": 190
+        "Stocks & ETFs": 191
       },
-      "tested_total": 306
+      "tested_total": 307
     },
     "deterioration": {
       "flagged": [],
@@ -1247,7 +1247,7 @@
     ],
     "funnel": [
       {
-        "count": 306,
+        "count": 307,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
@@ -1421,7 +1421,7 @@
     },
     "min_account": [
       {
-        "count": 240,
+        "count": 241,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5891,10 +5891,14 @@
       {
         "batch": "2026-12-07_CX28_CRYPTO_TESTER",
         "count": 1
+      },
+      {
+        "batch": "2026-12-08_SE09",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 147,
+      "1": 148,
       "2": 141,
       "3": 11,
       "4": 2,
@@ -6241,9 +6245,9 @@
         "status": "ok"
       },
       {
-        "bytes": 203954,
+        "bytes": 204977,
         "path": "research/results_table.csv",
-        "sha256": "72283b0fc3d57c2f74408c2ade716b08c35f230353ec84e4a1d110cdc3d2dc68",
+        "sha256": "18d91d261c4d995a0f79081e26cdf407101784d724efb99e04a7170760d67331",
         "status": "ok"
       },
       {
