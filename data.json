@@ -16,8 +16,8 @@
     "sha256": "5bdd042d9abd371f9a7110bcadcc76188bd4d1f524f4cd4a41d6f0814bbed316",
     "status": "ok"
   },
-  "built_at": "2026-12-09T07:55:03.271775-05:00",
-  "content_hash": "937c343dfbdf8aabae5a140188e94cf329b0b255a8a8d1772feb8afe5a7c8177",
+  "built_at": "2026-12-09T08:05:02.138345-05:00",
+  "content_hash": "36c035c859efb4fca351bd5924c3ab1c25a4ef04668429724464e6ff9bbbf3d3",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 120
+      "REJECT": 121
     },
     "approval_status": [
       {
@@ -1213,6 +1213,15 @@
         "live_eligible": false,
         "name": "TriAnchor Elastic Reversion (exlux Pine v6 defaults), SPY 60m long-only, Exit B flat by close",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-09T08:04:00-05:00",
+        "decision": "REJECT",
+        "id": "SE49",
+        "live_eligible": false,
+        "name": "Connors R3 (RSI2 3-day drop, entry <10, exit >70, close>SMA200), 25-ETF basket, 2x$100 slots, $10 close stop",
+        "score": 1
       }
     ],
     "as_of": "2026-12-08 16:00:00 ET",
@@ -1235,9 +1244,9 @@
       "tested": {
         "Crypto": 90,
         "Options": 27,
-        "Stocks & ETFs": 192
+        "Stocks & ETFs": 193
       },
-      "tested_total": 309
+      "tested_total": 310
     },
     "deterioration": {
       "flagged": [],
@@ -1274,12 +1283,12 @@
     ],
     "funnel": [
       {
-        "count": 309,
+        "count": 310,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 125,
+        "count": 126,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1337,7 +1346,7 @@
       },
       {
         "format": "int",
-        "hint": "120 rejected in approved_strategies.json",
+        "hint": "121 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1448,7 +1457,7 @@
     },
     "min_account": [
       {
-        "count": 243,
+        "count": 244,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5930,11 +5939,15 @@
       {
         "batch": "2026-12-08_SE48",
         "count": 1
+      },
+      {
+        "batch": "2026-12-09_SE49",
+        "count": 1
       }
     ],
     "score_counts": {
       "1": 149,
-      "2": 142,
+      "2": 143,
       "3": 11,
       "4": 2,
       "5": 5
@@ -6214,9 +6227,9 @@
         "status": "ok"
       },
       {
-        "bytes": 102935,
+        "bytes": 103964,
         "path": "approved_strategies.json",
-        "sha256": "4d3c63bcdc77f63d61995fca3e279a49806d04386ffed82fdf2a646d5401c0b8",
+        "sha256": "08dbf2989e452ff9fd7c2aa1c58e2fb027c606f2235c4aa706048f7db2913a99",
         "status": "ok"
       },
       {
@@ -6280,15 +6293,15 @@
         "status": "ok"
       },
       {
-        "bytes": 207101,
+        "bytes": 208063,
         "path": "research/results_table.csv",
-        "sha256": "418afdb64deafff2f610805b7237e42241814d50d8dd4fca7ea4b4e2c0b307c8",
+        "sha256": "5c622ad7e71c72302128153d183b6fc69e93e19d0b04c99c4e6738a61a4cb619",
         "status": "ok"
       },
       {
-        "bytes": 10484,
+        "bytes": 11084,
         "path": "research/queue.md",
-        "sha256": "d647ce45a83d25b2c0e0480f73b92e8c202a1c570b1a397eb454dfbb98679d2f",
+        "sha256": "56e798289a2228a9b14fb91c84a1cb2625b116a4db6f1a86743b947f3a5af4eb",
         "status": "ok"
       },
       {
@@ -13782,7 +13795,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 120
+      "REJECT": 121
     },
     "approvals": [
       {
@@ -14784,6 +14797,14 @@
         "id": "SE48",
         "live_eligible": false,
         "name": "TriAnchor Elastic Reversion (exlux Pine v6 defaults), SPY 60m long-only, Exit B flat by close"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-09T08:04:00-05:00",
+        "decision": "REJECT",
+        "id": "SE49",
+        "live_eligible": false,
+        "name": "Connors R3 (RSI2 3-day drop, entry <10, exit >70, close>SMA200), 25-ETF basket, 2x$100 slots, $10 close stop"
       }
     ],
     "calculation_notes": [
