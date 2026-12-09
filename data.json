@@ -16,8 +16,8 @@
     "sha256": "5bdd042d9abd371f9a7110bcadcc76188bd4d1f524f4cd4a41d6f0814bbed316",
     "status": "ok"
   },
-  "built_at": "2026-12-09T08:05:02.138345-05:00",
-  "content_hash": "36c035c859efb4fca351bd5924c3ab1c25a4ef04668429724464e6ff9bbbf3d3",
+  "built_at": "2026-12-09T08:10:08.454157-05:00",
+  "content_hash": "909ff5938179b3583ad64fb07708e73fcd40672a0dddbf4294f23bb5becd15cf",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 121
+      "REJECT": 122
     },
     "approval_status": [
       {
@@ -1222,6 +1222,15 @@
         "live_eligible": false,
         "name": "Connors R3 (RSI2 3-day drop, entry <10, exit >70, close>SMA200), 25-ETF basket, 2x$100 slots, $10 close stop",
         "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-09T08:08:00-05:00",
+        "decision": "REJECT",
+        "id": "CX30",
+        "live_eligible": false,
+        "name": "Crypto RSI + SMA200 + ADX filtered long-only spot (scanner-rebuilt exit), $100 slots",
+        "score": 1
       }
     ],
     "as_of": "2026-12-08 16:00:00 ET",
@@ -1242,11 +1251,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 90,
+        "Crypto": 91,
         "Options": 27,
         "Stocks & ETFs": 193
       },
-      "tested_total": 310
+      "tested_total": 311
     },
     "deterioration": {
       "flagged": [],
@@ -1283,12 +1292,12 @@
     ],
     "funnel": [
       {
-        "count": 310,
+        "count": 311,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 126,
+        "count": 127,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1346,7 +1355,7 @@
       },
       {
         "format": "int",
-        "hint": "121 rejected in approved_strategies.json",
+        "hint": "122 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1457,7 +1466,7 @@
     },
     "min_account": [
       {
-        "count": 244,
+        "count": 245,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5943,12 +5952,16 @@
       {
         "batch": "2026-12-09_SE49",
         "count": 1
+      },
+      {
+        "batch": "2026-12-09_CX30_CRYPTO_TESTER",
+        "count": 1
       }
     ],
     "score_counts": {
       "1": 149,
       "2": 143,
-      "3": 11,
+      "3": 12,
       "4": 2,
       "5": 5
     },
@@ -6227,9 +6240,9 @@
         "status": "ok"
       },
       {
-        "bytes": 103964,
+        "bytes": 104912,
         "path": "approved_strategies.json",
-        "sha256": "08dbf2989e452ff9fd7c2aa1c58e2fb027c606f2235c4aa706048f7db2913a99",
+        "sha256": "0119e8fe164d2077abe4cb04ff03485b97960294f07f057d163befa259b52de3",
         "status": "ok"
       },
       {
@@ -6293,9 +6306,9 @@
         "status": "ok"
       },
       {
-        "bytes": 208063,
+        "bytes": 209222,
         "path": "research/results_table.csv",
-        "sha256": "5c622ad7e71c72302128153d183b6fc69e93e19d0b04c99c4e6738a61a4cb619",
+        "sha256": "93c9f2e4d9ab5e839b3ee70c3e835ed9ae7bc6801a51bb1bc766b2f85379156c",
         "status": "ok"
       },
       {
@@ -13795,7 +13808,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 121
+      "REJECT": 122
     },
     "approvals": [
       {
@@ -14805,6 +14818,14 @@
         "id": "SE49",
         "live_eligible": false,
         "name": "Connors R3 (RSI2 3-day drop, entry <10, exit >70, close>SMA200), 25-ETF basket, 2x$100 slots, $10 close stop"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-09T08:08:00-05:00",
+        "decision": "REJECT",
+        "id": "CX30",
+        "live_eligible": false,
+        "name": "Crypto RSI + SMA200 + ADX filtered long-only spot (scanner-rebuilt exit), $100 slots"
       }
     ],
     "calculation_notes": [
