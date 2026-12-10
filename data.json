@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10 10:30:01 ET",
+  "as_of": "2026-12-10 10:42:36 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -16,8 +16,8 @@
     "sha256": "780a659d459c549baeefbff102d0db54d5c10898c7d97c776496aad1f24d12cf",
     "status": "ok"
   },
-  "built_at": "2026-12-10T10:30:18.878476-05:00",
-  "content_hash": "8c43567f39a449a95eb42e2dd96f5ff4945ec1aa6a12d7ebbe57c4c23dab54f3",
+  "built_at": "2026-12-10T10:42:51.216400-05:00",
+  "content_hash": "02082b20296b87d8a785386a3c94f44bd338ff00f77f94a51e411fcc56d3d5fc",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -1242,8 +1242,8 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-10 10:30:01 ET",
-    "as_of_source": "mark PT-SB29-2026-10-30-001",
+    "as_of": "2026-12-10 10:42:36 ET",
+    "as_of_source": "watch_levels.json generated_at",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
@@ -1279,7 +1279,7 @@
         "source": "risk_decisions.json"
       },
       {
-        "as_of": "2026-12-10T08:28:38.617884-05:00",
+        "as_of": "2026-12-10T10:42:36.919060-05:00",
         "label": "Watch levels",
         "source": "watch_levels.json"
       },
@@ -6094,7 +6094,7 @@
     "usage_source": "USAGE_RULES.md",
     "watcher": {
       "freshness": "recent",
-      "generated_at": "2026-12-10T08:28:38.617884-05:00",
+      "generated_at": "2026-12-10T10:42:36.919060-05:00",
       "level_count": 8,
       "levels": [
         {
@@ -6152,7 +6152,7 @@
           "enabled": true,
           "id": "NC06-TLT-WINDOW-2026-12-23",
           "kind": "calendar_window",
-          "level": 80.38,
+          "level": 81.07,
           "strategy_id": "NC06",
           "ticker": "TLT",
           "trigger": "calendar"
@@ -6164,7 +6164,7 @@
           "enabled": true,
           "id": "SB29-SPY-REBALANCE-20261130",
           "kind": "monthly_rebalance_window",
-          "level": 724.359985,
+          "level": 724.75,
           "strategy_id": "SB29",
           "ticker": "SPY",
           "trigger": "calendar"
@@ -6176,7 +6176,7 @@
           "enabled": true,
           "id": "SB29-TLT-REBALANCE-20261130",
           "kind": "monthly_rebalance_window",
-          "level": 80.379997,
+          "level": 81.07,
           "strategy_id": "SB29",
           "ticker": "TLT",
           "trigger": "calendar"
@@ -6188,7 +6188,7 @@
           "enabled": true,
           "id": "SB29-GLD-REBALANCE-20261130",
           "kind": "monthly_rebalance_window",
-          "level": 344.609985,
+          "level": 352.709991,
           "strategy_id": "SB29",
           "ticker": "GLD",
           "trigger": "calendar"
@@ -6260,9 +6260,9 @@
         "status": "ok"
       },
       {
-        "bytes": 9937,
+        "bytes": 9929,
         "path": "watch_levels.json",
-        "sha256": "ba4222df6e6ae65b0d8a52217711b88b29f6046dc9ba62994c6dba596b1926ea",
+        "sha256": "ba6dc803491e64ab663d45e73d36328129066db689261d8f6499d9bd6c41e33c",
         "status": "ok"
       },
       {
@@ -15183,12 +15183,12 @@
     "watch": {
       "coverage_complete": null,
       "freshness": {
-        "et": "2026-12-10T08:28:38.617884-05:00",
-        "source": "2026-12-10T08:28:38.617884-05:00",
+        "et": "2026-12-10T10:42:36.919060-05:00",
+        "source": "2026-12-10T10:42:36.919060-05:00",
         "status": "recent"
       },
       "gaps": null,
-      "generated_at": "2026-12-10T08:28:38.617884-05:00",
+      "generated_at": "2026-12-10T10:42:36.919060-05:00",
       "levels": [
         {
           "bar": "daily_close",
@@ -15273,7 +15273,7 @@
           "id": "NC06-TLT-WINDOW-2026-12-23",
           "invalidation_rule": "Always-invested calendar strategy; official last-five-session timing. No fabricated price stop.",
           "kind": "calendar_window",
-          "level": 80.38,
+          "level": 81.07,
           "near_pct": 0,
           "price_source": "Yahoo",
           "start": "2026-12-23T16:00:00-05:00",
@@ -15290,11 +15290,11 @@
           "id": "SB29-SPY-REBALANCE-20261130",
           "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
           "kind": "monthly_rebalance_window",
-          "level": 724.359985,
+          "level": 724.75,
           "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=724.36; TLT=80.38; GLD=344.61",
+          "reference_leg_prices_soft": "SPY=724.75; TLT=81.07; GLD=352.71",
           "start": "2026-11-30T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "SPY",
@@ -15309,11 +15309,11 @@
           "id": "SB29-TLT-REBALANCE-20261130",
           "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
           "kind": "monthly_rebalance_window",
-          "level": 80.379997,
+          "level": 81.07,
           "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=724.36; TLT=80.38; GLD=344.61",
+          "reference_leg_prices_soft": "SPY=724.75; TLT=81.07; GLD=352.71",
           "start": "2026-11-30T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "TLT",
@@ -15328,11 +15328,11 @@
           "id": "SB29-GLD-REBALANCE-20261130",
           "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
           "kind": "monthly_rebalance_window",
-          "level": 344.609985,
+          "level": 352.709991,
           "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=724.36; TLT=80.38; GLD=344.61",
+          "reference_leg_prices_soft": "SPY=724.75; TLT=81.07; GLD=352.71",
           "start": "2026-11-30T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "GLD",
