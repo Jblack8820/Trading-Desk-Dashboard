@@ -16,8 +16,8 @@
     "sha256": "780a659d459c549baeefbff102d0db54d5c10898c7d97c776496aad1f24d12cf",
     "status": "ok"
   },
-  "built_at": "2026-12-10T15:30:23.873181-05:00",
-  "content_hash": "e514a0700caf07e577fb5d9387a18119b0614250f1d962a99a050868d8bf9fd1",
+  "built_at": "2026-12-11T07:55:05.279768-05:00",
+  "content_hash": "d888420702b011f90d1b6080df904970452192d6dd327c685040a00777dddccd",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -6326,9 +6326,9 @@
         "status": "ok"
       },
       {
-        "bytes": 11710,
+        "bytes": 12681,
         "path": "research/queue.md",
-        "sha256": "76cef82911db71d8178f1cdecd47f3fea092c49d6710e70eb2fa8dde17da331d",
+        "sha256": "57c6da5e5b9d667d99822133670d89c4c2550d011071bc7ee7557d8b2da948f7",
         "status": "ok"
       },
       {
