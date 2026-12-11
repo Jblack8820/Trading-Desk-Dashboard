@@ -16,8 +16,8 @@
     "sha256": "780a659d459c549baeefbff102d0db54d5c10898c7d97c776496aad1f24d12cf",
     "status": "ok"
   },
-  "built_at": "2026-12-11T08:05:04.087626-05:00",
-  "content_hash": "0da6712cbd489411fa32abb1225805d0e828fa14daf5934949332e258bb0ffe0",
+  "built_at": "2026-12-11T08:10:02.166221-05:00",
+  "content_hash": "04cc6590f9d2e0f7df3c1f5ec0fd98d62691c87225edc46dc47779e062cd5af3",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 123
+      "REJECT": 129
     },
     "approval_status": [
       {
@@ -1240,6 +1240,60 @@
         "live_eligible": false,
         "name": "Connors RSI(4) 25/55 above SMA200, 25-ETF basket, scale-on, 2x$100 slots, T+1 cash",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-11T08:06:00-05:00",
+        "decision": "REJECT",
+        "id": "SE53",
+        "live_eligible": false,
+        "name": "GLD NR7-style narrow range above SMA200, buy close, exit first close above prior high, 1x$100 slot, $10 close stop",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-11T08:06:00-05:00",
+        "decision": "REJECT",
+        "id": "SE54",
+        "live_eligible": false,
+        "name": "5-day-low close buy on 4-ETF universe, exit first non-5-day-low close, 2x$100 slots ranked by 1-day drop, $10 close stop",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-11T08:07:00-05:00",
+        "decision": "REJECT",
+        "id": "SE52",
+        "live_eligible": false,
+        "name": "Bollinger(20,2) close below lower band, buy close, 9 sector SPDRs, k2.0_x20_trendoff, $10 close stop",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-11T08:07:00-05:00",
+        "decision": "REJECT",
+        "id": "SE55",
+        "live_eligible": false,
+        "name": "FEZ low-ATR pullback (ATR14 <= 25th pct of 252, close<SMA20, close>SMA200), buy next open",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-11T08:09:00-05:00",
+        "decision": "REJECT",
+        "id": "SE51",
+        "live_eligible": false,
+        "name": "VIX 20d-high + VIX RSI(5)>=75 -> buy SPY at close, exit close > prior high",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-11T08:09:00-05:00",
+        "decision": "REJECT",
+        "id": "SE56",
+        "live_eligible": false,
+        "name": "VIX-adjusted lookback momentum rotation SPY/GLD/EFA, month-end, one $100 slot",
+        "score": 1
       }
     ],
     "as_of": "2026-12-10 15:30:13 ET",
@@ -1262,9 +1316,9 @@
       "tested": {
         "Crypto": 91,
         "Options": 27,
-        "Stocks & ETFs": 196
+        "Stocks & ETFs": 200
       },
-      "tested_total": 314
+      "tested_total": 318
     },
     "deterioration": {
       "flagged": [],
@@ -1301,12 +1355,12 @@
     ],
     "funnel": [
       {
-        "count": 314,
+        "count": 318,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 128,
+        "count": 134,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1365,7 +1419,7 @@
       },
       {
         "format": "int",
-        "hint": "123 rejected in approved_strategies.json",
+        "hint": "129 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1476,7 +1530,7 @@
     },
     "min_account": [
       {
-        "count": 248,
+        "count": 252,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5796,6 +5850,10 @@
         "count": 2
       },
       {
+        "batch": "2026-12-11_SE51-56",
+        "count": 2
+      },
+      {
         "batch": "2026-10-31e",
         "count": 1
       },
@@ -5978,11 +6036,19 @@
       {
         "batch": "2026-12-11_SE54",
         "count": 1
+      },
+      {
+        "batch": "2026-12-11_SE52",
+        "count": 1
+      },
+      {
+        "batch": "2026-12-11_SE55",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 149,
-      "2": 146,
+      "1": 152,
+      "2": 147,
       "3": 12,
       "4": 2,
       "5": 5
@@ -6262,9 +6328,9 @@
         "status": "ok"
       },
       {
-        "bytes": 105819,
+        "bytes": 110971,
         "path": "approved_strategies.json",
-        "sha256": "28b1d96435aa9a676a5b49fe15348c9a249af1447258136b3c65e61de652c614",
+        "sha256": "b62fa65e0b98b6e83f17ca993b32cb44f33bde3903c59ce65280ec9710358028",
         "status": "ok"
       },
       {
@@ -6328,15 +6394,15 @@
         "status": "ok"
       },
       {
-        "bytes": 211885,
+        "bytes": 215554,
         "path": "research/results_table.csv",
-        "sha256": "f665e6a2412fb9348de0dbb023b572821b89029fe0c6972a198bb49895ead496",
+        "sha256": "c9c7ba8e7b821d69a4ecc5b998d0e3dea873db572d39393a0b3d462cecb4b9c0",
         "status": "ok"
       },
       {
-        "bytes": 13973,
+        "bytes": 16700,
         "path": "research/queue.md",
-        "sha256": "5fe97cb9af7103eac3de37ec557fd1f3561fb2037b57b08fbc0ebd1af6ae19fc",
+        "sha256": "a9769aa95e277c933ca54485cec865b906bfce044750237c8eb1a50cf810ac18",
         "status": "ok"
       },
       {
@@ -13830,7 +13896,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 123
+      "REJECT": 129
     },
     "approvals": [
       {
@@ -14856,6 +14922,54 @@
         "id": "SE50",
         "live_eligible": false,
         "name": "Connors RSI(4) 25/55 above SMA200, 25-ETF basket, scale-on, 2x$100 slots, T+1 cash"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-11T08:06:00-05:00",
+        "decision": "REJECT",
+        "id": "SE53",
+        "live_eligible": false,
+        "name": "GLD NR7-style narrow range above SMA200, buy close, exit first close above prior high, 1x$100 slot, $10 close stop"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-11T08:06:00-05:00",
+        "decision": "REJECT",
+        "id": "SE54",
+        "live_eligible": false,
+        "name": "5-day-low close buy on 4-ETF universe, exit first non-5-day-low close, 2x$100 slots ranked by 1-day drop, $10 close stop"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-11T08:07:00-05:00",
+        "decision": "REJECT",
+        "id": "SE52",
+        "live_eligible": false,
+        "name": "Bollinger(20,2) close below lower band, buy close, 9 sector SPDRs, k2.0_x20_trendoff, $10 close stop"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-11T08:07:00-05:00",
+        "decision": "REJECT",
+        "id": "SE55",
+        "live_eligible": false,
+        "name": "FEZ low-ATR pullback (ATR14 <= 25th pct of 252, close<SMA20, close>SMA200), buy next open"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-11T08:09:00-05:00",
+        "decision": "REJECT",
+        "id": "SE51",
+        "live_eligible": false,
+        "name": "VIX 20d-high + VIX RSI(5)>=75 -> buy SPY at close, exit close > prior high"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-11T08:09:00-05:00",
+        "decision": "REJECT",
+        "id": "SE56",
+        "live_eligible": false,
+        "name": "VIX-adjusted lookback momentum rotation SPY/GLD/EFA, month-end, one $100 slot"
       }
     ],
     "calculation_notes": [
