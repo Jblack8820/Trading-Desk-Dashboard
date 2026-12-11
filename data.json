@@ -16,8 +16,8 @@
     "sha256": "780a659d459c549baeefbff102d0db54d5c10898c7d97c776496aad1f24d12cf",
     "status": "ok"
   },
-  "built_at": "2026-12-11T07:55:05.279768-05:00",
-  "content_hash": "d888420702b011f90d1b6080df904970452192d6dd327c685040a00777dddccd",
+  "built_at": "2026-12-11T08:05:04.087626-05:00",
+  "content_hash": "0da6712cbd489411fa32abb1225805d0e828fa14daf5934949332e258bb0ffe0",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -1262,9 +1262,9 @@
       "tested": {
         "Crypto": 91,
         "Options": 27,
-        "Stocks & ETFs": 194
+        "Stocks & ETFs": 196
       },
-      "tested_total": 312
+      "tested_total": 314
     },
     "deterioration": {
       "flagged": [],
@@ -1301,7 +1301,7 @@
     ],
     "funnel": [
       {
-        "count": 312,
+        "count": 314,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
@@ -1476,7 +1476,7 @@
     },
     "min_account": [
       {
-        "count": 246,
+        "count": 248,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5970,11 +5970,19 @@
       {
         "batch": "2026-12-09_SE49-50",
         "count": 1
+      },
+      {
+        "batch": "2026-12-11_SE53",
+        "count": 1
+      },
+      {
+        "batch": "2026-12-11_SE54",
+        "count": 1
       }
     ],
     "score_counts": {
       "1": 149,
-      "2": 144,
+      "2": 146,
       "3": 12,
       "4": 2,
       "5": 5
@@ -6320,15 +6328,15 @@
         "status": "ok"
       },
       {
-        "bytes": 210059,
+        "bytes": 211885,
         "path": "research/results_table.csv",
-        "sha256": "da61c3cbc19f27aefa19742fa6d5f65bf9b7778b6acef0361437aa1bcf97ab17",
+        "sha256": "f665e6a2412fb9348de0dbb023b572821b89029fe0c6972a198bb49895ead496",
         "status": "ok"
       },
       {
-        "bytes": 12681,
+        "bytes": 13973,
         "path": "research/queue.md",
-        "sha256": "57c6da5e5b9d667d99822133670d89c4c2550d011071bc7ee7557d8b2da948f7",
+        "sha256": "5fe97cb9af7103eac3de37ec557fd1f3561fb2037b57b08fbc0ebd1af6ae19fc",
         "status": "ok"
       },
       {
