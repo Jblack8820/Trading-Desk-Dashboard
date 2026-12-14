@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14 08:32:31 ET",
+  "as_of": "2026-12-14 10:38:02 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -16,8 +16,8 @@
     "sha256": "4bf9e3aa50f8f3605cf6ef1f6684a4c4f28211ef74872e79fa159966b72a0de0",
     "status": "ok"
   },
-  "built_at": "2026-12-14T08:35:03.184465-05:00",
-  "content_hash": "f82f59d0d84ec6d2cafc3e78c49e7010679747fc4343488008175009418d39a5",
+  "built_at": "2026-12-14T10:38:18.957682-05:00",
+  "content_hash": "e1eb2baa512378d9efbaa687fcddf50dcdbedeeb339201014cc565819ee267b5",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -1332,7 +1332,7 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-14 08:32:31 ET",
+    "as_of": "2026-12-14 10:38:02 ET",
     "as_of_source": "watch_levels.json generated_at",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
@@ -1369,7 +1369,7 @@
         "source": "risk_decisions.json"
       },
       {
-        "as_of": "2026-12-14T08:32:31.207880-05:00",
+        "as_of": "2026-12-14T10:38:02.717689-05:00",
         "label": "Watch levels",
         "source": "watch_levels.json"
       },
@@ -6188,7 +6188,7 @@
     "usage_source": "USAGE_RULES.md",
     "watcher": {
       "freshness": "recent",
-      "generated_at": "2026-12-14T08:32:31.207880-05:00",
+      "generated_at": "2026-12-14T10:38:02.717689-05:00",
       "level_count": 8,
       "levels": [
         {
@@ -6356,7 +6356,7 @@
       {
         "bytes": 9937,
         "path": "watch_levels.json",
-        "sha256": "70af91271c3c86b9594d1b665600f1a6d5ae76dd116ccd4ad80085f338091e27",
+        "sha256": "21f64478f00ca4a46cb95ef809c4e81a329a73273a6e8c9272a13ea2cf733b25",
         "status": "ok"
       },
       {
@@ -15357,12 +15357,12 @@
     "watch": {
       "coverage_complete": null,
       "freshness": {
-        "et": "2026-12-14T08:32:31.207880-05:00",
-        "source": "2026-12-14T08:32:31.207880-05:00",
+        "et": "2026-12-14T10:38:02.717689-05:00",
+        "source": "2026-12-14T10:38:02.717689-05:00",
         "status": "recent"
       },
       "gaps": null,
-      "generated_at": "2026-12-14T08:32:31.207880-05:00",
+      "generated_at": "2026-12-14T10:38:02.717689-05:00",
       "levels": [
         {
           "bar": "daily_close",
