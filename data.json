@@ -11,13 +11,13 @@
     "TRADE_MANAGER"
   ],
   "briefing_head": {
-    "head": "# Morning Briefing: Fri Dec 11, 2026\nWritten ~8:35 AM ET by BRIEFING. Live ES/NQ/VIX/CL/GC prices come from the Yahoo chart, which is delayed about 10 minutes (~8:10 AM ET). The ON window (6 PM Thu to 8:00 AM ET), the Thu Dec 10 RTH bars, and the ETF/VIX/BTC closes come from the prefetch cache (built 8:10 AM ET; status live; no errors or issues; completed bars). The ON numbers are from a window that is still in progress.\n\n## ES/NQ bias, levels, overnight\n- **Bias: neutral to short; this is a bounce attempt after the rout.** ES is 7049.5 (vs the 7053 settle) and NQ is 26056.5 (vs 26015). Futures were as much as -0.8% (ES) and -1.4% (NQ) in Europe, then recovered as WTI fell ~5–6% on an eroding Iran/Israel risk premium (per investingLive and Barchart). ERCOT delaying 18 AI projects (~11 GW) hit early (per Barchart). Below the ON mids, lean short. Holding above Thu's close allows a run at the ON highs.\n- ES: last 7049.5 | ON H/L 7083.25 / 6990.5 (mid 7036.75) | Thu RTH O/H/L/C 7197 / 7273.75 / 7044.25 / 7051\n- NQ: last 26056.5 | ON H/L 26198.75 / 25638.25 (mid 25918.5) | Thu RTH O/H/L/C 26588 / 27030.75 / 25968.5 / 26003\n- VIX 26.16 (Thu close 26.23). WTI 78.21. Gold futures 3742.2. 10y 4.929% at Thu's close (^TNX); per investingLive it is ~4.905% this morning.\n\n## Prior-day recap (Thu Dec 10)\nPer Reuters, the S&P 500 fell 2.91% to 7,046.57 and the Dow fell 3.13% to 49,148.59, its biggest one-day drop since Nov 5. IT was the weakest sector at -3.8%. The trigger was Nvidia-backed Nscale pausing its WV data center for lack of financing. Moves: NVDA -5.5%, CAT -7.8%, NBIS -9.9%, CRWV -6.4%, AMAT ~-9%, SNDK -8%, CIEN -11% (on earnings). CPI (Nov) came in at -0.1% m/m and 3.7% y/y, with core at +0.2% m/m and 2.9% y/y, all in line (per Barchart). Claims were 193K. After Wednesday's 25 bp hike, MS and Barclays now see at least 2 hikes in 2027. ES finished at its lows: 7051 against a 7044.25–7273.75 range. Cache closes: SPY 703.50 (-2.9%), TLT 81.55 (+0.6%), GLD 338.14 (-4.1%), VIX 26.23 (Wed 20.73), BTC 46,631 (-0.5%).\n\n## Desk activity\n- There were no new fills or trades since Dec 9; paper_trades.json has had no new entries since Nov 18. Another bot updated approved_strategies.json at 08:08 today (not re-tallied here) and watch_levels.json on Dec 10 at 10:42. BRIEFING placed no trades.\n- The month-end regime is unchanged (Nov): QQQ is BELOW its 10-month SMA (-3.5%), with breadth 4/22.\n",
+    "head": "# Morning Briefing: Mon Dec 14, 2026\nWritten ~8:35 AM ET by BRIEFING. Live ES/NQ/VIX/CL/GC/ETH prices come from the Yahoo chart, which is delayed about 10 minutes (last bar 8:13 AM ET). The ON window (6 PM Sun to 8:13 AM ET), the Fri Dec 11 RTH bars, and the ETF/VIX/BTC closes come from the prefetch cache (built 8:23 AM ET; status live; no errors or issues). The ON window is still in progress.\n\n## ES/NQ bias, levels, overnight\n- **Bias: neutral to long above the ON mids. There's a Santa-rally attempt after a -3.2% week.** ES is 7145 (+1.1% vs the 7067.5 Fri RTH close) and NQ is 26329.75 (about flat vs 26317). ES is near its ON high while NQ fades below its mid. That divergence suggests caution on NQ ahead of ORCL AMC. Above Fri's RTH highs (7128.75 / 26520.75), continuation is favored. Below the ON mids, look for a retest of the ON lows.\n- ES: last 7145 | ON H/L 7167.25 / 7073.75 (mid 7120.5) | Fri RTH O/H/L/C 7042 / 7128.75 / 7031.75 / 7067.5\n- NQ: last 26329.75 | ON H/L 26560 / 26247.25 (mid 26403.6) | Fri RTH O/H/L/C 26041.5 / 26520.75 / 25961 / 26317\n- VIX 23.65 (Fri close 23.25). WTI 77.68. Gold futures 3719.7 (-0.6%). 10y: Yahoo's ^TNX didn't return data, so it's unverified.\n\n## Prior-day recap (Fri Dec 11)\nPer Reuters, the S&P rose 0.28% to 7,066.17, the Nasdaq rose 1.09% to 23,587.96, and the Dow fell 0.31% to 48,993.88. For the week, the S&P was -3.2%, the Nasdaq -2.5% and the Dow -3.5%. The SOX gained 4.2% and NVDA 1.4% (NVDA was down >8% on the week). Neoclouds lagged: IREN -12%, CRWV -7%, NBIS -6.6%. Banks are now in a bear market (-20.6% from the high). WTI fell 5.75% to $77.20 after the House vote to curb the Iran war and Netanyahu's ouster. Hawkish Waller and Cook trimmed gains late; CME shows 80.4% odds of a January hike. Cache closes: SPY 705.29 (+0.25%), TLT 81.78 (+0.3%), GLD 340.79 (+0.8%), VIX 23.25 (Thu 26.23). BTC was 46,811 on the Dec 13 UTC bar (-1.6%).\n\n## Desk activity\n- There were no new fills, closes or positions. paper_trades.json has had no entries since Nov 18. STRATEGY_APPROVER rejected SE57, SE58, SE59 and CX31 at 8:06–8:10 AM today, all for failing gates. The approved list is SB26, SB29, NC06 and CX06B (PAPER_APPROVED), with SB11 PAUSED. BRIEFING placed no trades.\n- Month-end regime unchanged (Nov): QQQ BELOW 10-month SMA (-3.5%), breadth 4/22. Next refresh Fri Jan 1 is a holiday → Mon Jan 4.\n",
     "path": "desk/daily_briefing.md",
-    "sha256": "34218753bd8f6c489c5c8d7ae0ada49ec8effb46b02cad29f041754c774678f8",
+    "sha256": "4bf9e3aa50f8f3605cf6ef1f6684a4c4f28211ef74872e79fa159966b72a0de0",
     "status": "ok"
   },
-  "built_at": "2026-12-14T08:10:04.148743-05:00",
-  "content_hash": "ce23710ecb12b4553ba279d2d4317f3b1b4619ab1c64c3ca2a4ae05710e3d1e1",
+  "built_at": "2026-12-14T08:25:02.072478-05:00",
+  "content_hash": "1e5e81a6278022e6add64718448a21978c31cd1caf123f31e583868aa614c55e",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -1379,7 +1379,7 @@
         "source": "daily_regime.md"
       },
       {
-        "as_of": "Mon Dec 7, 2026, ~8:28 AM ET (by BRIEFING). Next refresh: Mon Dec 14 (weekly).",
+        "as_of": "Mon Dec 14, 2026, ~8:35 AM ET (by BRIEFING). Next refresh: Mon Dec 21 (weekly).",
         "label": "Events calendar",
         "source": "events_calendar.md"
       },
@@ -5462,148 +5462,116 @@
       }
     ],
     "regime": {
-      "briefing_head": "# Morning Briefing: Fri Dec 11, 2026\nWritten ~8:35 AM ET by BRIEFING. Live ES/NQ/VIX/CL/GC prices come from the Yahoo chart, which is delayed about 10 minutes (~8:10 AM ET). The ON window (6 PM Thu to 8:00 AM ET), the Thu Dec 10 RTH bars, and the ETF/VIX/BTC closes come from the prefetch cache (built 8:10 AM ET; status live; no errors or issues; completed bars). The ON numbers are from a window that is still in progress.\n\n## ES/NQ bias, levels, overnight\n- **Bias: neutral to short; this is a bounce attempt after the rout.** ES is 7049.5 (vs the 7053 settle) and NQ is 26056.5 (vs 26015). Futures were as much as -0.8% (ES) and -1.4% (NQ) in Europe, then recovered as WTI fell ~5–6% on an eroding Iran/Israel risk premium (per investingLive and Barchart). ERCOT delaying 18 AI projects (~11 GW) hit early (per Barchart). Below the ON mids, lean short. Holding above Thu's close allows a run at the ON highs.\n- ES: last 7049.5 | ON H/L 7083.25 / 6990.5 (mid 7036.75) | Thu RTH O/H/L/C 7197 / 7273.75 / 7044.25 / 7051\n- NQ: last 26056.5 | ON H/L 26198.75 / 25638.25 (mid 25918.5) | Thu RTH O/H/L/C 26588 / 27030.75 / 25968.5 / 26003\n- VIX 26.16 (Thu close 26.23). WTI 78.21. Gold futures 3742.2. 10y 4.929% at Thu's close (^TNX); per investingLive it is ~4.905% this morning.\n\n## Prior-day recap (Thu Dec 10)\nPer Reuters, the S&P 500 fell 2.91% to 7,046.57 and the Dow fell 3.13% to 49,148.59, its biggest one-day drop since Nov 5. IT was the weakest sector at -3.8%. The trigger was Nvidia-backed Nscale pausing its WV data center for lack of financing. Moves: NVDA -5.5%, CAT -7.8%, NBIS -9.9%, CRWV -6.4%, AMAT ~-9%, SNDK -8%, CIEN -11% (on earnings). CPI (Nov) came in at -0.1% m/m and 3.7% y/y, with core at +0.2% m/m and 2.9% y/y, all in line (per Barchart). Claims were 193K. After Wednesday's 25 bp hike, MS and Barclays now see at least 2 hikes in 2027. ES finished at its lows: 7051 against a 7044.25–7273.75 range. Cache closes: SPY 703.50 (-2.9%), TLT 81.55 (+0.6%), GLD 338.14 (-4.1%), VIX 26.23 (Wed 20.73), BTC 46,631 (-0.5%).\n\n## Desk activity\n- There were no new fills or trades since Dec 9; paper_trades.json has had no new entries since Nov 18. Another bot updated approved_strategies.json at 08:08 today (not re-tallied here) and watch_levels.json on Dec 10 at 10:42. BRIEFING placed no trades.\n- The month-end regime is unchanged (Nov): QQQ is BELOW its 10-month SMA (-3.5%), with breadth 4/22.\n\n## Strategy recap\n| Strategy | Trades | W/L | Win rate | P&L | Flag |\n|---|---|---|---|---|---|\n| SB29 risk-premia (paper) | 1 open | 0/0 | n/a | Basket ~$77.63 at Thu closes (-$2.37, -2.97%; my calc, the file mark is still Dec 8) | Watch: ~$5.63 above the $72 stop. GLD -4.1% is the drag |\n| SB11 NY-open sweep (paper) | 1 closed | 0/1 | 0% | -$0.47 (-0.68R) | No pause flag (n=1) |\n| SE01 (tester only, closed) | 1 closed | 1/0 | 100% | +$3.51 | Tester only; not desk-approved |\nThere are no pause or retire flags. The sample is too small.\n",
+      "briefing_head": "# Morning Briefing: Mon Dec 14, 2026\nWritten ~8:35 AM ET by BRIEFING. Live ES/NQ/VIX/CL/GC/ETH prices come from the Yahoo chart, which is delayed about 10 minutes (last bar 8:13 AM ET). The ON window (6 PM Sun to 8:13 AM ET), the Fri Dec 11 RTH bars, and the ETF/VIX/BTC closes come from the prefetch cache (built 8:23 AM ET; status live; no errors or issues). The ON window is still in progress.\n\n## ES/NQ bias, levels, overnight\n- **Bias: neutral to long above the ON mids. There's a Santa-rally attempt after a -3.2% week.** ES is 7145 (+1.1% vs the 7067.5 Fri RTH close) and NQ is 26329.75 (about flat vs 26317). ES is near its ON high while NQ fades below its mid. That divergence suggests caution on NQ ahead of ORCL AMC. Above Fri's RTH highs (7128.75 / 26520.75), continuation is favored. Below the ON mids, look for a retest of the ON lows.\n- ES: last 7145 | ON H/L 7167.25 / 7073.75 (mid 7120.5) | Fri RTH O/H/L/C 7042 / 7128.75 / 7031.75 / 7067.5\n- NQ: last 26329.75 | ON H/L 26560 / 26247.25 (mid 26403.6) | Fri RTH O/H/L/C 26041.5 / 26520.75 / 25961 / 26317\n- VIX 23.65 (Fri close 23.25). WTI 77.68. Gold futures 3719.7 (-0.6%). 10y: Yahoo's ^TNX didn't return data, so it's unverified.\n\n## Prior-day recap (Fri Dec 11)\nPer Reuters, the S&P rose 0.28% to 7,066.17, the Nasdaq rose 1.09% to 23,587.96, and the Dow fell 0.31% to 48,993.88. For the week, the S&P was -3.2%, the Nasdaq -2.5% and the Dow -3.5%. The SOX gained 4.2% and NVDA 1.4% (NVDA was down >8% on the week). Neoclouds lagged: IREN -12%, CRWV -7%, NBIS -6.6%. Banks are now in a bear market (-20.6% from the high). WTI fell 5.75% to $77.20 after the House vote to curb the Iran war and Netanyahu's ouster. Hawkish Waller and Cook trimmed gains late; CME shows 80.4% odds of a January hike. Cache closes: SPY 705.29 (+0.25%), TLT 81.78 (+0.3%), GLD 340.79 (+0.8%), VIX 23.25 (Thu 26.23). BTC was 46,811 on the Dec 13 UTC bar (-1.6%).\n\n## Desk activity\n- There were no new fills, closes or positions. paper_trades.json has had no entries since Nov 18. STRATEGY_APPROVER rejected SE57, SE58, SE59 and CX31 at 8:06–8:10 AM today, all for failing gates. The approved list is SB26, SB29, NC06 and CX06B (PAPER_APPROVED), with SB11 PAUSED. BRIEFING placed no trades.\n- Month-end regime unchanged (Nov): QQQ BELOW 10-month SMA (-3.5%), breadth 4/22. Next refresh Fri Jan 1 is a holiday → Mon Jan 4.\n\n## Strategy recap\n| Strategy | Trades | W/L | Win rate | P&L | Flag |\n|---|---|---|---|---|---|\n| SB29 risk-premia (paper) | 1 open | 0/0 | n/a | Basket ~$77.93 at Fri closes (-$2.07, -2.6%; my calc, file mark still Dec 8) | Watch: $5.93 above $72 stop; next rebalance Dec 31 |\n| SB11 NY-open sweep (paper) | 1 closed | 0/1 | 0% | -$0.47 (-0.68R) | PAUSED (per approved_strategies.json) |\n| SE01 (tester only, closed) | 1 closed | 1/0 | 100% | +$3.51 | Tester only; not desk-approved |\nThere are no new pause or retire flags. The samples are too small.\n",
       "briefing_source": "daily_briefing.md",
       "events": [
         {
-          "date": "Mon Dec 7",
-          "date_iso": "2026-12-07",
-          "event": "First 23-hour US equity trading session",
+          "date": "Mon Dec 14",
+          "date_iso": "2026-12-14",
+          "event": "13-week and 26-week bill auctions",
           "impact": "Med",
-          "source": "Reuters",
-          "time_et": "all day"
+          "source": "helious.io",
+          "time_et": "11:30 AM"
         },
         {
-          "date": "Mon Dec 7",
-          "date_iso": "2026-12-07",
-          "event": "Consumer Credit (Oct)",
-          "impact": "Low",
-          "source": "Scotiabank; Schwab",
-          "time_et": "3:00 PM"
-        },
-        {
-          "date": "Mon Dec 7",
-          "date_iso": "2026-12-07",
-          "event": "Earnings: Toll Brothers (TOL)",
-          "impact": "Low",
-          "source": "Schwab",
+          "date": "Mon Dec 14",
+          "date_iso": "2026-12-14",
+          "event": "Earnings: Oracle (ORCL)",
+          "impact": "High",
+          "source": "Yahoo Finance",
           "time_et": "AMC"
         },
         {
-          "date": "Tue Dec 8",
-          "date_iso": "2026-12-08",
-          "event": "NFIB Small Business Optimism",
-          "impact": "Low",
-          "source": "Schwab",
-          "time_et": "6:00 AM"
+          "date": "Tue Dec 15",
+          "date_iso": "2026-12-15",
+          "event": "ADP weekly employment",
+          "impact": "Med",
+          "source": "helious.io",
+          "time_et": "8:15 AM"
         },
         {
-          "date": "Tue Dec 8",
-          "date_iso": "2026-12-08",
-          "event": "Trade balance (Oct); Productivity (Q3 final)",
-          "impact": "Med",
-          "source": "Scotiabank; Schwab",
+          "date": "Tue Dec 15",
+          "date_iso": "2026-12-15",
+          "event": "PPI (Nov): headline fcst -0.2% m/m; core fcst +0.2% m/m. Also Empire State",
+          "impact": "High",
+          "source": "helious.io",
           "time_et": "8:30 AM"
         },
         {
-          "date": "Tue Dec 8",
-          "date_iso": "2026-12-08",
-          "event": "Earnings: AutoZone (BMO); Synopsys, Casey's, Lululemon (AMC)",
-          "impact": "Med",
-          "source": "TheStreet; Schwab",
-          "time_et": "BMO / AMC"
+          "date": "Tue Dec 15",
+          "date_iso": "2026-12-15",
+          "event": "Trump–Xi bilateral dinner (Mar-a-Lago)",
+          "impact": "Med/High",
+          "source": "Yahoo Finance",
+          "time_et": "evening"
         },
         {
-          "date": "Wed Dec 9",
-          "date_iso": "2026-12-09",
-          "event": "Bank of Canada decision",
+          "date": "Wed Dec 16",
+          "date_iso": "2026-12-16",
+          "event": "Retail sales (Nov): fcst 0.0% m/m; ex-autos -0.1%",
+          "impact": "High",
+          "source": "helious.io",
+          "time_et": "8:30 AM"
+        },
+        {
+          "date": "Wed Dec 16",
+          "date_iso": "2026-12-16",
+          "event": "Industrial production",
           "impact": "Med",
-          "source": "Scotiabank",
+          "source": "helious.io",
+          "time_et": "9:15 AM"
+        },
+        {
+          "date": "Wed Dec 16",
+          "date_iso": "2026-12-16",
+          "event": "S&P Global flash PMIs (Mfg/Services)",
+          "impact": "High",
+          "source": "helious.io",
           "time_et": "9:45 AM"
         },
         {
-          "date": "Wed Dec 9",
-          "date_iso": "2026-12-09",
-          "event": "Existing home sales (Nov); Wholesale inventories",
+          "date": "Thu Dec 17",
+          "date_iso": "2026-12-17",
+          "event": "Jobless claims, Philly Fed, housing starts and permits",
           "impact": "Med",
-          "source": "Scotiabank; Schwab",
+          "source": "helious.io",
+          "time_et": "8:30 AM"
+        },
+        {
+          "date": "Thu Dec 17",
+          "date_iso": "2026-12-17",
+          "event": "Commerce Sec. Lutnick testifies on export controls (NVDA)",
+          "impact": "Med",
+          "source": "Yahoo Finance",
+          "time_et": "TBD"
+        },
+        {
+          "date": "Thu Dec 17",
+          "date_iso": "2026-12-17",
+          "event": "Earnings: Micron (MU), timing [UNVERIFIED]",
+          "impact": "High",
+          "source": "Yahoo Finance",
+          "time_et": "TBD"
+        },
+        {
+          "date": "Fri Dec 18",
+          "date_iso": "2026-12-18",
+          "event": "UMich sentiment",
+          "impact": "Med",
+          "source": "helious.io",
           "time_et": "10:00 AM"
         },
         {
-          "date": "Wed Dec 9",
-          "date_iso": "2026-12-09",
-          "event": "FOMC decision + SEP (25 bp hike expected)",
+          "date": "Fri Dec 18",
+          "date_iso": "2026-12-18",
+          "event": "Quarterly triple witching (opex)",
           "impact": "High",
-          "source": "Scotiabank; Schwab; e-futures",
-          "time_et": "**2:00 PM**"
-        },
-        {
-          "date": "Wed Dec 9",
-          "date_iso": "2026-12-09",
-          "event": "Chair Warsh press conference",
-          "impact": "High",
-          "source": "Schwab; e-futures",
-          "time_et": "**2:30 PM**"
-        },
-        {
-          "date": "Wed Dec 9",
-          "date_iso": "2026-12-09",
-          "event": "Earnings: Chewy, Campbell's (BMO); Broadcom (AVGO), Adobe (ADBE) (AMC)",
-          "impact": "High (AVGO/NQ)",
-          "source": "TheStreet; Schwab; SignalStack (not yet confirmed)",
-          "time_et": "BMO / AMC"
-        },
-        {
-          "date": "Thu Dec 10",
-          "date_iso": "2026-12-10",
-          "event": "CPI (Nov); Initial jobless claims",
-          "impact": "High",
-          "source": "Scotiabank; Schwab",
-          "time_et": "**8:30 AM**"
-        },
-        {
-          "date": "Thu Dec 10",
-          "date_iso": "2026-12-10",
-          "event": "Jensen Huang (NVDA) classified House Intel hearing",
-          "impact": "High (NVDA/NQ)",
-          "source": "Reuters [time UNVERIFIED]",
-          "time_et": "TBA"
-        },
-        {
-          "date": "Thu Dec 10",
-          "date_iso": "2026-12-10",
-          "event": "Earnings: Ciena (BMO); Costco, Planet Labs (AMC)",
-          "impact": "Med",
-          "source": "TheStreet; Schwab",
-          "time_et": "BMO / AMC"
-        },
-        {
-          "date": "Thu Dec 10",
-          "date_iso": "2026-12-10",
-          "event": "Treasury statement (Nov)",
-          "impact": "Low",
-          "source": "Scotiabank",
-          "time_et": "2:00 PM"
-        },
-        {
-          "date": "Fri Dec 11",
-          "date_iso": "2026-12-11",
-          "event": "Goolsbee speech (post-FOMC Fedspeak)",
-          "impact": "Low/Med",
-          "source": "Schwab",
-          "time_et": "9:40 AM"
-        },
-        {
-          "date": "(Mon Dec 14)",
-          "date_iso": "2026-12-14",
-          "event": "Oracle Q2 FY27 (outside window). CONFLICT: SignalStack lists Dec 9 est.",
-          "impact": "High (ORCL/AI)",
-          "source": "Oracle IR [UNVERIFIED vs SignalStack]",
-          "time_et": "AMC"
+          "source": "Yahoo Finance",
+          "time_et": "all day"
         }
       ],
-      "events_updated": "Mon Dec 7, 2026, ~8:28 AM ET (by BRIEFING). Next refresh: Mon Dec 14 (weekly).",
-      "head": "# Daily Regime: Fri Dec 11, 2026\nWritten ~8:35 AM ET. Live prices come from the Yahoo chart (delayed ~10 min, ~8:10 AM ET). For SETUP_FINDER.\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Risk-off after Thursday's ~3% rout** (S&P -2.91% to 7,046.57, IT -3.8%; per Reuters). Futures are trying to stabilize: ES is 7049.5 (vs the 7053 settle) and NQ is 26056.5 (+0.16%), after ON lows of 6990.5 / 25638.25. Oil -5% is the relief catalyst (per Barchart).\n- Risk: **High.** VIX is 26.16 (Thu close 26.23, Wed 20.73). The Fed hiked to 4.00–4.25% with 2 more hikes signaled for 2027. AI-financing fears persist (Nscale pause, ERCOT delaying 18 AI projects).\n\n## Bias\n- Neutral to short. Below the ON mids (ES 7036.75, NQ 25918.5), lean short toward the ON lows. Holding above Thu's RTH close (7051 / 26003) allows a bounce toward the ON highs (7083.25 / 26198.75). Expect chop around the 9:40 AM Fedspeak. Size down.\n\n## Key levels (ES=F / NQ=F)\nES: last 7049.5 | ON H/L 7083.25 / 6990.5 | Thu RTH H/L/C 7273.75 / 7044.25 / 7051\nNQ: last 26056.5 | ON H/L 26198.75 / 25638.25 | Thu RTH H/L/C 27030.75 / 25968.5 / 26003\n\n## Notes for SETUP_FINDER\n1. The QQQ 10-month filter is BELOW, so gated strategies stay flat or reduced.\n2. Fed speakers: Goolsbee and Barkin at 9:40 AM, Waller at 2:00 PM, Cook at 2:15 PM. Hawkish remarks could retest the ON lows.\n3. Headline names: NVDA, GOOGL, CAT, NBIS, CRWV, AMAT, SNDK, CIEN; oil (USO).",
+      "events_updated": "Mon Dec 14, 2026, ~8:35 AM ET (by BRIEFING). Next refresh: Mon Dec 21 (weekly).",
+      "head": "# Daily Regime: Mon Dec 14, 2026\nWritten ~8:35 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo chart (delayed ~10 min; last bar 8:13 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Fragile stabilization after a -3.2% S&P week.** Fri: S&P +0.28% to 7,066.17, Nasdaq +1.09%, SOX +4.2% (Reuters). The S&P is ~10% off its Oct 6 record (Goldman via Yahoo). ES is 7145 and NQ is 26329.75, both green overnight.\n- Risk: **Elevated.** VIX is 23.65 (Fri close 23.25). The Fed hiked; CME shows 80.4% odds of a January hike (Reuters, Fri). AI-financing and neocloud stress persist (IREN, CRWV, NBIS were weak Fri). Banks are in a bear market (-20.6%).\n\n## Bias\n- Neutral to long above the ON mids (ES 7120.5 / NQ 26403.6). ES is leading NQ (ES is near its ON high and NQ is below its ON mid), so watch for SMT divergence. Holding Fri's RTH highs (7128.75 / 26520.75) favors continuation. Losing the ON mids reopens the ON lows (7073.75 / 26247.25). ORCL AMC is the swing factor for NQ tonight.\n\n## Key levels (ES=F / NQ=F)\nES: last 7145 | ON H/L 7167.25 / 7073.75 | Fri RTH H/L/C 7128.75 / 7031.75 / 7067.5\nNQ: last 26329.75 | ON H/L 26560 / 26247.25 | Fri RTH H/L/C 26520.75 / 25961 / 26317\n\n## Notes for SETUP_FINDER\n1. The QQQ 10-month filter is BELOW (Nov), so gated strategies stay flat or reduced.\n2. Today has light data (bill auctions 11:30 AM). ORCL reports AMC. The week brings PPI on Tue, retail sales and PMIs on Wed, MU earnings on Thu (per Yahoo), and triple witching on Fri.\n3. Headline names: ORCL, MU, NVDA (export-control probe; Lutnick testifies Thu), NBIS, CRWV, IREN, BA.",
       "source": "daily_regime.md"
     },
     "rejected_high_score": [
@@ -6404,21 +6372,21 @@
         "status": "ok"
       },
       {
-        "bytes": 5013,
+        "bytes": 5578,
         "path": "daily_briefing.md",
-        "sha256": "34218753bd8f6c489c5c8d7ae0ada49ec8effb46b02cad29f041754c774678f8",
+        "sha256": "4bf9e3aa50f8f3605cf6ef1f6684a4c4f28211ef74872e79fa159966b72a0de0",
         "status": "ok"
       },
       {
-        "bytes": 2061,
+        "bytes": 2248,
         "path": "daily_regime.md",
-        "sha256": "ca1b19f3dc5859b25e489dbc5b7197b289cc03cf6e88d43ec20d4143f538e641",
+        "sha256": "277e4e1c58c5c2b6a4480823edb203365d2bc943e7ef97b411a1928e6977890c",
         "status": "ok"
       },
       {
         "kind": "parsed_events",
         "path": "events_calendar.md",
-        "sha256": "d615459b31395c9b0e5b81d926b4b33504ea3bdb687a013087d9cb0dcd4976ef",
+        "sha256": "3d646ab9881d033121ed23bb83f430fe02b9e96407e32da94b2202afd2eab431",
         "status": "ok"
       },
       {
@@ -13938,9 +13906,9 @@
   "publish_blocker": "No non-AI publish path: pages.grok.bot Pages are updated only by a Bot (official docs: https://cursor.com/help/grok-bot/pages). No wrangler/CLI or stored publish credential found on this box. Live URL is login-gated (HTTP 302 apps-gate). Canvas a875f485 is private and must not be modified. Local generator is ready; republish remains a parent/Bot-in-chat step.",
   "publish_status": "blocked_no_non_ai_path",
   "regime_head": {
-    "head": "# Daily Regime: Fri Dec 11, 2026\nWritten ~8:35 AM ET. Live prices come from the Yahoo chart (delayed ~10 min, ~8:10 AM ET). For SETUP_FINDER.\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Risk-off after Thursday's ~3% rout** (S&P -2.91% to 7,046.57, IT -3.8%; per Reuters). Futures are trying to stabilize: ES is 7049.5 (vs the 7053 settle) and NQ is 26056.5 (+0.16%), after ON lows of 6990.5 / 25638.25. Oil -5% is the relief catalyst (per Barchart).\n- Risk: **High.** VIX is 26.16 (Thu close 26.23, Wed 20.73). The Fed hiked to 4.00–4.25% with 2 more hikes signaled for 2027. AI-financing fears persist (Nscale pause, ERCOT delaying 18 AI projects).\n\n## Bias\n- Neutral to short. Below the ON mids (ES 7036.75, NQ 25918.5), lean short toward the ON lows. Holding above Thu's RTH close (7051 / 26003) allows a bounce toward the ON highs (7083.25 / 26198.75). Expect chop around the 9:40 AM Fedspeak. Size down.\n\n## Key levels (ES=F / NQ=F)",
+    "head": "# Daily Regime: Mon Dec 14, 2026\nWritten ~8:35 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo chart (delayed ~10 min; last bar 8:13 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Fragile stabilization after a -3.2% S&P week.** Fri: S&P +0.28% to 7,066.17, Nasdaq +1.09%, SOX +4.2% (Reuters). The S&P is ~10% off its Oct 6 record (Goldman via Yahoo). ES is 7145 and NQ is 26329.75, both green overnight.\n- Risk: **Elevated.** VIX is 23.65 (Fri close 23.25). The Fed hiked; CME shows 80.4% odds of a January hike (Reuters, Fri). AI-financing and neocloud stress persist (IREN, CRWV, NBIS were weak Fri). Banks are in a bear market (-20.6%).\n\n## Bias\n- Neutral to long above the ON mids (ES 7120.5 / NQ 26403.6). ES is leading NQ (ES is near its ON high and NQ is below its ON mid), so watch for SMT divergence. Holding Fri's RTH highs (7128.75 / 26520.75) favors continuation. Losing the ON mids reopens the ON lows (7073.75 / 26247.25). ORCL AMC is the swing factor for NQ tonight.\n\n## Key levels (ES=F / NQ=F)",
     "path": "desk/daily_regime.md",
-    "sha256": "ca1b19f3dc5859b25e489dbc5b7197b289cc03cf6e88d43ec20d4143f538e641",
+    "sha256": "277e4e1c58c5c2b6a4480823edb203365d2bc943e7ef97b411a1928e6977890c",
     "status": "ok"
   },
   "schema_version": 2,
