@@ -16,8 +16,8 @@
     "sha256": "34218753bd8f6c489c5c8d7ae0ada49ec8effb46b02cad29f041754c774678f8",
     "status": "ok"
   },
-  "built_at": "2026-12-14T08:00:04.488764-05:00",
-  "content_hash": "cce0ac2696583a9c46204d13429028e6a7f8497f4a9bb19f95421d32247ba3e0",
+  "built_at": "2026-12-14T08:10:04.148743-05:00",
+  "content_hash": "ce23710ecb12b4553ba279d2d4317f3b1b4619ab1c64c3ca2a4ae05710e3d1e1",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 129
+      "REJECT": 133
     },
     "approval_status": [
       {
@@ -1294,6 +1294,42 @@
         "live_eligible": false,
         "name": "VIX-adjusted lookback momentum rotation SPY/GLD/EFA, month-end, one $100 slot",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-14T08:06:00-05:00",
+        "decision": "REJECT",
+        "id": "SE57",
+        "live_eligible": false,
+        "name": "5-day decline <= -3% above SMA200, buy next open, exit close > prior high or 5th close, growth/tech ETFs, 2x$100 slots",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-14T08:08:00-05:00",
+        "decision": "REJECT",
+        "id": "SE59",
+        "live_eligible": false,
+        "name": "Quant Arena dip: 5-day fall >=3% above SMA200, buy MOC, 21-day hold, SPY/GLD/SLV/USO/UNG/DBC/DBA",
+        "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-14T08:09:00-05:00",
+        "decision": "REJECT",
+        "id": "CX31",
+        "live_eligible": false,
+        "name": "Crypto RSI(2)<10 dip-buy, 15-coin Robinhood basket, 2 slots",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-14T08:10:00-05:00",
+        "decision": "REJECT",
+        "id": "SE58",
+        "live_eligible": false,
+        "name": "Miners-vs-metal 10-day relative-value reversal, long lagging miner leg (GDX/GLD, GDXJ/GDX, SIL/SLV, SILJ/SLV)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-11 15:50:00 ET",
@@ -1314,11 +1350,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 91,
+        "Crypto": 92,
         "Options": 27,
-        "Stocks & ETFs": 200
+        "Stocks & ETFs": 204
       },
-      "tested_total": 318
+      "tested_total": 323
     },
     "deterioration": {
       "flagged": [],
@@ -1355,12 +1391,12 @@
     ],
     "funnel": [
       {
-        "count": 318,
+        "count": 323,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 134,
+        "count": 138,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1419,7 +1455,7 @@
       },
       {
         "format": "int",
-        "hint": "129 rejected in approved_strategies.json",
+        "hint": "133 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1530,7 +1566,7 @@
     },
     "min_account": [
       {
-        "count": 252,
+        "count": 257,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5854,6 +5890,10 @@
         "count": 2
       },
       {
+        "batch": "2026-12-14_SE57",
+        "count": 2
+      },
+      {
         "batch": "2026-10-31e",
         "count": 1
       },
@@ -6044,12 +6084,24 @@
       {
         "batch": "2026-12-11_SE55",
         "count": 1
+      },
+      {
+        "batch": "2026-12-14_SE59",
+        "count": 1
+      },
+      {
+        "batch": "2026-12-14_CX31_CRYPTO_TESTER",
+        "count": 1
+      },
+      {
+        "batch": "2026-12-14_SE58",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 152,
+      "1": 155,
       "2": 147,
-      "3": 12,
+      "3": 14,
       "4": 2,
       "5": 5
     },
@@ -6328,9 +6380,9 @@
         "status": "ok"
       },
       {
-        "bytes": 110971,
+        "bytes": 114435,
         "path": "approved_strategies.json",
-        "sha256": "b62fa65e0b98b6e83f17ca993b32cb44f33bde3903c59ce65280ec9710358028",
+        "sha256": "dfd1031267bd176abbc2560ee6c7183fa66e4c661dcb9b501bedeae077c2d027",
         "status": "ok"
       },
       {
@@ -6394,15 +6446,15 @@
         "status": "ok"
       },
       {
-        "bytes": 215554,
+        "bytes": 220633,
         "path": "research/results_table.csv",
-        "sha256": "c9c7ba8e7b821d69a4ecc5b998d0e3dea873db572d39393a0b3d462cecb4b9c0",
+        "sha256": "7cafef6909fcb8cc7fdb39e8803d5770e2e65c2550f0b5eb823a80bbc9c4beb5",
         "status": "ok"
       },
       {
-        "bytes": 17665,
+        "bytes": 19659,
         "path": "research/queue.md",
-        "sha256": "02100bc948bed7b4e838edad348501029645f15c19b4d0442d102e7adffe9ef2",
+        "sha256": "eeb3079b24f0bcb2984e914e4b92f11445738120e9445905cd1f2c1910a8efc1",
         "status": "ok"
       },
       {
@@ -13896,7 +13948,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 129
+      "REJECT": 133
     },
     "approvals": [
       {
@@ -14970,6 +15022,38 @@
         "id": "SE56",
         "live_eligible": false,
         "name": "VIX-adjusted lookback momentum rotation SPY/GLD/EFA, month-end, one $100 slot"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-14T08:06:00-05:00",
+        "decision": "REJECT",
+        "id": "SE57",
+        "live_eligible": false,
+        "name": "5-day decline <= -3% above SMA200, buy next open, exit close > prior high or 5th close, growth/tech ETFs, 2x$100 slots"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-14T08:08:00-05:00",
+        "decision": "REJECT",
+        "id": "SE59",
+        "live_eligible": false,
+        "name": "Quant Arena dip: 5-day fall >=3% above SMA200, buy MOC, 21-day hold, SPY/GLD/SLV/USO/UNG/DBC/DBA"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-14T08:09:00-05:00",
+        "decision": "REJECT",
+        "id": "CX31",
+        "live_eligible": false,
+        "name": "Crypto RSI(2)<10 dip-buy, 15-coin Robinhood basket, 2 slots"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-14T08:10:00-05:00",
+        "decision": "REJECT",
+        "id": "SE58",
+        "live_eligible": false,
+        "name": "Miners-vs-metal 10-day relative-value reversal, long lagging miner leg (GDX/GLD, GDXJ/GDX, SIL/SLV, SILJ/SLV)"
       }
     ],
     "calculation_notes": [
