@@ -16,8 +16,8 @@
     "sha256": "4bf9e3aa50f8f3605cf6ef1f6684a4c4f28211ef74872e79fa159966b72a0de0",
     "status": "ok"
   },
-  "built_at": "2026-12-15T08:10:05.900924-05:00",
-  "content_hash": "8111de5f88c3925c26fd3ea078ef96bace5956ae36fcecfed611780cef6df382",
+  "built_at": "2026-12-15T08:15:02.069757-05:00",
+  "content_hash": "c1b13174b27a06c44d82d020f9cb1ae4defec4f6bb032df487ab549dcf1a1973",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 134
+      "REJECT": 136
     },
     "approval_status": [
       {
@@ -1339,6 +1339,24 @@
         "live_eligible": false,
         "name": "Quant Arena MR-06 z-score mean reversion (SPY/GLD/SLV/USO/UNG/DBC/DBA)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-15T08:10:20-05:00",
+        "decision": "REJECT",
+        "id": "SE61",
+        "live_eligible": false,
+        "name": "Low IBS + narrow range country ETF reversal (FXI + 14 country ETFs)",
+        "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-15T08:14:14-05:00",
+        "decision": "REJECT",
+        "id": "CX32",
+        "live_eligible": false,
+        "name": "Crypto 15-coin breakout with BTC SMA200 regime + breadth gate",
+        "score": 1
       }
     ],
     "as_of": "2026-12-14 10:38:02 ET",
@@ -1359,11 +1377,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 92,
+        "Crypto": 93,
         "Options": 27,
         "Stocks & ETFs": 207
       },
-      "tested_total": 326
+      "tested_total": 327
     },
     "deterioration": {
       "flagged": [],
@@ -1400,12 +1418,12 @@
     ],
     "funnel": [
       {
-        "count": 326,
+        "count": 327,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 139,
+        "count": 141,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1464,7 +1482,7 @@
       },
       {
         "format": "int",
-        "hint": "134 rejected in approved_strategies.json",
+        "hint": "136 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1575,7 +1593,7 @@
     },
     "min_account": [
       {
-        "count": 260,
+        "count": 261,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -6081,12 +6099,16 @@
       {
         "batch": "2026-12-15_SE60",
         "count": 1
+      },
+      {
+        "batch": "2026-12-15_CX32_CRYPTO_TESTER",
+        "count": 1
       }
     ],
     "score_counts": {
       "1": 156,
       "2": 149,
-      "3": 14,
+      "3": 15,
       "4": 2,
       "5": 5
     },
@@ -6365,9 +6387,9 @@
         "status": "ok"
       },
       {
-        "bytes": 115364,
+        "bytes": 117281,
         "path": "approved_strategies.json",
-        "sha256": "a54be863a4691a9196eb07d55aac1405233c47d52bb6ca1ad10420f079481e53",
+        "sha256": "4da7b53584e5f662b0ee760068dfb74efb46f70eb5bd9b13d9c7f5099b591fe9",
         "status": "ok"
       },
       {
@@ -6431,9 +6453,9 @@
         "status": "ok"
       },
       {
-        "bytes": 223570,
+        "bytes": 224862,
         "path": "research/results_table.csv",
-        "sha256": "e13d963b2bd67833ac31ac9962556ea28977100d61b6a8f206d808e8aed45b8c",
+        "sha256": "4c973b5c72c0f12128f98f0d9c7be7d69ef433a1a22bd7f984ec29ea14ca8027",
         "status": "ok"
       },
       {
@@ -13933,7 +13955,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 134
+      "REJECT": 136
     },
     "approvals": [
       {
@@ -15047,6 +15069,22 @@
         "id": "SE60",
         "live_eligible": false,
         "name": "Quant Arena MR-06 z-score mean reversion (SPY/GLD/SLV/USO/UNG/DBC/DBA)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-15T08:10:20-05:00",
+        "decision": "REJECT",
+        "id": "SE61",
+        "live_eligible": false,
+        "name": "Low IBS + narrow range country ETF reversal (FXI + 14 country ETFs)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-15T08:14:14-05:00",
+        "decision": "REJECT",
+        "id": "CX32",
+        "live_eligible": false,
+        "name": "Crypto 15-coin breakout with BTC SMA200 regime + breadth gate"
       }
     ],
     "calculation_notes": [
