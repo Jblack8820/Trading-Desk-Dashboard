@@ -16,8 +16,8 @@
     "sha256": "4bf9e3aa50f8f3605cf6ef1f6684a4c4f28211ef74872e79fa159966b72a0de0",
     "status": "ok"
   },
-  "built_at": "2026-12-15T08:00:06.804665-05:00",
-  "content_hash": "8016c77af552fe3c6049e563fabb1b238c9f65c61913f6e73b7e79e05e865ace",
+  "built_at": "2026-12-15T08:10:05.900924-05:00",
+  "content_hash": "8111de5f88c3925c26fd3ea078ef96bace5956ae36fcecfed611780cef6df382",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 133
+      "REJECT": 134
     },
     "approval_status": [
       {
@@ -1330,6 +1330,15 @@
         "live_eligible": false,
         "name": "Miners-vs-metal 10-day relative-value reversal, long lagging miner leg (GDX/GLD, GDXJ/GDX, SIL/SLV, SILJ/SLV)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-15T08:05:45-05:00",
+        "decision": "REJECT",
+        "id": "SE60",
+        "live_eligible": false,
+        "name": "Quant Arena MR-06 z-score mean reversion (SPY/GLD/SLV/USO/UNG/DBC/DBA)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-14 10:38:02 ET",
@@ -1352,9 +1361,9 @@
       "tested": {
         "Crypto": 92,
         "Options": 27,
-        "Stocks & ETFs": 204
+        "Stocks & ETFs": 207
       },
-      "tested_total": 323
+      "tested_total": 326
     },
     "deterioration": {
       "flagged": [],
@@ -1391,12 +1400,12 @@
     ],
     "funnel": [
       {
-        "count": 323,
+        "count": 326,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 138,
+        "count": 139,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1455,7 +1464,7 @@
       },
       {
         "format": "int",
-        "hint": "133 rejected in approved_strategies.json",
+        "hint": "134 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1566,7 +1575,7 @@
     },
     "min_account": [
       {
-        "count": 257,
+        "count": 260,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5862,6 +5871,10 @@
         "count": 2
       },
       {
+        "batch": "2026-12-15_SE61",
+        "count": 2
+      },
+      {
         "batch": "2026-10-31e",
         "count": 1
       },
@@ -6064,11 +6077,15 @@
       {
         "batch": "2026-12-14_SE58",
         "count": 1
+      },
+      {
+        "batch": "2026-12-15_SE60",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 155,
-      "2": 147,
+      "1": 156,
+      "2": 149,
       "3": 14,
       "4": 2,
       "5": 5
@@ -6348,9 +6365,9 @@
         "status": "ok"
       },
       {
-        "bytes": 114435,
+        "bytes": 115364,
         "path": "approved_strategies.json",
-        "sha256": "dfd1031267bd176abbc2560ee6c7183fa66e4c661dcb9b501bedeae077c2d027",
+        "sha256": "a54be863a4691a9196eb07d55aac1405233c47d52bb6ca1ad10420f079481e53",
         "status": "ok"
       },
       {
@@ -6414,15 +6431,15 @@
         "status": "ok"
       },
       {
-        "bytes": 220633,
+        "bytes": 223570,
         "path": "research/results_table.csv",
-        "sha256": "7cafef6909fcb8cc7fdb39e8803d5770e2e65c2550f0b5eb823a80bbc9c4beb5",
+        "sha256": "e13d963b2bd67833ac31ac9962556ea28977100d61b6a8f206d808e8aed45b8c",
         "status": "ok"
       },
       {
-        "bytes": 20583,
+        "bytes": 22072,
         "path": "research/queue.md",
-        "sha256": "074eca9c53773da459dd2047075d801beb18c30285d6d52a560c22d8b7fafb01",
+        "sha256": "55e49e60b64419120ca98b458980535cfa667fb04ee9d98ea06ecf6b75b3bb53",
         "status": "ok"
       },
       {
@@ -13916,7 +13933,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 133
+      "REJECT": 134
     },
     "approvals": [
       {
@@ -15022,6 +15039,14 @@
         "id": "SE58",
         "live_eligible": false,
         "name": "Miners-vs-metal 10-day relative-value reversal, long lagging miner leg (GDX/GLD, GDXJ/GDX, SIL/SLV, SILJ/SLV)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-15T08:05:45-05:00",
+        "decision": "REJECT",
+        "id": "SE60",
+        "live_eligible": false,
+        "name": "Quant Arena MR-06 z-score mean reversion (SPY/GLD/SLV/USO/UNG/DBC/DBA)"
       }
     ],
     "calculation_notes": [
