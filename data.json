@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14 10:38:02 ET",
+  "as_of": "2026-12-15 08:28:49 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -11,13 +11,13 @@
     "TRADE_MANAGER"
   ],
   "briefing_head": {
-    "head": "# Morning Briefing: Mon Dec 14, 2026\nWritten ~8:35 AM ET by BRIEFING. Live ES/NQ/VIX/CL/GC/ETH prices come from the Yahoo chart, which is delayed about 10 minutes (last bar 8:13 AM ET). The ON window (6 PM Sun to 8:13 AM ET), the Fri Dec 11 RTH bars, and the ETF/VIX/BTC closes come from the prefetch cache (built 8:23 AM ET; status live; no errors or issues). The ON window is still in progress.\n\n## ES/NQ bias, levels, overnight\n- **Bias: neutral to long above the ON mids. There's a Santa-rally attempt after a -3.2% week.** ES is 7145 (+1.1% vs the 7067.5 Fri RTH close) and NQ is 26329.75 (about flat vs 26317). ES is near its ON high while NQ fades below its mid. That divergence suggests caution on NQ ahead of ORCL AMC. Above Fri's RTH highs (7128.75 / 26520.75), continuation is favored. Below the ON mids, look for a retest of the ON lows.\n- ES: last 7145 | ON H/L 7167.25 / 7073.75 (mid 7120.5) | Fri RTH O/H/L/C 7042 / 7128.75 / 7031.75 / 7067.5\n- NQ: last 26329.75 | ON H/L 26560 / 26247.25 (mid 26403.6) | Fri RTH O/H/L/C 26041.5 / 26520.75 / 25961 / 26317\n- VIX 23.65 (Fri close 23.25). WTI 77.68. Gold futures 3719.7 (-0.6%). 10y: Yahoo's ^TNX didn't return data, so it's unverified.\n\n## Prior-day recap (Fri Dec 11)\nPer Reuters, the S&P rose 0.28% to 7,066.17, the Nasdaq rose 1.09% to 23,587.96, and the Dow fell 0.31% to 48,993.88. For the week, the S&P was -3.2%, the Nasdaq -2.5% and the Dow -3.5%. The SOX gained 4.2% and NVDA 1.4% (NVDA was down >8% on the week). Neoclouds lagged: IREN -12%, CRWV -7%, NBIS -6.6%. Banks are now in a bear market (-20.6% from the high). WTI fell 5.75% to $77.20 after the House vote to curb the Iran war and Netanyahu's ouster. Hawkish Waller and Cook trimmed gains late; CME shows 80.4% odds of a January hike. Cache closes: SPY 705.29 (+0.25%), TLT 81.78 (+0.3%), GLD 340.79 (+0.8%), VIX 23.25 (Thu 26.23). BTC was 46,811 on the Dec 13 UTC bar (-1.6%).\n\n## Desk activity\n- There were no new fills, closes or positions. paper_trades.json has had no entries since Nov 18. STRATEGY_APPROVER rejected SE57, SE58, SE59 and CX31 at 8:06–8:10 AM today, all for failing gates. The approved list is SB26, SB29, NC06 and CX06B (PAPER_APPROVED), with SB11 PAUSED. BRIEFING placed no trades.\n- Month-end regime unchanged (Nov): QQQ BELOW 10-month SMA (-3.5%), breadth 4/22. Next refresh Fri Jan 1 is a holiday → Mon Jan 4.\n",
+    "head": "# Daily Briefing: Tue Dec 15, 2026\nBRIEFING, ~8:30 AM ET. Futures are from the Yahoo chart (delayed ~10 min, last bar 8:10 AM ET). They are not a trading feed.\n\n## ES/NQ bias, levels, overnight\n- ES 7114 / NQ 26543.25. Yahoo had futures up ~0.5% / 0.6% on the ORCL beat, ahead of PPI. VIX is 23.33 (8:04 AM; Mon close 24.61).\n- ON (6 PM–now) ES H/L 7126 / 7058.75, mid 7092.38. NQ H/L 26546.50 / 26247, mid 26396.75. Both are pressing their ON highs, with NQ leading.\n- Mon RTH (cache, completed session) ES H/L/C 7194.25 / 7049 / 7049.75. NQ H/L/C 26770.5 / 26236.75 / 26238.5.\n- **Bias: cautious long above the ON mids. PPI at 8:30 decides it.** Upside targets are ES 7150–7194 and NQ 26770 (Mon RTH highs). Losing the ON mids reopens the ON lows. Mon's failed rally (+1% to -1.2%) argues for fading extended pops.\n\n## Prior-day recap (Mon Dec 14)\n- Per AP, the S&P fell 1.2% after erasing a ~1% morning gain. Nasdaq and Dow closing figures are unverified this run. SPY closed 697.43 (-1.1%), TLT 82.34 (+0.7%), GLD 335.36 (-1.6%), VIX 24.61 (cache bars, as_of Dec 14). BTC 45,794 on the Dec 14 UTC bar. It is now below $45K (Yahoo: -3%, first time in 2+ years) on the hawkish Fed and strong USD.\n- ORCL AMC: adj EPS $2.04 vs $1.89 and revenue $22.09B vs $21.32B. Q3 guide $2.03–2.11. Shares rose ~3% AH, pared on heavy capex and debt (Investing.com). NET +2.5% AH on an $8.6B AI deal.\n\n## Desk activity\n- No fills, closes or new positions. Last paper_trades entry was Nov 18. STRATEGY_APPROVER rejected SE60, SE61 and CX32 this morning (8:05–8:14), after SE57–59 and CX31 Mon. The approved list is SB26, SB29, NC06 and CX06B (PAPER_APPROVED), with SB11 PAUSED. BRIEFING placed no trades.\n- Month-end regime unchanged (Nov): QQQ BELOW its 10-month SMA (-3.5%), breadth 4/22.",
     "path": "desk/daily_briefing.md",
-    "sha256": "4bf9e3aa50f8f3605cf6ef1f6684a4c4f28211ef74872e79fa159966b72a0de0",
+    "sha256": "fff1a862e10c2d2a421fd621f16f3171ed3ee81801f26a11d2b49b746d11436b",
     "status": "ok"
   },
-  "built_at": "2026-12-15T08:15:02.069757-05:00",
-  "content_hash": "c1b13174b27a06c44d82d020f9cb1ae4defec4f6bb032df487ab549dcf1a1973",
+  "built_at": "2026-12-15T08:30:10.160524-05:00",
+  "content_hash": "46361cdcbe665555685ceaa22a9537da58fcdabefdcdc847f3246f8a440364f0",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -1359,7 +1359,7 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-14 10:38:02 ET",
+    "as_of": "2026-12-15 08:28:49 ET",
     "as_of_source": "watch_levels.json generated_at",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
@@ -1396,7 +1396,7 @@
         "source": "risk_decisions.json"
       },
       {
-        "as_of": "2026-12-14T10:38:02.717689-05:00",
+        "as_of": "2026-12-15T08:28:49.244630-05:00",
         "label": "Watch levels",
         "source": "watch_levels.json"
       },
@@ -5489,7 +5489,7 @@
       }
     ],
     "regime": {
-      "briefing_head": "# Morning Briefing: Mon Dec 14, 2026\nWritten ~8:35 AM ET by BRIEFING. Live ES/NQ/VIX/CL/GC/ETH prices come from the Yahoo chart, which is delayed about 10 minutes (last bar 8:13 AM ET). The ON window (6 PM Sun to 8:13 AM ET), the Fri Dec 11 RTH bars, and the ETF/VIX/BTC closes come from the prefetch cache (built 8:23 AM ET; status live; no errors or issues). The ON window is still in progress.\n\n## ES/NQ bias, levels, overnight\n- **Bias: neutral to long above the ON mids. There's a Santa-rally attempt after a -3.2% week.** ES is 7145 (+1.1% vs the 7067.5 Fri RTH close) and NQ is 26329.75 (about flat vs 26317). ES is near its ON high while NQ fades below its mid. That divergence suggests caution on NQ ahead of ORCL AMC. Above Fri's RTH highs (7128.75 / 26520.75), continuation is favored. Below the ON mids, look for a retest of the ON lows.\n- ES: last 7145 | ON H/L 7167.25 / 7073.75 (mid 7120.5) | Fri RTH O/H/L/C 7042 / 7128.75 / 7031.75 / 7067.5\n- NQ: last 26329.75 | ON H/L 26560 / 26247.25 (mid 26403.6) | Fri RTH O/H/L/C 26041.5 / 26520.75 / 25961 / 26317\n- VIX 23.65 (Fri close 23.25). WTI 77.68. Gold futures 3719.7 (-0.6%). 10y: Yahoo's ^TNX didn't return data, so it's unverified.\n\n## Prior-day recap (Fri Dec 11)\nPer Reuters, the S&P rose 0.28% to 7,066.17, the Nasdaq rose 1.09% to 23,587.96, and the Dow fell 0.31% to 48,993.88. For the week, the S&P was -3.2%, the Nasdaq -2.5% and the Dow -3.5%. The SOX gained 4.2% and NVDA 1.4% (NVDA was down >8% on the week). Neoclouds lagged: IREN -12%, CRWV -7%, NBIS -6.6%. Banks are now in a bear market (-20.6% from the high). WTI fell 5.75% to $77.20 after the House vote to curb the Iran war and Netanyahu's ouster. Hawkish Waller and Cook trimmed gains late; CME shows 80.4% odds of a January hike. Cache closes: SPY 705.29 (+0.25%), TLT 81.78 (+0.3%), GLD 340.79 (+0.8%), VIX 23.25 (Thu 26.23). BTC was 46,811 on the Dec 13 UTC bar (-1.6%).\n\n## Desk activity\n- There were no new fills, closes or positions. paper_trades.json has had no entries since Nov 18. STRATEGY_APPROVER rejected SE57, SE58, SE59 and CX31 at 8:06–8:10 AM today, all for failing gates. The approved list is SB26, SB29, NC06 and CX06B (PAPER_APPROVED), with SB11 PAUSED. BRIEFING placed no trades.\n- Month-end regime unchanged (Nov): QQQ BELOW 10-month SMA (-3.5%), breadth 4/22. Next refresh Fri Jan 1 is a holiday → Mon Jan 4.\n\n## Strategy recap\n| Strategy | Trades | W/L | Win rate | P&L | Flag |\n|---|---|---|---|---|---|\n| SB29 risk-premia (paper) | 1 open | 0/0 | n/a | Basket ~$77.93 at Fri closes (-$2.07, -2.6%; my calc, file mark still Dec 8) | Watch: $5.93 above $72 stop; next rebalance Dec 31 |\n| SB11 NY-open sweep (paper) | 1 closed | 0/1 | 0% | -$0.47 (-0.68R) | PAUSED (per approved_strategies.json) |\n| SE01 (tester only, closed) | 1 closed | 1/0 | 100% | +$3.51 | Tester only; not desk-approved |\nThere are no new pause or retire flags. The samples are too small.\n",
+      "briefing_head": "# Daily Briefing: Tue Dec 15, 2026\nBRIEFING, ~8:30 AM ET. Futures are from the Yahoo chart (delayed ~10 min, last bar 8:10 AM ET). They are not a trading feed.\n\n## ES/NQ bias, levels, overnight\n- ES 7114 / NQ 26543.25. Yahoo had futures up ~0.5% / 0.6% on the ORCL beat, ahead of PPI. VIX is 23.33 (8:04 AM; Mon close 24.61).\n- ON (6 PM–now) ES H/L 7126 / 7058.75, mid 7092.38. NQ H/L 26546.50 / 26247, mid 26396.75. Both are pressing their ON highs, with NQ leading.\n- Mon RTH (cache, completed session) ES H/L/C 7194.25 / 7049 / 7049.75. NQ H/L/C 26770.5 / 26236.75 / 26238.5.\n- **Bias: cautious long above the ON mids. PPI at 8:30 decides it.** Upside targets are ES 7150–7194 and NQ 26770 (Mon RTH highs). Losing the ON mids reopens the ON lows. Mon's failed rally (+1% to -1.2%) argues for fading extended pops.\n\n## Prior-day recap (Mon Dec 14)\n- Per AP, the S&P fell 1.2% after erasing a ~1% morning gain. Nasdaq and Dow closing figures are unverified this run. SPY closed 697.43 (-1.1%), TLT 82.34 (+0.7%), GLD 335.36 (-1.6%), VIX 24.61 (cache bars, as_of Dec 14). BTC 45,794 on the Dec 14 UTC bar. It is now below $45K (Yahoo: -3%, first time in 2+ years) on the hawkish Fed and strong USD.\n- ORCL AMC: adj EPS $2.04 vs $1.89 and revenue $22.09B vs $21.32B. Q3 guide $2.03–2.11. Shares rose ~3% AH, pared on heavy capex and debt (Investing.com). NET +2.5% AH on an $8.6B AI deal.\n\n## Desk activity\n- No fills, closes or new positions. Last paper_trades entry was Nov 18. STRATEGY_APPROVER rejected SE60, SE61 and CX32 this morning (8:05–8:14), after SE57–59 and CX31 Mon. The approved list is SB26, SB29, NC06 and CX06B (PAPER_APPROVED), with SB11 PAUSED. BRIEFING placed no trades.\n- Month-end regime unchanged (Nov): QQQ BELOW its 10-month SMA (-3.5%), breadth 4/22.\n\n## Strategy recap\n| Strategy | Trades | W/L | Win rate | P&L | Flag |\n|---|---|---|---|---|---|\n| SB29 risk-premia (paper) | 1 open | 0/0 | n/a | Basket ~$77.67 at Mon closes (my calc; file mark Dec 8) | $5.67 above $72 stop; rebalance Dec 31 |\n| SB11 NY-open sweep (paper) | 1 closed | 0/1 | 0% | -$0.47 | PAUSED |\n| SE01 (tester, closed) | 1 closed | 1/0 | 100% | +$3.51 | Tester only |\nThere are no new pause or retire flags; the samples are too small. Stop cushion shrank (from $5.93 Fri) on SPY and GLD weakness.",
       "briefing_source": "daily_briefing.md",
       "events": [
         {
@@ -5598,7 +5598,7 @@
         }
       ],
       "events_updated": "Mon Dec 14, 2026, ~8:35 AM ET (by BRIEFING). Next refresh: Mon Dec 21 (weekly).",
-      "head": "# Daily Regime: Mon Dec 14, 2026\nWritten ~8:35 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo chart (delayed ~10 min; last bar 8:13 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Fragile stabilization after a -3.2% S&P week.** Fri: S&P +0.28% to 7,066.17, Nasdaq +1.09%, SOX +4.2% (Reuters). The S&P is ~10% off its Oct 6 record (Goldman via Yahoo). ES is 7145 and NQ is 26329.75, both green overnight.\n- Risk: **Elevated.** VIX is 23.65 (Fri close 23.25). The Fed hiked; CME shows 80.4% odds of a January hike (Reuters, Fri). AI-financing and neocloud stress persist (IREN, CRWV, NBIS were weak Fri). Banks are in a bear market (-20.6%).\n\n## Bias\n- Neutral to long above the ON mids (ES 7120.5 / NQ 26403.6). ES is leading NQ (ES is near its ON high and NQ is below its ON mid), so watch for SMT divergence. Holding Fri's RTH highs (7128.75 / 26520.75) favors continuation. Losing the ON mids reopens the ON lows (7073.75 / 26247.25). ORCL AMC is the swing factor for NQ tonight.\n\n## Key levels (ES=F / NQ=F)\nES: last 7145 | ON H/L 7167.25 / 7073.75 | Fri RTH H/L/C 7128.75 / 7031.75 / 7067.5\nNQ: last 26329.75 | ON H/L 26560 / 26247.25 | Fri RTH H/L/C 26520.75 / 25961 / 26317\n\n## Notes for SETUP_FINDER\n1. The QQQ 10-month filter is BELOW (Nov), so gated strategies stay flat or reduced.\n2. Today has light data (bill auctions 11:30 AM). ORCL reports AMC. The week brings PPI on Tue, retail sales and PMIs on Wed, MU earnings on Thu (per Yahoo), and triple witching on Fri.\n3. Headline names: ORCL, MU, NVDA (export-control probe; Lutnick testifies Thu), NBIS, CRWV, IREN, BA.",
+      "head": "# Daily Regime: Tue Dec 15, 2026\nWritten ~8:30 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo chart (delayed ~10 min; last bar 8:10 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Risk-off drift with a bounce attempt.** Mon: the S&P fell 1.2% after reversing a ~1% gain (AP). This morning ES 7114 / NQ 26543.25 are green on the ORCL beat. BTC is below $45K.\n- Risk: **Elevated.** VIX is 23.33 (Mon 24.61). The Fed is hawkish, the USD strong, and AI-capex and debt fears persist (BofA FMS).\n\n## Bias\n- Cautious long above the ON mids (ES 7092.38 / NQ 26396.75). PPI at 8:30 is the trigger. Targets are the Mon RTH highs (7194.25 / 26770.5). Below the mids, look to the ON lows (7058.75 / 26247). Mon's reversal says fade extended pops.\n\n## Key levels (ES=F / NQ=F)\nES: last 7114 | ON H/L 7126 / 7058.75 | Mon RTH H/L/C 7194.25 / 7049 / 7049.75\nNQ: last 26543.25 | ON H/L 26546.50 / 26247 | Mon RTH H/L/C 26770.5 / 26236.75 / 26238.5\n\n## Notes for SETUP_FINDER\n1. The QQQ 10-month filter is BELOW (Nov), so gated strategies stay flat or reduced.\n2. Events: PPI 8:30, then the Trump–Xi dinner tonight. Retail sales and PMIs Wed, MU Thu, triple witching Fri.\n3. Headline names: ORCL, NET, NVDA, MU, TSLA, BTC proxies (MSTR).",
       "source": "daily_regime.md"
     },
     "rejected_high_score": [
@@ -6227,7 +6227,7 @@
     "usage_source": "USAGE_RULES.md",
     "watcher": {
       "freshness": "recent",
-      "generated_at": "2026-12-14T10:38:02.717689-05:00",
+      "generated_at": "2026-12-15T08:28:49.244630-05:00",
       "level_count": 8,
       "levels": [
         {
@@ -6235,7 +6235,7 @@
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-BTC-USD-ENTRY-20261213",
+          "id": "CX06B-BTC-USD-ENTRY-20261214",
           "kind": "entry",
           "level": 84011.969,
           "strategy_id": "CX06B",
@@ -6247,7 +6247,7 @@
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-ETH-USD-ENTRY-20261213",
+          "id": "CX06B-ETH-USD-ENTRY-20261214",
           "kind": "entry",
           "level": 2470.766,
           "strategy_id": "CX06B",
@@ -6259,9 +6259,9 @@
           "condition": "A completed Sunday 00:00 UTC weekly close strictly above max(SMA20,EMA21), with previous state flat",
           "direction": "LONG",
           "enabled": true,
-          "id": "SB26-BTC-ENTRY-2026-12-06",
+          "id": "SB26-BTC-ENTRY-2026-12-13",
           "kind": "band_entry",
-          "level": 72740.812,
+          "level": 71839.399,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_above"
@@ -6271,9 +6271,9 @@
           "condition": "Model is flat; monitor lower boundary for regime reconciliation. No existing position is claimed.",
           "direction": "EXIT",
           "enabled": true,
-          "id": "SB26-BTC-EXIT-2026-12-06",
+          "id": "SB26-BTC-EXIT-2026-12-13",
           "kind": "band_exit",
-          "level": 69695.555,
+          "level": 67310.446,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_below"
@@ -6395,7 +6395,7 @@
       {
         "bytes": 9937,
         "path": "watch_levels.json",
-        "sha256": "21f64478f00ca4a46cb95ef809c4e81a329a73273a6e8c9272a13ea2cf733b25",
+        "sha256": "a208ff83db307c3854dea815aea6cf73bbbcf5a0106e20e9616a4bd3d4fac278",
         "status": "ok"
       },
       {
@@ -6411,15 +6411,15 @@
         "status": "ok"
       },
       {
-        "bytes": 5578,
+        "bytes": 3858,
         "path": "daily_briefing.md",
-        "sha256": "4bf9e3aa50f8f3605cf6ef1f6684a4c4f28211ef74872e79fa159966b72a0de0",
+        "sha256": "fff1a862e10c2d2a421fd621f16f3171ed3ee81801f26a11d2b49b746d11436b",
         "status": "ok"
       },
       {
-        "bytes": 2248,
+        "bytes": 1890,
         "path": "daily_regime.md",
-        "sha256": "277e4e1c58c5c2b6a4480823edb203365d2bc943e7ef97b411a1928e6977890c",
+        "sha256": "aeaac3b59ad09a29076c0fb2e7ed2867e386d44eed9eba907f696c104006f757",
         "status": "ok"
       },
       {
@@ -13945,9 +13945,9 @@
   "publish_blocker": "No non-AI publish path: pages.grok.bot Pages are updated only by a Bot (official docs: https://cursor.com/help/grok-bot/pages). No wrangler/CLI or stored publish credential found on this box. Live URL is login-gated (HTTP 302 apps-gate). Canvas a875f485 is private and must not be modified. Local generator is ready; republish remains a parent/Bot-in-chat step.",
   "publish_status": "blocked_no_non_ai_path",
   "regime_head": {
-    "head": "# Daily Regime: Mon Dec 14, 2026\nWritten ~8:35 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo chart (delayed ~10 min; last bar 8:13 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Fragile stabilization after a -3.2% S&P week.** Fri: S&P +0.28% to 7,066.17, Nasdaq +1.09%, SOX +4.2% (Reuters). The S&P is ~10% off its Oct 6 record (Goldman via Yahoo). ES is 7145 and NQ is 26329.75, both green overnight.\n- Risk: **Elevated.** VIX is 23.65 (Fri close 23.25). The Fed hiked; CME shows 80.4% odds of a January hike (Reuters, Fri). AI-financing and neocloud stress persist (IREN, CRWV, NBIS were weak Fri). Banks are in a bear market (-20.6%).\n\n## Bias\n- Neutral to long above the ON mids (ES 7120.5 / NQ 26403.6). ES is leading NQ (ES is near its ON high and NQ is below its ON mid), so watch for SMT divergence. Holding Fri's RTH highs (7128.75 / 26520.75) favors continuation. Losing the ON mids reopens the ON lows (7073.75 / 26247.25). ORCL AMC is the swing factor for NQ tonight.\n\n## Key levels (ES=F / NQ=F)",
+    "head": "# Daily Regime: Tue Dec 15, 2026\nWritten ~8:30 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo chart (delayed ~10 min; last bar 8:10 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Risk-off drift with a bounce attempt.** Mon: the S&P fell 1.2% after reversing a ~1% gain (AP). This morning ES 7114 / NQ 26543.25 are green on the ORCL beat. BTC is below $45K.\n- Risk: **Elevated.** VIX is 23.33 (Mon 24.61). The Fed is hawkish, the USD strong, and AI-capex and debt fears persist (BofA FMS).\n\n## Bias\n- Cautious long above the ON mids (ES 7092.38 / NQ 26396.75). PPI at 8:30 is the trigger. Targets are the Mon RTH highs (7194.25 / 26770.5). Below the mids, look to the ON lows (7058.75 / 26247). Mon's reversal says fade extended pops.\n\n## Key levels (ES=F / NQ=F)",
     "path": "desk/daily_regime.md",
-    "sha256": "277e4e1c58c5c2b6a4480823edb203365d2bc943e7ef97b411a1928e6977890c",
+    "sha256": "aeaac3b59ad09a29076c0fb2e7ed2867e386d44eed9eba907f696c104006f757",
     "status": "ok"
   },
   "schema_version": 2,
@@ -15420,66 +15420,66 @@
     "watch": {
       "coverage_complete": null,
       "freshness": {
-        "et": "2026-12-14T10:38:02.717689-05:00",
-        "source": "2026-12-14T10:38:02.717689-05:00",
+        "et": "2026-12-15T08:28:49.244630-05:00",
+        "source": "2026-12-15T08:28:49.244630-05:00",
         "status": "recent"
       },
       "gaps": null,
-      "generated_at": "2026-12-14T10:38:02.717689-05:00",
+      "generated_at": "2026-12-15T08:28:49.244630-05:00",
       "levels": [
         {
           "bar": "daily_close",
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-BTC-USD-ENTRY-20261213",
+          "id": "CX06B-BTC-USD-ENTRY-20261214",
           "invalidation_rule": "After a genuine entry, daily close below entry close - 2*N (N = 20-day mean absolute daily change), or below prior-20-day close low",
           "kind": "entry",
-          "last_full_close_utc": "2026-12-13T00:00:00+00:00",
+          "last_full_close_utc": "2026-12-14T00:00:00+00:00",
           "level": 84011.969,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1651.668,
+          "reference_atr": 1672.963,
           "strategy_id": "CX06B",
           "target_rule": "None; exit uses closing stop or channel exit. 25% per coin cap.",
           "ticker": "BTC-USD",
           "trigger": "cross_above",
-          "valid_from_utc": "2026-12-13T00:00:00+00:00"
+          "valid_from_utc": "2026-12-14T00:00:00+00:00"
         },
         {
           "bar": "daily_close",
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-ETH-USD-ENTRY-20261213",
+          "id": "CX06B-ETH-USD-ENTRY-20261214",
           "invalidation_rule": "After a genuine entry, daily close below entry close - 2*N (N = 20-day mean absolute daily change), or below prior-20-day close low",
           "kind": "entry",
-          "last_full_close_utc": "2026-12-13T00:00:00+00:00",
+          "last_full_close_utc": "2026-12-14T00:00:00+00:00",
           "level": 2470.766,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 36.628,
+          "reference_atr": 39.374,
           "strategy_id": "CX06B",
           "target_rule": "None; exit uses closing stop or channel exit. 25% per coin cap.",
           "ticker": "ETH-USD",
           "trigger": "cross_above",
-          "valid_from_utc": "2026-12-13T00:00:00+00:00"
+          "valid_from_utc": "2026-12-14T00:00:00+00:00"
         },
         {
           "bar": "weekly_close",
           "condition": "A completed Sunday 00:00 UTC weekly close strictly above max(SMA20,EMA21), with previous state flat",
           "direction": "LONG",
           "enabled": true,
-          "id": "SB26-BTC-ENTRY-2026-12-06",
+          "id": "SB26-BTC-ENTRY-2026-12-13",
           "invalidation_rule": "Flat: strategy entry is a fresh weekly close back above band. Do not enter if model state is already long.",
           "kind": "band_entry",
-          "level": 72740.812,
+          "level": 71839.399,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1651.668,
+          "reference_atr": 1672.963,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_above"
@@ -15489,14 +15489,14 @@
           "condition": "Model is flat; monitor lower boundary for regime reconciliation. No existing position is claimed.",
           "direction": "EXIT",
           "enabled": true,
-          "id": "SB26-BTC-EXIT-2026-12-06",
+          "id": "SB26-BTC-EXIT-2026-12-13",
           "invalidation_rule": "Model exit only below the lower band at Sunday weekly close.",
           "kind": "band_exit",
-          "level": 69695.555,
+          "level": 67310.446,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1651.668,
+          "reference_atr": 1672.963,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_below"
