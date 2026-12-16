@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16 09:30:13 ET",
+  "as_of": "2026-12-16 10:37:50 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -16,8 +16,8 @@
     "sha256": "0ad077c2251cd656c1426a6b98e51e595047781e2f3b943b81999a2f2024ed0c",
     "status": "ok"
   },
-  "built_at": "2026-12-16T09:38:58.347042-05:00",
-  "content_hash": "8282bdb3c90a5be17458acc2e26391004af086381cb7185ea0269efac12426e3",
+  "built_at": "2026-12-16T10:37:51.537691-05:00",
+  "content_hash": "6d7fd2d9203b3f39aa01d310e93874c837f49bcab8a4d0888ec988545923726b",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -25,9 +25,9 @@
       "cash_usd": 120.0,
       "current_tier": {},
       "deployed_usd": 80.0,
-      "mark_adjusted_equity": 197.1535,
+      "mark_adjusted_equity": 197.0036,
       "max_open_risk": null,
-      "open_unrealized_pnl": -2.8465,
+      "open_unrealized_pnl": -2.9964,
       "recorded_equity": 200.0,
       "recorded_equity_source": "risk_decisions.json account_equity",
       "total_open_risk": 8.0,
@@ -1377,8 +1377,8 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-16 09:30:13 ET",
-    "as_of_source": "mark PT-SB29-2026-10-30-001",
+    "as_of": "2026-12-16 10:37:50 ET",
+    "as_of_source": "watch_levels.json generated_at",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
@@ -1414,7 +1414,7 @@
         "source": "risk_decisions.json"
       },
       {
-        "as_of": "2026-12-16T08:31:39.973082-05:00",
+        "as_of": "2026-12-16T10:37:50.702828-05:00",
         "label": "Watch levels",
         "source": "watch_levels.json"
       },
@@ -1477,13 +1477,13 @@
         "format": "money",
         "hint": "Recorded equity plus open production-book unrealized P&L from the freshest sourced mark. Not a brokerage stream.",
         "label": "Mark-adjusted equity",
-        "value": 197.1535
+        "value": 197.0036
       },
       {
         "format": "pnl",
         "hint": "Open production paper trades only",
         "label": "Open unrealized P&L",
-        "value": -2.8465
+        "value": -2.9964
       },
       {
         "format": "money",
@@ -1553,9 +1553,9 @@
           "id": "SB29",
           "losses": 0,
           "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
-          "open_mark_as_of": "2026-12-16 09:30:13 ET",
+          "open_mark_as_of": "2026-12-16 10:30:01 ET",
           "open_trades": 1,
-          "open_unrealized_pnl_usd": -2.8465,
+          "open_unrealized_pnl_usd": -2.9964,
           "reachable_by_trade_50": true,
           "realized_pnl_usd": 0,
           "score": 3,
@@ -1653,9 +1653,9 @@
         "executed_at": null,
         "legs": [
           {
-            "change_pct": -7.953615551962953,
+            "change_pct": -8.049418198511068,
             "fill_price": 751.545,
-            "last_price": 691.77,
+            "last_price": 691.05,
             "notional_usd": 33.68,
             "price_time": "2026-10-30T14:43:21-04:00 (latest available Yahoo print; feed stale)",
             "shares": 0.044814,
@@ -1664,9 +1664,9 @@
             "weight_pct": 42.1
           },
           {
-            "change_pct": 0.2267156862745126,
+            "change_pct": 0.055147058823531506,
             "fill_price": 81.6,
-            "last_price": 81.785,
+            "last_price": 81.645,
             "notional_usd": 31.76,
             "price_time": "2026-10-30T15:44:57-04:00",
             "shares": 0.389216,
@@ -1675,9 +1675,9 @@
             "weight_pct": 39.7
           },
           {
-            "change_pct": -6.013237572172939,
+            "change_pct": -6.344176876496277,
             "fill_price": 355.05,
-            "last_price": 333.7,
+            "last_price": 332.525,
             "notional_usd": 14.56,
             "price_time": "2026-10-30T15:44:04-04:00",
             "shares": 0.041008,
@@ -1687,12 +1687,12 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-16 09:30:13 ET",
-          "basket_value_usd": 77.1535,
+          "as_of": "2026-12-16 10:30:01 ET",
+          "basket_value_usd": 77.0036,
           "freshness": "recent",
           "mark_source": "alerts/poll.log",
           "realized_pnl_net_fees_usd": null,
-          "unrealized_pnl_usd": -2.8465
+          "unrealized_pnl_usd": -2.9964
         },
         "mode": "paper",
         "name": null,
@@ -6253,7 +6253,7 @@
     "usage_source": "USAGE_RULES.md",
     "watcher": {
       "freshness": "recent",
-      "generated_at": "2026-12-16T08:31:39.973082-05:00",
+      "generated_at": "2026-12-16T10:37:50.702828-05:00",
       "level_count": 8,
       "levels": [
         {
@@ -6311,7 +6311,7 @@
           "enabled": true,
           "id": "NC06-TLT-WINDOW-2026-12-23",
           "kind": "calendar_window",
-          "level": 82.34,
+          "level": 82.33,
           "strategy_id": "NC06",
           "ticker": "TLT",
           "trigger": "calendar"
@@ -6323,7 +6323,7 @@
           "enabled": true,
           "id": "SB29-SPY-REBALANCE-20261130",
           "kind": "monthly_rebalance_window",
-          "level": 697.429993,
+          "level": 688.570007,
           "strategy_id": "SB29",
           "ticker": "SPY",
           "trigger": "calendar"
@@ -6335,7 +6335,7 @@
           "enabled": true,
           "id": "SB29-TLT-REBALANCE-20261130",
           "kind": "monthly_rebalance_window",
-          "level": 82.339996,
+          "level": 82.330002,
           "strategy_id": "SB29",
           "ticker": "TLT",
           "trigger": "calendar"
@@ -6347,7 +6347,7 @@
           "enabled": true,
           "id": "SB29-GLD-REBALANCE-20261130",
           "kind": "monthly_rebalance_window",
-          "level": 335.359985,
+          "level": 339.130005,
           "strategy_id": "SB29",
           "ticker": "GLD",
           "trigger": "calendar"
@@ -6421,7 +6421,7 @@
       {
         "bytes": 9937,
         "path": "watch_levels.json",
-        "sha256": "42bc5d3ebe6a03a30b13a9c7ade49f1a4ea9a561a111ea0dd4b4e23c06407057",
+        "sha256": "5589b2db7c8c9890d4813e18970b95b7cebcf3737a099c6151d7621f5b6cd2d7",
         "status": "ok"
       },
       {
@@ -6567,25 +6567,25 @@
         }
       ],
       "mark": {
-        "as_of": "2026-12-16 09:30:13 ET",
-        "basket_value_usd": 77.1535,
+        "as_of": "2026-12-16 10:30:01 ET",
+        "basket_value_usd": 77.0036,
         "leg_prices": {
-          "GLD": 333.7,
-          "SPY": 691.77,
-          "TLT": 81.785
+          "GLD": 332.525,
+          "SPY": 691.05,
+          "TLT": 81.645
         },
-        "mark_as_of": "2026-12-16 09:30:13 ET",
+        "mark_as_of": "2026-12-16 10:30:01 ET",
         "mark_source": "alerts/poll.log",
         "price_kind": "official_close",
         "price_source": "alerts poller output",
         "realized_pnl_usd": -0.2963,
         "total_pnl_pct": -2.462,
         "total_pnl_usd": -1.9697,
-        "unrealized_pnl_usd": -2.8465
+        "unrealized_pnl_usd": -2.9964
       },
       "mark_freshness": {
-        "et": "2026-12-16T09:30:13-05:00",
-        "source": "2026-12-16 09:30:13 ET",
+        "et": "2026-12-16T10:30:01-05:00",
+        "source": "2026-12-16 10:30:01 ET",
         "status": "recent"
       },
       "mode": "paper",
@@ -15188,25 +15188,25 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-16 09:30:13 ET",
-          "basket_value_usd": 77.1535,
+          "as_of": "2026-12-16 10:30:01 ET",
+          "basket_value_usd": 77.0036,
           "leg_prices": {
-            "GLD": 333.7,
-            "SPY": 691.77,
-            "TLT": 81.785
+            "GLD": 332.525,
+            "SPY": 691.05,
+            "TLT": 81.645
           },
-          "mark_as_of": "2026-12-16 09:30:13 ET",
+          "mark_as_of": "2026-12-16 10:30:01 ET",
           "mark_source": "alerts/poll.log",
           "price_kind": "official_close",
           "price_source": "alerts poller output",
           "realized_pnl_usd": -0.2963,
           "total_pnl_pct": -2.462,
           "total_pnl_usd": -1.9697,
-          "unrealized_pnl_usd": -2.8465
+          "unrealized_pnl_usd": -2.9964
         },
         "mark_freshness": {
-          "et": "2026-12-16T09:30:13-05:00",
-          "source": "2026-12-16 09:30:13 ET",
+          "et": "2026-12-16T10:30:01-05:00",
+          "source": "2026-12-16 10:30:01 ET",
           "status": "recent"
         },
         "mode": "paper",
@@ -15462,12 +15462,12 @@
     "watch": {
       "coverage_complete": null,
       "freshness": {
-        "et": "2026-12-16T08:31:39.973082-05:00",
-        "source": "2026-12-16T08:31:39.973082-05:00",
+        "et": "2026-12-16T10:37:50.702828-05:00",
+        "source": "2026-12-16T10:37:50.702828-05:00",
         "status": "recent"
       },
       "gaps": null,
-      "generated_at": "2026-12-16T08:31:39.973082-05:00",
+      "generated_at": "2026-12-16T10:37:50.702828-05:00",
       "levels": [
         {
           "bar": "daily_close",
@@ -15552,7 +15552,7 @@
           "id": "NC06-TLT-WINDOW-2026-12-23",
           "invalidation_rule": "Always-invested calendar strategy; official last-five-session timing. No fabricated price stop.",
           "kind": "calendar_window",
-          "level": 82.34,
+          "level": 82.33,
           "near_pct": 0,
           "price_source": "Yahoo",
           "start": "2026-12-23T16:00:00-05:00",
@@ -15569,11 +15569,11 @@
           "id": "SB29-SPY-REBALANCE-20261130",
           "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
           "kind": "monthly_rebalance_window",
-          "level": 697.429993,
+          "level": 688.570007,
           "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=697.43; TLT=82.34; GLD=335.36",
+          "reference_leg_prices_soft": "SPY=688.57; TLT=82.33; GLD=339.13",
           "start": "2026-11-30T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "SPY",
@@ -15588,11 +15588,11 @@
           "id": "SB29-TLT-REBALANCE-20261130",
           "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
           "kind": "monthly_rebalance_window",
-          "level": 82.339996,
+          "level": 82.330002,
           "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=697.43; TLT=82.34; GLD=335.36",
+          "reference_leg_prices_soft": "SPY=688.57; TLT=82.33; GLD=339.13",
           "start": "2026-11-30T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "TLT",
@@ -15607,11 +15607,11 @@
           "id": "SB29-GLD-REBALANCE-20261130",
           "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
           "kind": "monthly_rebalance_window",
-          "level": 335.359985,
+          "level": 339.130005,
           "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=697.43; TLT=82.34; GLD=335.36",
+          "reference_leg_prices_soft": "SPY=688.57; TLT=82.33; GLD=339.13",
           "start": "2026-11-30T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "GLD",
