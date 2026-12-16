@@ -16,8 +16,8 @@
     "sha256": "fff1a862e10c2d2a421fd621f16f3171ed3ee81801f26a11d2b49b746d11436b",
     "status": "ok"
   },
-  "built_at": "2026-12-16T08:00:03.137998-05:00",
-  "content_hash": "5c36703b62084a8eeaef800b49eb13b8e1694debd4e0c1290ad779eccb4b10b0",
+  "built_at": "2026-12-16T08:10:05.760559-05:00",
+  "content_hash": "a5fcd3097a0d4dc70de32629e1931e0db1a0e6df1274e867ca4e0bf75efc2634",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 136
+      "REJECT": 137
     },
     "approval_status": [
       {
@@ -1357,6 +1357,15 @@
         "live_eligible": false,
         "name": "Crypto 15-coin breakout with BTC SMA200 regime + breadth gate",
         "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-16T08:09:47-05:00",
+        "decision": "REJECT",
+        "id": "CX33",
+        "live_eligible": false,
+        "name": "freqtrade PatternRecognition CDLHIGHWAVE=-100 buy (crypto)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-15 16:44:30 ET",
@@ -1377,11 +1386,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 93,
+        "Crypto": 94,
         "Options": 27,
-        "Stocks & ETFs": 207
+        "Stocks & ETFs": 209
       },
-      "tested_total": 327
+      "tested_total": 330
     },
     "deterioration": {
       "flagged": [],
@@ -1418,12 +1427,12 @@
     ],
     "funnel": [
       {
-        "count": 327,
+        "count": 330,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 141,
+        "count": 142,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1482,7 +1491,7 @@
       },
       {
         "format": "int",
-        "hint": "136 rejected in approved_strategies.json",
+        "hint": "137 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1593,7 +1602,7 @@
     },
     "min_account": [
       {
-        "count": 261,
+        "count": 264,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5893,6 +5902,10 @@
         "count": 2
       },
       {
+        "batch": "2026-12-16_SE62",
+        "count": 2
+      },
+      {
         "batch": "2026-10-31e",
         "count": 1
       },
@@ -6103,10 +6116,14 @@
       {
         "batch": "2026-12-15_CX32_CRYPTO_TESTER",
         "count": 1
+      },
+      {
+        "batch": "2026-12-16_CX33_CRYPTO_TESTER",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 156,
+      "1": 159,
       "2": 149,
       "3": 15,
       "4": 2,
@@ -6387,9 +6404,9 @@
         "status": "ok"
       },
       {
-        "bytes": 117281,
+        "bytes": 118037,
         "path": "approved_strategies.json",
-        "sha256": "4da7b53584e5f662b0ee760068dfb74efb46f70eb5bd9b13d9c7f5099b591fe9",
+        "sha256": "d534cccfce89e2b185515885b3538bce79fa6663d8dce1d021b58d29312f2fd6",
         "status": "ok"
       },
       {
@@ -6453,15 +6470,15 @@
         "status": "ok"
       },
       {
-        "bytes": 224862,
+        "bytes": 227726,
         "path": "research/results_table.csv",
-        "sha256": "4c973b5c72c0f12128f98f0d9c7be7d69ef433a1a22bd7f984ec29ea14ca8027",
+        "sha256": "5faa6b40106ef3549a32fb33fd8f197d04132e4bf5381b717518779bd8993197",
         "status": "ok"
       },
       {
-        "bytes": 23060,
+        "bytes": 23757,
         "path": "research/queue.md",
-        "sha256": "eea11cf880f377aa642f46c04e04e15c0b44b74144568ece8955984cc3c39cf5",
+        "sha256": "86ee26692dd5582d70441ac22e4bfe8a129d1a54c8b185213d03b0d5c3e84fc6",
         "status": "ok"
       },
       {
@@ -13955,7 +13972,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 136
+      "REJECT": 137
     },
     "approvals": [
       {
@@ -15085,6 +15102,14 @@
         "id": "CX32",
         "live_eligible": false,
         "name": "Crypto 15-coin breakout with BTC SMA200 regime + breadth gate"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-16T08:09:47-05:00",
+        "decision": "REJECT",
+        "id": "CX33",
+        "live_eligible": false,
+        "name": "freqtrade PatternRecognition CDLHIGHWAVE=-100 buy (crypto)"
       }
     ],
     "calculation_notes": [
