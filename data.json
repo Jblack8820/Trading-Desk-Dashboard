@@ -16,8 +16,8 @@
     "sha256": "fff1a862e10c2d2a421fd621f16f3171ed3ee81801f26a11d2b49b746d11436b",
     "status": "ok"
   },
-  "built_at": "2026-12-16T08:10:05.760559-05:00",
-  "content_hash": "a5fcd3097a0d4dc70de32629e1931e0db1a0e6df1274e867ca4e0bf75efc2634",
+  "built_at": "2026-12-16T08:16:03.809584-05:00",
+  "content_hash": "40798865cce1dfd343a882b5f4674e3ac3c7d1c33e9dee8b32ff33f469252146",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 137
+      "REJECT": 138
     },
     "approval_status": [
       {
@@ -1366,6 +1366,15 @@
         "live_eligible": false,
         "name": "freqtrade PatternRecognition CDLHIGHWAVE=-100 buy (crypto)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-16T08:10:06-05:00",
+        "decision": "REJECT",
+        "id": "SE62",
+        "live_eligible": false,
+        "name": "Quantpedia REIT seasonality composite (IYR r1/r2/r12, rest T-bills)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-15 16:44:30 ET",
@@ -1432,7 +1441,7 @@
         "source": "research/results_table.csv"
       },
       {
-        "count": 142,
+        "count": 143,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1491,7 +1500,7 @@
       },
       {
         "format": "int",
-        "hint": "137 rejected in approved_strategies.json",
+        "hint": "138 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -6404,9 +6413,9 @@
         "status": "ok"
       },
       {
-        "bytes": 118037,
+        "bytes": 118845,
         "path": "approved_strategies.json",
-        "sha256": "d534cccfce89e2b185515885b3538bce79fa6663d8dce1d021b58d29312f2fd6",
+        "sha256": "7866bd14b107985e49e2533ae1b7dbe7bba65b7156b442445c20d67cae5715a0",
         "status": "ok"
       },
       {
@@ -13972,7 +13981,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 137
+      "REJECT": 138
     },
     "approvals": [
       {
@@ -15110,6 +15119,14 @@
         "id": "CX33",
         "live_eligible": false,
         "name": "freqtrade PatternRecognition CDLHIGHWAVE=-100 buy (crypto)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-16T08:10:06-05:00",
+        "decision": "REJECT",
+        "id": "SE62",
+        "live_eligible": false,
+        "name": "Quantpedia REIT seasonality composite (IYR r1/r2/r12, rest T-bills)"
       }
     ],
     "calculation_notes": [
