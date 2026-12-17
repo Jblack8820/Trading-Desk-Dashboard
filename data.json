@@ -16,8 +16,8 @@
     "sha256": "0ad077c2251cd656c1426a6b98e51e595047781e2f3b943b81999a2f2024ed0c",
     "status": "ok"
   },
-  "built_at": "2026-12-17T08:00:02.099780-05:00",
-  "content_hash": "cb17ea0ac67b8637f501d22fc4b7634c24a3de078ed915b2317fa561ece040e4",
+  "built_at": "2026-12-17T08:10:06.681622-05:00",
+  "content_hash": "57fc22f834fd648af2d3c4e9dc03661ac6712d8ce5a9071764f66b6ab06d2ab7",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 138
+      "REJECT": 141
     },
     "approval_status": [
       {
@@ -1375,6 +1375,33 @@
         "live_eligible": false,
         "name": "Quantpedia REIT seasonality composite (IYR r1/r2/r12, rest T-bills)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-17T08:09:18-05:00",
+        "decision": "REJECT",
+        "id": "SE63",
+        "live_eligible": false,
+        "name": "Quantpedia VIXM RSI(5) cross above 80 -> long VIXM 1 day (A standalone; B SPY 50/50 overlay)",
+        "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-17T08:09:18-05:00",
+        "decision": "REJECT",
+        "id": "CX35",
+        "live_eligible": false,
+        "name": "Crypto daily momentum long (close>SMA50 and >close 20d ago, exit close<SMA50, 3xATR stop)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-17T08:09:31-05:00",
+        "decision": "REJECT",
+        "id": "SE65",
+        "live_eligible": false,
+        "name": "Quantpedia earnings-calendar SPY Composite No 1 (hold SPY M1/M2 by prior M1 signs, else T-bills)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-16 16:00:34 ET",
@@ -1395,11 +1422,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 94,
+        "Crypto": 95,
         "Options": 27,
-        "Stocks & ETFs": 209
+        "Stocks & ETFs": 214
       },
-      "tested_total": 330
+      "tested_total": 336
     },
     "deterioration": {
       "flagged": [],
@@ -1436,12 +1463,12 @@
     ],
     "funnel": [
       {
-        "count": 330,
+        "count": 336,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 143,
+        "count": 146,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1500,7 +1527,7 @@
       },
       {
         "format": "int",
-        "hint": "138 rejected in approved_strategies.json",
+        "hint": "141 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1611,7 +1638,7 @@
     },
     "min_account": [
       {
-        "count": 264,
+        "count": 270,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5867,6 +5894,10 @@
         "count": 3
       },
       {
+        "batch": "2026-12-17_SE65",
+        "count": 3
+      },
+      {
         "batch": "2026-11-13_KR01",
         "count": 2
       },
@@ -5912,6 +5943,10 @@
       },
       {
         "batch": "2026-12-16_SE62",
+        "count": 2
+      },
+      {
+        "batch": "2026-12-17_SE63",
         "count": 2
       },
       {
@@ -6129,11 +6164,15 @@
       {
         "batch": "2026-12-16_CX33_CRYPTO_TESTER",
         "count": 1
+      },
+      {
+        "batch": "2026-12-17_CX35_CRYPTO_TESTER",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 159,
-      "2": 149,
+      "1": 164,
+      "2": 150,
       "3": 15,
       "4": 2,
       "5": 5
@@ -6413,9 +6452,9 @@
         "status": "ok"
       },
       {
-        "bytes": 118845,
+        "bytes": 121627,
         "path": "approved_strategies.json",
-        "sha256": "7866bd14b107985e49e2533ae1b7dbe7bba65b7156b442445c20d67cae5715a0",
+        "sha256": "2aec18e72da747f0acf0f85f6fbf31e6f293d35338fd4eb9b803da977e6a5aad",
         "status": "ok"
       },
       {
@@ -6479,15 +6518,15 @@
         "status": "ok"
       },
       {
-        "bytes": 227726,
+        "bytes": 232546,
         "path": "research/results_table.csv",
-        "sha256": "5faa6b40106ef3549a32fb33fd8f197d04132e4bf5381b717518779bd8993197",
+        "sha256": "c1c9f37283d6cbed12c520999882e3ace40e42a6f69b65c268874ee73517cb8c",
         "status": "ok"
       },
       {
-        "bytes": 24965,
+        "bytes": 26308,
         "path": "research/queue.md",
-        "sha256": "e7d38b89e7a0fa53766c63187b088cc2193beda6b0f72d5bb7df9987e73e72a2",
+        "sha256": "ab9d4dfa0ce25fb6999651424da1e9dc1169e1cf43837227d7f11c99f7a12ca6",
         "status": "ok"
       },
       {
@@ -13981,7 +14020,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 138
+      "REJECT": 141
     },
     "approvals": [
       {
@@ -15127,6 +15166,30 @@
         "id": "SE62",
         "live_eligible": false,
         "name": "Quantpedia REIT seasonality composite (IYR r1/r2/r12, rest T-bills)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-17T08:09:18-05:00",
+        "decision": "REJECT",
+        "id": "SE63",
+        "live_eligible": false,
+        "name": "Quantpedia VIXM RSI(5) cross above 80 -> long VIXM 1 day (A standalone; B SPY 50/50 overlay)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-17T08:09:18-05:00",
+        "decision": "REJECT",
+        "id": "CX35",
+        "live_eligible": false,
+        "name": "Crypto daily momentum long (close>SMA50 and >close 20d ago, exit close<SMA50, 3xATR stop)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-17T08:09:31-05:00",
+        "decision": "REJECT",
+        "id": "SE65",
+        "live_eligible": false,
+        "name": "Quantpedia earnings-calendar SPY Composite No 1 (hold SPY M1/M2 by prior M1 signs, else T-bills)"
       }
     ],
     "calculation_notes": [
