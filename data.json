@@ -16,8 +16,8 @@
     "sha256": "0ad077c2251cd656c1426a6b98e51e595047781e2f3b943b81999a2f2024ed0c",
     "status": "ok"
   },
-  "built_at": "2026-12-18T08:05:04.659759-05:00",
-  "content_hash": "ae5b802745d58ffb2ce821dfd08ae3b57fafae5c447fc0377e4cc43ce7470f98",
+  "built_at": "2026-12-18T08:15:03.352945-05:00",
+  "content_hash": "f96aa9dff2b98552dcc49afd723e1702394e6c12e70fc4a0beb1f10dafa91b49",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 141
+      "REJECT": 143
     },
     "approval_status": [
       {
@@ -1402,6 +1402,24 @@
         "live_eligible": false,
         "name": "Quantpedia earnings-calendar SPY Composite No 1 (hold SPY M1/M2 by prior M1 signs, else T-bills)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-18T08:08:40-05:00",
+        "decision": "REJECT",
+        "id": "SE64",
+        "live_eligible": false,
+        "name": "Orbital/QuantJourney W03 weekly RSI(14) reversion on 9 sector SPDRs (buy<35, sell>60, max 4x25%)",
+        "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-18T08:12:41-05:00",
+        "decision": "REJECT",
+        "id": "CX37",
+        "live_eligible": false,
+        "name": "Crypto AdaptiveTrendStrategy (EMA200 reclaim + EMA50 bull-dip bounce, exit close<EMA200)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-17 15:45:43 ET",
@@ -1422,11 +1440,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 95,
+        "Crypto": 96,
         "Options": 27,
-        "Stocks & ETFs": 214
+        "Stocks & ETFs": 216
       },
-      "tested_total": 336
+      "tested_total": 339
     },
     "deterioration": {
       "flagged": [],
@@ -1463,12 +1481,12 @@
     ],
     "funnel": [
       {
-        "count": 336,
+        "count": 339,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 146,
+        "count": 148,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1527,7 +1545,7 @@
       },
       {
         "format": "int",
-        "hint": "141 rejected in approved_strategies.json",
+        "hint": "143 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1638,7 +1656,7 @@
     },
     "min_account": [
       {
-        "count": 270,
+        "count": 273,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5950,6 +5968,10 @@
         "count": 2
       },
       {
+        "batch": "2026-12-18_SE64",
+        "count": 2
+      },
+      {
         "batch": "2026-10-31e",
         "count": 1
       },
@@ -6168,12 +6190,16 @@
       {
         "batch": "2026-12-17_CX35_CRYPTO_TESTER",
         "count": 1
+      },
+      {
+        "batch": "2026-12-18_CX37_CRYPTO_TESTER",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 164,
+      "1": 166,
       "2": 150,
-      "3": 15,
+      "3": 16,
       "4": 2,
       "5": 5
     },
@@ -6452,9 +6478,9 @@
         "status": "ok"
       },
       {
-        "bytes": 121627,
+        "bytes": 123793,
         "path": "approved_strategies.json",
-        "sha256": "2aec18e72da747f0acf0f85f6fbf31e6f293d35338fd4eb9b803da977e6a5aad",
+        "sha256": "72f2c2335cb2370335abf7239c9b0a0630df8f838858bdb2355eaeced33f610a",
         "status": "ok"
       },
       {
@@ -6518,15 +6544,15 @@
         "status": "ok"
       },
       {
-        "bytes": 232546,
+        "bytes": 235512,
         "path": "research/results_table.csv",
-        "sha256": "c1c9f37283d6cbed12c520999882e3ace40e42a6f69b65c268874ee73517cb8c",
+        "sha256": "86e96a01128502fa689befa3b14c3a5b6d9de4eb56cc8457bb273a2353c8e3cf",
         "status": "ok"
       },
       {
-        "bytes": 27599,
+        "bytes": 28328,
         "path": "research/queue.md",
-        "sha256": "9bc3301be98013857c0d8e2a9e11957e455caaddf6073b0c2049fc87fc87ce00",
+        "sha256": "7706e046a96c90e7248fe92952f348469278e8cc0698438a1c4220085f8b2f51",
         "status": "ok"
       },
       {
@@ -14020,7 +14046,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 141
+      "REJECT": 143
     },
     "approvals": [
       {
@@ -15190,6 +15216,22 @@
         "id": "SE65",
         "live_eligible": false,
         "name": "Quantpedia earnings-calendar SPY Composite No 1 (hold SPY M1/M2 by prior M1 signs, else T-bills)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-18T08:08:40-05:00",
+        "decision": "REJECT",
+        "id": "SE64",
+        "live_eligible": false,
+        "name": "Orbital/QuantJourney W03 weekly RSI(14) reversion on 9 sector SPDRs (buy<35, sell>60, max 4x25%)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-18T08:12:41-05:00",
+        "decision": "REJECT",
+        "id": "CX37",
+        "live_eligible": false,
+        "name": "Crypto AdaptiveTrendStrategy (EMA200 reclaim + EMA50 bull-dip bounce, exit close<EMA200)"
       }
     ],
     "calculation_notes": [
