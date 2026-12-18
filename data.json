@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17 15:45:43 ET",
+  "as_of": "2026-12-18 08:34:03 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -16,8 +16,8 @@
     "sha256": "d7ad13cd6a6c8ffd2569086ed586b87b5b3a47f88942ff7d940ead2aff959075",
     "status": "ok"
   },
-  "built_at": "2026-12-18T08:20:06.653827-05:00",
-  "content_hash": "5ea460392e90fc146ac6059e09d6c3e9bafd3a7f3e28f77b2fc4dc172867e23d",
+  "built_at": "2026-12-18T08:35:02.535772-05:00",
+  "content_hash": "d6a17d510de7bf34587a1ca96122fc6448eb2b59c08fa617fdfa6d874ba49b35",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 144
+      "REJECT": 145
     },
     "approval_status": [
       {
@@ -1429,10 +1429,19 @@
         "live_eligible": false,
         "name": "Quantpedia correlated stress reversal (IEF up + GLD/USO/SPY down -> long SPY 1d)",
         "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-18T08:33:27-05:00",
+        "decision": "REJECT",
+        "id": "SE67",
+        "live_eligible": false,
+        "name": "Quantpedia dual momentum GLD vs Bitcoin (IBIT/BTC-USD), weekly Wed rebalance, 4/8/12w (A pure; B 20% vol cap)",
+        "score": 1
       }
     ],
-    "as_of": "2026-12-17 15:45:43 ET",
-    "as_of_source": "mark PT-SB29-2026-10-30-001",
+    "as_of": "2026-12-18 08:34:03 ET",
+    "as_of_source": "watch_levels.json generated_at",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
@@ -1449,11 +1458,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 96,
+        "Crypto": 98,
         "Options": 27,
-        "Stocks & ETFs": 219
+        "Stocks & ETFs": 223
       },
-      "tested_total": 342
+      "tested_total": 348
     },
     "deterioration": {
       "flagged": [],
@@ -1468,7 +1477,7 @@
         "source": "risk_decisions.json"
       },
       {
-        "as_of": "2026-12-17T10:37:28.893236-05:00",
+        "as_of": "2026-12-18T08:34:03.104256-05:00",
         "label": "Watch levels",
         "source": "watch_levels.json"
       },
@@ -1490,12 +1499,12 @@
     ],
     "funnel": [
       {
-        "count": 342,
+        "count": 348,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 149,
+        "count": 150,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1554,7 +1563,7 @@
       },
       {
         "format": "int",
-        "hint": "144 rejected in approved_strategies.json",
+        "hint": "145 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1665,7 +1674,7 @@
     },
     "min_account": [
       {
-        "count": 276,
+        "count": 282,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5889,6 +5898,10 @@
         "count": 6
       },
       {
+        "batch": "2026-12-18_SE67",
+        "count": 6
+      },
+      {
         "batch": "2026-11-30_SE23-27_intraday",
         "count": 5
       },
@@ -6212,8 +6225,8 @@
     "score_counts": {
       "1": 169,
       "2": 150,
-      "3": 16,
-      "4": 2,
+      "3": 19,
+      "4": 5,
       "5": 5
     },
     "sources": [
@@ -6331,7 +6344,7 @@
     "usage_source": "USAGE_RULES.md",
     "watcher": {
       "freshness": "recent",
-      "generated_at": "2026-12-17T10:37:28.893236-05:00",
+      "generated_at": "2026-12-18T08:34:03.104256-05:00",
       "level_count": 8,
       "levels": [
         {
@@ -6339,9 +6352,9 @@
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-BTC-USD-ENTRY-20261216",
+          "id": "CX06B-BTC-USD-ENTRY-20261217",
           "kind": "entry",
-          "level": 81311.891,
+          "level": 81267.586,
           "strategy_id": "CX06B",
           "ticker": "BTC-USD",
           "trigger": "cross_above"
@@ -6351,7 +6364,7 @@
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-ETH-USD-ENTRY-20261216",
+          "id": "CX06B-ETH-USD-ENTRY-20261217",
           "kind": "entry",
           "level": 2422.312,
           "strategy_id": "CX06B",
@@ -6491,15 +6504,15 @@
         "status": "ok"
       },
       {
-        "bytes": 124778,
+        "bytes": 126014,
         "path": "approved_strategies.json",
-        "sha256": "503d19c21994625d9cd35c5b53c02638c8c7c3ff7849596afe2db04b6352f7d7",
+        "sha256": "2111cdd998067efe9b723caf46ce07e6ba25a65c0306ede38795972813ba1ce0",
         "status": "ok"
       },
       {
         "bytes": 9937,
         "path": "watch_levels.json",
-        "sha256": "296f4891a2d6768db961da716566b79adb3c27460cbd7bd8a09bf3bc1cf50987",
+        "sha256": "75ef6de05e48865f606fb3674b91f9c7717fce754148bc3fff4aae7e470b021b",
         "status": "ok"
       },
       {
@@ -6557,15 +6570,15 @@
         "status": "ok"
       },
       {
-        "bytes": 237726,
+        "bytes": 241572,
         "path": "research/results_table.csv",
-        "sha256": "39a776fccc70c3790e98749fa37bb418c65aed1ac1bd2f8c49981a2f36f18330",
+        "sha256": "168b5cfb48794b408f60eb9b90c3f635218e72b7e1857a4d2ca5b848df7835aa",
         "status": "ok"
       },
       {
-        "bytes": 29050,
+        "bytes": 29898,
         "path": "research/queue.md",
-        "sha256": "fb5e5f5ef82e59fd12a06d3a7566f0020f62be08db617b579cf3cb6e6228c695",
+        "sha256": "a07c7977c5534e95afbc78cfa322e10530e948f215d8a13a2800d487485c545e",
         "status": "ok"
       },
       {
@@ -14059,7 +14072,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 144
+      "REJECT": 145
     },
     "approvals": [
       {
@@ -15253,6 +15266,14 @@
         "id": "SE66",
         "live_eligible": false,
         "name": "Quantpedia correlated stress reversal (IEF up + GLD/USO/SPY down -> long SPY 1d)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-18T08:33:27-05:00",
+        "decision": "REJECT",
+        "id": "SE67",
+        "live_eligible": false,
+        "name": "Quantpedia dual momentum GLD vs Bitcoin (IBIT/BTC-USD), weekly Wed rebalance, 4/8/12w (A pure; B 20% vol cap)"
       }
     ],
     "calculation_notes": [
@@ -15588,52 +15609,52 @@
     "watch": {
       "coverage_complete": null,
       "freshness": {
-        "et": "2026-12-17T10:37:28.893236-05:00",
-        "source": "2026-12-17T10:37:28.893236-05:00",
+        "et": "2026-12-18T08:34:03.104256-05:00",
+        "source": "2026-12-18T08:34:03.104256-05:00",
         "status": "recent"
       },
       "gaps": null,
-      "generated_at": "2026-12-17T10:37:28.893236-05:00",
+      "generated_at": "2026-12-18T08:34:03.104256-05:00",
       "levels": [
         {
           "bar": "daily_close",
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-BTC-USD-ENTRY-20261216",
+          "id": "CX06B-BTC-USD-ENTRY-20261217",
           "invalidation_rule": "After a genuine entry, daily close below entry close - 2*N (N = 20-day mean absolute daily change), or below prior-20-day close low",
           "kind": "entry",
-          "last_full_close_utc": "2026-12-16T00:00:00+00:00",
-          "level": 81311.891,
+          "last_full_close_utc": "2026-12-17T00:00:00+00:00",
+          "level": 81267.586,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1721.021,
+          "reference_atr": 1728.804,
           "strategy_id": "CX06B",
           "target_rule": "None; exit uses closing stop or channel exit. 25% per coin cap.",
           "ticker": "BTC-USD",
           "trigger": "cross_above",
-          "valid_from_utc": "2026-12-16T00:00:00+00:00"
+          "valid_from_utc": "2026-12-17T00:00:00+00:00"
         },
         {
           "bar": "daily_close",
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-ETH-USD-ENTRY-20261216",
+          "id": "CX06B-ETH-USD-ENTRY-20261217",
           "invalidation_rule": "After a genuine entry, daily close below entry close - 2*N (N = 20-day mean absolute daily change), or below prior-20-day close low",
           "kind": "entry",
-          "last_full_close_utc": "2026-12-16T00:00:00+00:00",
+          "last_full_close_utc": "2026-12-17T00:00:00+00:00",
           "level": 2422.312,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 39.799,
+          "reference_atr": 42.286,
           "strategy_id": "CX06B",
           "target_rule": "None; exit uses closing stop or channel exit. 25% per coin cap.",
           "ticker": "ETH-USD",
           "trigger": "cross_above",
-          "valid_from_utc": "2026-12-16T00:00:00+00:00"
+          "valid_from_utc": "2026-12-17T00:00:00+00:00"
         },
         {
           "bar": "weekly_close",
@@ -15647,7 +15668,7 @@
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1721.021,
+          "reference_atr": 1728.804,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_above"
@@ -15664,7 +15685,7 @@
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1721.021,
+          "reference_atr": 1728.804,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_below"
