@@ -11,13 +11,13 @@
     "TRADE_MANAGER"
   ],
   "briefing_head": {
-    "head": "# Daily Briefing: Wed Dec 16, 2026\nWritten ~8:35 AM ET by BRIEFING. Live ES/NQ/VIX come from the Yahoo chart (delayed ~10 min; last ES/NQ bar 8:11 AM ET). Tue closes come from Yahoo 5m bars at 4:00 PM ET. The prefetch cache (built 8:21 AM ET) was used for the Tue RTH futures legs and month-end regime only. Its SPY/TLT/GLD/VIX bars were Dec 14, so they were not used for Tue.\n\n## ES/NQ bias, levels, overnight\n- Overnight: a rebound after Tue's slide. ES 7002.75, up from a 6958.25 RTH close. NQ 26379.25, up from 26003.5. Chips are leading (Reuters 6:03 AM: NVDA +1.1%, MU +3.5%, INTC +2.7% premarket). VIX 24.24 (Tue 25.42).\n- ES: ON H/L 7017.75 / 6922.25 (mid ~6970) | Tue RTH H/L/C 7094.5 / 6957.5 / 6958.25\n- NQ: ON H/L 26402.50 / 25811.50 (mid ~26107) | Tue RTH H/L/C 26544 / 26001 / 26003.5\n- **Bias: neutral to cautious long above the ON mids. Retail sales (8:30) and the flash PMIs (9:45) decide it.** Upside targets are the ON highs, then the Tue RTH opens (ES ~7086 / NQ ~26464). Below the mids, look to the ON lows. Tue faded an ORCL-led open, so fade extended pops again until highs hold.\n\n## Prior-day recap (Tue Dec 15)\n- Per AP, the S&P fell 1.3% and the Dow fell 786 points (-1.6%), its 5th straight loss and now down YTD (Reuters). The Nasdaq % is unverified this run. SPY 688.57 (-1.3%), TLT 82.33 (flat), GLD 339.13 (+1.1%). BTC 43,796 on the Dec 15 UTC bar (ETH 1,372).\n- Nov PPI headline -0.1% m/m, core +0.4% (CNBC/BLS). The hot core read cemented Fed-hike expectations (Deutsche Bank via Reuters). NVDA has given back half its gains since its Oct record on AI-financing and export-control scrutiny.\n\n## Desk activity\n- No fills, closes or new positions. The last paper_trades entry was Nov 18. STRATEGY_APPROVER rejected CX33 and SE62 this morning (8:09–8:10), after SE60, SE61 and CX32 Tue. The approved set is unchanged: SB26, SB29, NC06, CX06B (paper), with SB11 PAUSED. BRIEFING placed no trades.\n- Month-end regime unchanged (Nov): QQQ BELOW its 10-month SMA (-3.5%), breadth 4/22.",
+    "head": "# Daily Briefing — Fri Dec 18, 2026\nPrepared ~8:20 AM ET by BRIEFING. Completed prior-session marks use the validated prefetch cache (built 2026-12-18 8:10 AM ET, status `live`, split-adjusted Yahoo closes); live/overnight ES, NQ, VIX, and premarket ETFs come from TradingView and Yahoo intraday charts (~8:05–8:18 AM ET).\n\n## ES / NQ Bias, Key Levels & Overnight Action\n- **Overnight action:** Futures are digesting Thursday's huge AI-led surge ahead of ~$9T quarterly triple/quadruple witching opex. TradingView `ES1!` (March roll contract) is **7240.25** (-20.50 / -0.28%; ON H/L **7256.75 / 7218.50**, mid **7237.63**; Yahoo `ES=F` 8:05 AM ET 7243.50). `NQ1!` is **27519.50** (-148.50 / -0.54%; ON H/L **27608.75 / 27371.00**, mid **27489.88**; Yahoo `NQ=F` 8:05 AM ET 27529.00). `VIX` is **20.80** (+0.43 / +2.11%; ON H/L 21.19 / 20.64). *Roll note: prefetch Dec 17 daily closes (`ES=F` 7196.25, `NQ=F` 27385.75) reflect the expiring Dec contract; intraday/TV levels reflect the rolled Mar contract (Thu RTH H/L/C: ES **7276.75 / 7120.00 / 7258.75**, NQ **27724.25 / 26985.00 / 27616.25**).*\n- **Bias:** **Neutral to choppy mean-reversion** on opex pinning, with a mild downside lean in tech while MU drags semis. Above ON mids (**ES 7238 / NQ 27490**), look for a retest of ON highs (**7256.75 / 27608.75**) and Thu RTH highs (**7276.75 / 27724.25**). Below ON mids, risk opens to ON lows (**7218.50 / 27371.00**) and Thu RTH midpoint (~7198 / ~27355). Expect heavy dealer gamma and close-imbalance volatility.\n\n## Prior-Day Recap (Thu Dec 17, 2026)\n- **Equities:** Monster relief rally — S&P 500 **+3.19%** to 7,196.60, Nasdaq **+4.14%**, Dow **+1,058 pts (+2.21%)** (AP/CNN). Commerce Sec. Lutnick's Senate testimony eased fears that the Nvidia chip-smuggling probe would escalate, sending NVDA up ~12% (~$350B added); US-China chip-cooperation chatter, Anthropic's $17B chip-buying plan, and a 57-year low in jobless claims fueled broad risk-on.\n- **Official completed closes** *(prefetch cache, `as_of` 2026-12-17 09:30 ET equities / 00:00 ET futures / 03:00 ET VIX / 19:00 ET BTC)*: **SPY** $719.14 (+3.30%), **TLT** $80.58 (-1.30%), **GLD** $339.19 (+1.22%), **^VIX** 20.38 (-14.26%), **ES=F** 7196.25 (+3.21%), **NQ=F** 27385.75 (+4.33%), **BTC-USD** $44,203.23 (-1.27%).\n- **After-hours earnings:** **Micron (MU)** beat Q1 FY27 (rev $63.61B vs $62.12B est, adj EPS $39.93 vs $38.34 est, GM 87%) and guided Q2 above consensus ($68B rev, $43.50 EPS), yet fell ~5–7% AH/premarket on profit-taking and a modest $36B buyback boost. **Nike (NKE)** fell ~2.5% after Q2 revenue dropped 11% to $11.0B (EPS $0.37 vs $0.53).\n\n## Desk Activity & Strategy Recap\n- **Desk activity:** No new trades. Only open position is **SB29** (paper, 3-leg inverse-vol basket). Marked to Thu Dec 17 official closes: SPY 0.029914 sh = $21.51, TLT 0.476505 sh = $38.40, GLD 0.052409 sh = $17.78 → **$77.69** total (-$2.31 / -2.89% vs $80 start; **$5.69 cushion** above the $72.00 daily-close portfolio stop; next rebalance Dec 31 close). Strategy evaluations since Wed: **SE63, CX35, SE65** rejected Dec 17; **SE64, CX37** rejected this morning (Dec 18).\n- **Strategy status (148 tracked: 4 PAPER_APPROVED, 1 PAUSED, 143 REJECT):**\n  - **SB29** (*PAPER_APPROVED*, paper): 1 open / 0 closed, win rate n/a, -$0.30 realized / -$2.31 total vs $80. Active; no pause/retire flag.",
     "path": "desk/daily_briefing.md",
-    "sha256": "0ad077c2251cd656c1426a6b98e51e595047781e2f3b943b81999a2f2024ed0c",
+    "sha256": "d7ad13cd6a6c8ffd2569086ed586b87b5b3a47f88942ff7d940ead2aff959075",
     "status": "ok"
   },
-  "built_at": "2026-12-18T08:15:03.352945-05:00",
-  "content_hash": "f96aa9dff2b98552dcc49afd723e1702394e6c12e70fc4a0beb1f10dafa91b49",
+  "built_at": "2026-12-18T08:20:06.653827-05:00",
+  "content_hash": "5ea460392e90fc146ac6059e09d6c3e9bafd3a7f3e28f77b2fc4dc172867e23d",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 143
+      "REJECT": 144
     },
     "approval_status": [
       {
@@ -1420,6 +1420,15 @@
         "live_eligible": false,
         "name": "Crypto AdaptiveTrendStrategy (EMA200 reclaim + EMA50 bull-dip bounce, exit close<EMA200)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-18T08:19:23-05:00",
+        "decision": "REJECT",
+        "id": "SE66",
+        "live_eligible": false,
+        "name": "Quantpedia correlated stress reversal (IEF up + GLD/USO/SPY down -> long SPY 1d)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-17 15:45:43 ET",
@@ -1442,9 +1451,9 @@
       "tested": {
         "Crypto": 96,
         "Options": 27,
-        "Stocks & ETFs": 216
+        "Stocks & ETFs": 219
       },
-      "tested_total": 339
+      "tested_total": 342
     },
     "deterioration": {
       "flagged": [],
@@ -1481,12 +1490,12 @@
     ],
     "funnel": [
       {
-        "count": 339,
+        "count": 342,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 148,
+        "count": 149,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1545,7 +1554,7 @@
       },
       {
         "format": "int",
-        "hint": "143 rejected in approved_strategies.json",
+        "hint": "144 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1656,7 +1665,7 @@
     },
     "min_account": [
       {
-        "count": 273,
+        "count": 276,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5552,7 +5561,7 @@
       }
     ],
     "regime": {
-      "briefing_head": "# Daily Briefing: Wed Dec 16, 2026\nWritten ~8:35 AM ET by BRIEFING. Live ES/NQ/VIX come from the Yahoo chart (delayed ~10 min; last ES/NQ bar 8:11 AM ET). Tue closes come from Yahoo 5m bars at 4:00 PM ET. The prefetch cache (built 8:21 AM ET) was used for the Tue RTH futures legs and month-end regime only. Its SPY/TLT/GLD/VIX bars were Dec 14, so they were not used for Tue.\n\n## ES/NQ bias, levels, overnight\n- Overnight: a rebound after Tue's slide. ES 7002.75, up from a 6958.25 RTH close. NQ 26379.25, up from 26003.5. Chips are leading (Reuters 6:03 AM: NVDA +1.1%, MU +3.5%, INTC +2.7% premarket). VIX 24.24 (Tue 25.42).\n- ES: ON H/L 7017.75 / 6922.25 (mid ~6970) | Tue RTH H/L/C 7094.5 / 6957.5 / 6958.25\n- NQ: ON H/L 26402.50 / 25811.50 (mid ~26107) | Tue RTH H/L/C 26544 / 26001 / 26003.5\n- **Bias: neutral to cautious long above the ON mids. Retail sales (8:30) and the flash PMIs (9:45) decide it.** Upside targets are the ON highs, then the Tue RTH opens (ES ~7086 / NQ ~26464). Below the mids, look to the ON lows. Tue faded an ORCL-led open, so fade extended pops again until highs hold.\n\n## Prior-day recap (Tue Dec 15)\n- Per AP, the S&P fell 1.3% and the Dow fell 786 points (-1.6%), its 5th straight loss and now down YTD (Reuters). The Nasdaq % is unverified this run. SPY 688.57 (-1.3%), TLT 82.33 (flat), GLD 339.13 (+1.1%). BTC 43,796 on the Dec 15 UTC bar (ETH 1,372).\n- Nov PPI headline -0.1% m/m, core +0.4% (CNBC/BLS). The hot core read cemented Fed-hike expectations (Deutsche Bank via Reuters). NVDA has given back half its gains since its Oct record on AI-financing and export-control scrutiny.\n\n## Desk activity\n- No fills, closes or new positions. The last paper_trades entry was Nov 18. STRATEGY_APPROVER rejected CX33 and SE62 this morning (8:09–8:10), after SE60, SE61 and CX32 Tue. The approved set is unchanged: SB26, SB29, NC06, CX06B (paper), with SB11 PAUSED. BRIEFING placed no trades.\n- Month-end regime unchanged (Nov): QQQ BELOW its 10-month SMA (-3.5%), breadth 4/22.\n\n## Strategy recap\n| Strategy | Trades | W/L | Win rate | P&L | Flag |\n|---|---|---|---|---|---|\n| SB29 risk-premia (paper) | 1 open | 0/0 | n/a | Basket ~$77.60 at Tue closes (my calc; file mark Dec 8) | $5.60 above $72 stop; rebalance Dec 31 |\n| SB11 NY-open sweep (paper) | 1 closed | 0/1 | 0% | -$0.47 | PAUSED |\n| SE01 (tester, closed) | 1 closed | 1/0 | 100% | +$3.51 | Tester only |\nThere are no new pause or retire flags; the samples are too small. The SB29 cushion narrowed slightly (from $5.67): SPY fell, GLD rose.",
+      "briefing_head": "# Daily Briefing — Fri Dec 18, 2026\nPrepared ~8:20 AM ET by BRIEFING. Completed prior-session marks use the validated prefetch cache (built 2026-12-18 8:10 AM ET, status `live`, split-adjusted Yahoo closes); live/overnight ES, NQ, VIX, and premarket ETFs come from TradingView and Yahoo intraday charts (~8:05–8:18 AM ET).\n\n## ES / NQ Bias, Key Levels & Overnight Action\n- **Overnight action:** Futures are digesting Thursday's huge AI-led surge ahead of ~$9T quarterly triple/quadruple witching opex. TradingView `ES1!` (March roll contract) is **7240.25** (-20.50 / -0.28%; ON H/L **7256.75 / 7218.50**, mid **7237.63**; Yahoo `ES=F` 8:05 AM ET 7243.50). `NQ1!` is **27519.50** (-148.50 / -0.54%; ON H/L **27608.75 / 27371.00**, mid **27489.88**; Yahoo `NQ=F` 8:05 AM ET 27529.00). `VIX` is **20.80** (+0.43 / +2.11%; ON H/L 21.19 / 20.64). *Roll note: prefetch Dec 17 daily closes (`ES=F` 7196.25, `NQ=F` 27385.75) reflect the expiring Dec contract; intraday/TV levels reflect the rolled Mar contract (Thu RTH H/L/C: ES **7276.75 / 7120.00 / 7258.75**, NQ **27724.25 / 26985.00 / 27616.25**).*\n- **Bias:** **Neutral to choppy mean-reversion** on opex pinning, with a mild downside lean in tech while MU drags semis. Above ON mids (**ES 7238 / NQ 27490**), look for a retest of ON highs (**7256.75 / 27608.75**) and Thu RTH highs (**7276.75 / 27724.25**). Below ON mids, risk opens to ON lows (**7218.50 / 27371.00**) and Thu RTH midpoint (~7198 / ~27355). Expect heavy dealer gamma and close-imbalance volatility.\n\n## Prior-Day Recap (Thu Dec 17, 2026)\n- **Equities:** Monster relief rally — S&P 500 **+3.19%** to 7,196.60, Nasdaq **+4.14%**, Dow **+1,058 pts (+2.21%)** (AP/CNN). Commerce Sec. Lutnick's Senate testimony eased fears that the Nvidia chip-smuggling probe would escalate, sending NVDA up ~12% (~$350B added); US-China chip-cooperation chatter, Anthropic's $17B chip-buying plan, and a 57-year low in jobless claims fueled broad risk-on.\n- **Official completed closes** *(prefetch cache, `as_of` 2026-12-17 09:30 ET equities / 00:00 ET futures / 03:00 ET VIX / 19:00 ET BTC)*: **SPY** $719.14 (+3.30%), **TLT** $80.58 (-1.30%), **GLD** $339.19 (+1.22%), **^VIX** 20.38 (-14.26%), **ES=F** 7196.25 (+3.21%), **NQ=F** 27385.75 (+4.33%), **BTC-USD** $44,203.23 (-1.27%).\n- **After-hours earnings:** **Micron (MU)** beat Q1 FY27 (rev $63.61B vs $62.12B est, adj EPS $39.93 vs $38.34 est, GM 87%) and guided Q2 above consensus ($68B rev, $43.50 EPS), yet fell ~5–7% AH/premarket on profit-taking and a modest $36B buyback boost. **Nike (NKE)** fell ~2.5% after Q2 revenue dropped 11% to $11.0B (EPS $0.37 vs $0.53).\n\n## Desk Activity & Strategy Recap\n- **Desk activity:** No new trades. Only open position is **SB29** (paper, 3-leg inverse-vol basket). Marked to Thu Dec 17 official closes: SPY 0.029914 sh = $21.51, TLT 0.476505 sh = $38.40, GLD 0.052409 sh = $17.78 → **$77.69** total (-$2.31 / -2.89% vs $80 start; **$5.69 cushion** above the $72.00 daily-close portfolio stop; next rebalance Dec 31 close). Strategy evaluations since Wed: **SE63, CX35, SE65** rejected Dec 17; **SE64, CX37** rejected this morning (Dec 18).\n- **Strategy status (148 tracked: 4 PAPER_APPROVED, 1 PAUSED, 143 REJECT):**\n  - **SB29** (*PAPER_APPROVED*, paper): 1 open / 0 closed, win rate n/a, -$0.30 realized / -$2.31 total vs $80. Active; no pause/retire flag.\n  - **SB26, NC06, CX06B** (*PAPER_APPROVED*, paper): 0 trades, win rate n/a. No flags.\n  - **SB11** (*PAUSED*): 1 closed (0W-1L, **0% win rate**, -$0.47 realized). Remains **PAUSED**; no change.\n  - **SE01** (*REJECT / CLOSED_TESTER_ONLY*): 1 closed (1W-0L, 100% win rate, +$3.51 realized). Non-production; retired/rejected.\n\n## News & Earnings for Held Names (SPY, TLT, GLD)\n- **SPY** *(Thu $719.14; premarket $714.40, -0.66%)*: Pullback driven by MU/NKE post-earnings drag and ~$9T opex positioning; no ETF earnings.\n- **TLT** *(Thu $80.58; premarket $80.30, -0.35%)*: Pressured as 10Y Treasury yield surged +9bp to **4.99%** (30Y 5.37%, 2Y 4.80%) alongside Japan hiking rates to a 31-year high and hawkish Fed pricing.\n- **GLD** *(Thu $339.19; premarket $334.75, -1.31%)*: Slipping beneath Thursday's low as the USD firms and crude pares part of Thursday's +4% Strait of Hormuz tanker-attack surge (Brent settled $89.66).",
       "briefing_source": "daily_briefing.md",
       "events": [
         {
@@ -5661,7 +5670,7 @@
         }
       ],
       "events_updated": "Mon Dec 14, 2026, ~8:35 AM ET (by BRIEFING). Next refresh: Mon Dec 21 (weekly).",
-      "head": "# Daily Regime: Wed Dec 16, 2026\nWritten ~8:35 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo chart (delayed ~10 min; last bar 8:11 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Risk-off downtrend with an overnight bounce.** Tue: the S&P fell 1.3% and the Dow is down 5 straight days (AP/Reuters). ES 7002.75 / NQ 26379.25 are bouncing on chips.\n- Risk: **Elevated.** VIX 24.24 (Tue 25.42). The hot core PPI (+0.4%) keeps Fed hikes priced, and AI-financing fears persist.\n\n## Bias\n- Neutral to cautious long above the ON mids (ES ~6970 / NQ ~26107). The triggers are retail sales at 8:30 and flash PMIs at 9:45. Targets are the ON highs (7017.75 / 26402.5), then the Tue opens (~7086 / ~26464). Below the mids, look to the ON lows (6922.25 / 25811.5).\n\n## Key levels (ES=F / NQ=F)\nES: last 7002.75 | ON H/L 7017.75 / 6922.25 | Tue RTH H/L/C 7094.5 / 6957.5 / 6958.25\nNQ: last 26379.25 | ON H/L 26402.50 / 25811.50 | Tue RTH H/L/C 26544 / 26001 / 26003.5\n\n## Notes for SETUP_FINDER\n1. The QQQ 10-month filter is BELOW (Nov), so gated strategies stay flat or reduced.\n2. Events: retail sales 8:30, IP 9:15, flash PMIs 9:45. MU earnings Thu, triple witching Fri.\n3. Headline names: NVDA, MU, ORCL, AMD, TTD, BTC proxies (BTC ~43.8K).",
+      "head": "# Daily Regime: Fri Dec 18, 2026\nWritten ~8:20 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from TradingView (`CME_MINI:ES1!`, `CME_MINI:NQ1!`, `TVC:VIX`) and Yahoo intraday charts (~8:05–8:18 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Counter-trend relief surge pausing into opex.** Thu: S&P +3.19% (SPY $719.14), Nasdaq +4.14%, Dow +1,058 pts after Lutnick testimony eased NVDA China-probe fears. Overnight ES1! 7240.25 (-0.28%) / NQ1! 27519.50 (-0.54%) are digesting gains as MU fades post-earnings.\n- Risk: **Elevated-normal, opex-heavy.** VIX 20.80 (Thu close 20.38, -14.3%). 10Y yield at 4.99%, BoJ hiked to 31-yr high, and ~$9T quarterly triple/quadruple witching drives gamma/pin risk.\n\n## Bias\n- Neutral to choppy mean-reversion; mild tech drag from MU. Above ON mids (ES 7238 / NQ 27490), target ON highs (7256.75 / 27608.75) then Thu RTH highs (7276.75 / 27724.25). Below ON mids, look to ON lows (7218.50 / 27371.00).\n\n## Key levels (ES1! / NQ1!, rolled Mar contract)\nES: last 7240.25 | ON H/L 7256.75 / 7218.50 | Thu RTH H/L/C 7276.75 / 7120.00 / 7258.75\nNQ: last 27519.50 | ON H/L 27608.75 / 27371.00 | Thu RTH H/L/C 27724.25 / 26985.00 / 27616.25\n\n## Notes for SETUP_FINDER\n1. The QQQ 10-month filter is BELOW (Nov), so gated strategies stay flat or reduced despite Thu's rally.\n2. Events: Quarterly triple/quadruple witching all day (~$9T opex); UMich sentiment final at 10:00 AM ET (fcst 55.8).\n3. Headline names: MU (-5–7% PM after beat/raise), NVDA, AMD, NKE (-2.5% PM), MRNA; rates/TLT near 5% 10Y, GLD -1.3% PM.",
       "source": "daily_regime.md"
     },
     "rejected_high_score": [
@@ -5913,6 +5922,10 @@
       },
       {
         "batch": "2026-12-17_SE65",
+        "count": 3
+      },
+      {
+        "batch": "2026-12-18_SE66",
         "count": 3
       },
       {
@@ -6197,7 +6210,7 @@
       }
     ],
     "score_counts": {
-      "1": 166,
+      "1": 169,
       "2": 150,
       "3": 16,
       "4": 2,
@@ -6478,9 +6491,9 @@
         "status": "ok"
       },
       {
-        "bytes": 123793,
+        "bytes": 124778,
         "path": "approved_strategies.json",
-        "sha256": "72f2c2335cb2370335abf7239c9b0a0630df8f838858bdb2355eaeced33f610a",
+        "sha256": "503d19c21994625d9cd35c5b53c02638c8c7c3ff7849596afe2db04b6352f7d7",
         "status": "ok"
       },
       {
@@ -6502,15 +6515,15 @@
         "status": "ok"
       },
       {
-        "bytes": 4355,
+        "bytes": 6359,
         "path": "daily_briefing.md",
-        "sha256": "0ad077c2251cd656c1426a6b98e51e595047781e2f3b943b81999a2f2024ed0c",
+        "sha256": "d7ad13cd6a6c8ffd2569086ed586b87b5b3a47f88942ff7d940ead2aff959075",
         "status": "ok"
       },
       {
-        "bytes": 1900,
+        "bytes": 2196,
         "path": "daily_regime.md",
-        "sha256": "ccdc8d1cc3512a758d6e6df6bcfa08a8d847d2ca319d523cc2e4d50b2395dc72",
+        "sha256": "7dfeac0a95df9321da4510df59ea3d1465751afba0253427bde09ae35656026a",
         "status": "ok"
       },
       {
@@ -6544,15 +6557,15 @@
         "status": "ok"
       },
       {
-        "bytes": 235512,
+        "bytes": 237726,
         "path": "research/results_table.csv",
-        "sha256": "86e96a01128502fa689befa3b14c3a5b6d9de4eb56cc8457bb273a2353c8e3cf",
+        "sha256": "39a776fccc70c3790e98749fa37bb418c65aed1ac1bd2f8c49981a2f36f18330",
         "status": "ok"
       },
       {
-        "bytes": 28328,
+        "bytes": 29050,
         "path": "research/queue.md",
-        "sha256": "7706e046a96c90e7248fe92952f348469278e8cc0698438a1c4220085f8b2f51",
+        "sha256": "fb5e5f5ef82e59fd12a06d3a7566f0020f62be08db617b579cf3cb6e6228c695",
         "status": "ok"
       },
       {
@@ -14036,9 +14049,9 @@
   "publish_blocker": "No non-AI publish path: pages.grok.bot Pages are updated only by a Bot (official docs: https://cursor.com/help/grok-bot/pages). No wrangler/CLI or stored publish credential found on this box. Live URL is login-gated (HTTP 302 apps-gate). Canvas a875f485 is private and must not be modified. Local generator is ready; republish remains a parent/Bot-in-chat step.",
   "publish_status": "blocked_no_non_ai_path",
   "regime_head": {
-    "head": "# Daily Regime: Wed Dec 16, 2026\nWritten ~8:35 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo chart (delayed ~10 min; last bar 8:11 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Risk-off downtrend with an overnight bounce.** Tue: the S&P fell 1.3% and the Dow is down 5 straight days (AP/Reuters). ES 7002.75 / NQ 26379.25 are bouncing on chips.\n- Risk: **Elevated.** VIX 24.24 (Tue 25.42). The hot core PPI (+0.4%) keeps Fed hikes priced, and AI-financing fears persist.\n\n## Bias\n- Neutral to cautious long above the ON mids (ES ~6970 / NQ ~26107). The triggers are retail sales at 8:30 and flash PMIs at 9:45. Targets are the ON highs (7017.75 / 26402.5), then the Tue opens (~7086 / ~26464). Below the mids, look to the ON lows (6922.25 / 25811.5).\n\n## Key levels (ES=F / NQ=F)",
+    "head": "# Daily Regime: Fri Dec 18, 2026\nWritten ~8:20 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from TradingView (`CME_MINI:ES1!`, `CME_MINI:NQ1!`, `TVC:VIX`) and Yahoo intraday charts (~8:05–8:18 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Counter-trend relief surge pausing into opex.** Thu: S&P +3.19% (SPY $719.14), Nasdaq +4.14%, Dow +1,058 pts after Lutnick testimony eased NVDA China-probe fears. Overnight ES1! 7240.25 (-0.28%) / NQ1! 27519.50 (-0.54%) are digesting gains as MU fades post-earnings.\n- Risk: **Elevated-normal, opex-heavy.** VIX 20.80 (Thu close 20.38, -14.3%). 10Y yield at 4.99%, BoJ hiked to 31-yr high, and ~$9T quarterly triple/quadruple witching drives gamma/pin risk.\n\n## Bias\n- Neutral to choppy mean-reversion; mild tech drag from MU. Above ON mids (ES 7238 / NQ 27490), target ON highs (7256.75 / 27608.75) then Thu RTH highs (7276.75 / 27724.25). Below ON mids, look to ON lows (7218.50 / 27371.00).\n\n## Key levels (ES1! / NQ1!, rolled Mar contract)",
     "path": "desk/daily_regime.md",
-    "sha256": "ccdc8d1cc3512a758d6e6df6bcfa08a8d847d2ca319d523cc2e4d50b2395dc72",
+    "sha256": "7dfeac0a95df9321da4510df59ea3d1465751afba0253427bde09ae35656026a",
     "status": "ok"
   },
   "schema_version": 2,
@@ -14046,7 +14059,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 143
+      "REJECT": 144
     },
     "approvals": [
       {
@@ -15232,6 +15245,14 @@
         "id": "CX37",
         "live_eligible": false,
         "name": "Crypto AdaptiveTrendStrategy (EMA200 reclaim + EMA50 bull-dip bounce, exit close<EMA200)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-18T08:19:23-05:00",
+        "decision": "REJECT",
+        "id": "SE66",
+        "live_eligible": false,
+        "name": "Quantpedia correlated stress reversal (IEF up + GLD/USO/SPY down -> long SPY 1d)"
       }
     ],
     "calculation_notes": [
