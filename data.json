@@ -16,8 +16,8 @@
     "sha256": "d7ad13cd6a6c8ffd2569086ed586b87b5b3a47f88942ff7d940ead2aff959075",
     "status": "ok"
   },
-  "built_at": "2026-12-21T08:05:01.892749-05:00",
-  "content_hash": "f8f3d55102557038e36e1535ee8451d9b23bf9047f3ff51039aea4e5c75d10d1",
+  "built_at": "2026-12-21T08:15:04.621582-05:00",
+  "content_hash": "002879d43c45a3645e6211ad676e2226c72682453e62f2bca393239a8e02eda9",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 145
+      "REJECT": 146
     },
     "approval_status": [
       {
@@ -1438,6 +1438,15 @@
         "live_eligible": false,
         "name": "Quantpedia dual momentum GLD vs Bitcoin (IBIT/BTC-USD), weekly Wed rebalance, 4/8/12w (A pure; B 20% vol cap)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-21T08:11:49-05:00",
+        "decision": "REJECT",
+        "id": "SE71",
+        "live_eligible": false,
+        "name": "QuantpTrader December EEM year-end long (buy after first session on/after Dec 16; exit on close >2% above SMA14 or first January session; no stop)",
+        "score": 2
       }
     ],
     "as_of": "2026-12-18 16:00:00 ET",
@@ -1460,9 +1469,9 @@
       "tested": {
         "Crypto": 98,
         "Options": 27,
-        "Stocks & ETFs": 223
+        "Stocks & ETFs": 226
       },
-      "tested_total": 348
+      "tested_total": 351
     },
     "deterioration": {
       "flagged": [],
@@ -1499,12 +1508,12 @@
     ],
     "funnel": [
       {
-        "count": 348,
+        "count": 351,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 150,
+        "count": 151,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1563,7 +1572,7 @@
       },
       {
         "format": "int",
-        "hint": "145 rejected in approved_strategies.json",
+        "hint": "146 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1674,7 +1683,7 @@
     },
     "min_account": [
       {
-        "count": 282,
+        "count": 285,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5942,6 +5951,10 @@
         "count": 3
       },
       {
+        "batch": "2026-12-21_SE71",
+        "count": 3
+      },
+      {
         "batch": "2026-11-13_KR01",
         "count": 2
       },
@@ -6223,8 +6236,8 @@
       }
     ],
     "score_counts": {
-      "1": 169,
-      "2": 150,
+      "1": 170,
+      "2": 152,
       "3": 19,
       "4": 5,
       "5": 5
@@ -6504,9 +6517,9 @@
         "status": "ok"
       },
       {
-        "bytes": 126014,
+        "bytes": 127318,
         "path": "approved_strategies.json",
-        "sha256": "2111cdd998067efe9b723caf46ce07e6ba25a65c0306ede38795972813ba1ce0",
+        "sha256": "e7842646a2fb63a10696df849074e3a349187732975d5d946ce943a13e6e9784",
         "status": "ok"
       },
       {
@@ -6570,15 +6583,15 @@
         "status": "ok"
       },
       {
-        "bytes": 241572,
+        "bytes": 243555,
         "path": "research/results_table.csv",
-        "sha256": "168b5cfb48794b408f60eb9b90c3f635218e72b7e1857a4d2ca5b848df7835aa",
+        "sha256": "e87e8541865ee4c6529be1bc33f07b7a542f1b00ae25f1fcc0c9b432a9432807",
         "status": "ok"
       },
       {
-        "bytes": 30869,
+        "bytes": 31686,
         "path": "research/queue.md",
-        "sha256": "25b5f793b74b2b2c190ad0274d0865905c1b4dda46b3962497540fcbaf587cc1",
+        "sha256": "19cc2da6985fcc155d5dabdac2ad32923aabe887d44b54ecce81ce39b40d889c",
         "status": "ok"
       },
       {
@@ -14072,7 +14085,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 145
+      "REJECT": 146
     },
     "approvals": [
       {
@@ -15274,6 +15287,14 @@
         "id": "SE67",
         "live_eligible": false,
         "name": "Quantpedia dual momentum GLD vs Bitcoin (IBIT/BTC-USD), weekly Wed rebalance, 4/8/12w (A pure; B 20% vol cap)"
+      },
+      {
+        "backtest_score": 2,
+        "decided_at": "2026-12-21T08:11:49-05:00",
+        "decision": "REJECT",
+        "id": "SE71",
+        "live_eligible": false,
+        "name": "QuantpTrader December EEM year-end long (buy after first session on/after Dec 16; exit on close >2% above SMA14 or first January session; no stop)"
       }
     ],
     "calculation_notes": [
