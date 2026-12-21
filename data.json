@@ -11,13 +11,13 @@
     "TRADE_MANAGER"
   ],
   "briefing_head": {
-    "head": "# Daily Briefing — Fri Dec 18, 2026\nPrepared ~8:20 AM ET by BRIEFING. Completed prior-session marks use the validated prefetch cache (built 2026-12-18 8:10 AM ET, status `live`, split-adjusted Yahoo closes); live/overnight ES, NQ, VIX, and premarket ETFs come from TradingView and Yahoo intraday charts (~8:05–8:18 AM ET).\n\n## ES / NQ Bias, Key Levels & Overnight Action\n- **Overnight action:** Futures are digesting Thursday's huge AI-led surge ahead of ~$9T quarterly triple/quadruple witching opex. TradingView `ES1!` (March roll contract) is **7240.25** (-20.50 / -0.28%; ON H/L **7256.75 / 7218.50**, mid **7237.63**; Yahoo `ES=F` 8:05 AM ET 7243.50). `NQ1!` is **27519.50** (-148.50 / -0.54%; ON H/L **27608.75 / 27371.00**, mid **27489.88**; Yahoo `NQ=F` 8:05 AM ET 27529.00). `VIX` is **20.80** (+0.43 / +2.11%; ON H/L 21.19 / 20.64). *Roll note: prefetch Dec 17 daily closes (`ES=F` 7196.25, `NQ=F` 27385.75) reflect the expiring Dec contract; intraday/TV levels reflect the rolled Mar contract (Thu RTH H/L/C: ES **7276.75 / 7120.00 / 7258.75**, NQ **27724.25 / 26985.00 / 27616.25**).*\n- **Bias:** **Neutral to choppy mean-reversion** on opex pinning, with a mild downside lean in tech while MU drags semis. Above ON mids (**ES 7238 / NQ 27490**), look for a retest of ON highs (**7256.75 / 27608.75**) and Thu RTH highs (**7276.75 / 27724.25**). Below ON mids, risk opens to ON lows (**7218.50 / 27371.00**) and Thu RTH midpoint (~7198 / ~27355). Expect heavy dealer gamma and close-imbalance volatility.\n\n## Prior-Day Recap (Thu Dec 17, 2026)\n- **Equities:** Monster relief rally — S&P 500 **+3.19%** to 7,196.60, Nasdaq **+4.14%**, Dow **+1,058 pts (+2.21%)** (AP/CNN). Commerce Sec. Lutnick's Senate testimony eased fears that the Nvidia chip-smuggling probe would escalate, sending NVDA up ~12% (~$350B added); US-China chip-cooperation chatter, Anthropic's $17B chip-buying plan, and a 57-year low in jobless claims fueled broad risk-on.\n- **Official completed closes** *(prefetch cache, `as_of` 2026-12-17 09:30 ET equities / 00:00 ET futures / 03:00 ET VIX / 19:00 ET BTC)*: **SPY** $719.14 (+3.30%), **TLT** $80.58 (-1.30%), **GLD** $339.19 (+1.22%), **^VIX** 20.38 (-14.26%), **ES=F** 7196.25 (+3.21%), **NQ=F** 27385.75 (+4.33%), **BTC-USD** $44,203.23 (-1.27%).\n- **After-hours earnings:** **Micron (MU)** beat Q1 FY27 (rev $63.61B vs $62.12B est, adj EPS $39.93 vs $38.34 est, GM 87%) and guided Q2 above consensus ($68B rev, $43.50 EPS), yet fell ~5–7% AH/premarket on profit-taking and a modest $36B buyback boost. **Nike (NKE)** fell ~2.5% after Q2 revenue dropped 11% to $11.0B (EPS $0.37 vs $0.53).\n\n## Desk Activity & Strategy Recap\n- **Desk activity:** No new trades. Only open position is **SB29** (paper, 3-leg inverse-vol basket). Marked to Thu Dec 17 official closes: SPY 0.029914 sh = $21.51, TLT 0.476505 sh = $38.40, GLD 0.052409 sh = $17.78 → **$77.69** total (-$2.31 / -2.89% vs $80 start; **$5.69 cushion** above the $72.00 daily-close portfolio stop; next rebalance Dec 31 close). Strategy evaluations since Wed: **SE63, CX35, SE65** rejected Dec 17; **SE64, CX37** rejected this morning (Dec 18).\n- **Strategy status (148 tracked: 4 PAPER_APPROVED, 1 PAUSED, 143 REJECT):**\n  - **SB29** (*PAPER_APPROVED*, paper): 1 open / 0 closed, win rate n/a, -$0.30 realized / -$2.31 total vs $80. Active; no pause/retire flag.",
+    "head": "# Daily Briefing — Mon Dec 21, 2026\nPrepared ~8:25 AM ET by BRIEFING. Completed prior-session marks use the validated prefetch cache (built 2026-12-21 8:15 AM ET, status live, split-adjusted Yahoo closes; weekend stale_completed_bar accepted because the bars are Friday Dec 18). Live/overnight ES, NQ and VIX come from TradingView and Yahoo 5-minute charts (~8:08–8:18 AM ET). NYSE is open today.\n\n## ES / NQ Bias, Key Levels & Overnight Action\n- **Overnight action:** Futures are higher into a shortened Christmas week. TradingView ES1! is **7411.25** (+39.25 / +0.53%; ON H/L **7418.00 / 7354.50**, mid **7386.25**; Yahoo ES=F 8:08 AM ET 7414.00). NQ1! is **28235.50** (+117.25 / +0.42%; ON H/L **28342.25 / 27988.75**, mid **28165.50**; Yahoo NQ=F 8:08 AM ET 28256.75). VIX is **17.37** (-0.03; ON H/L 17.85 / 17.27). ES is holding near the overnight high and above Friday's RTH high (**7383.75**); NQ is above Friday's RTH high (**28136.25**) but off its overnight high. Reuters: Nasdaq 100 futures hit a five-week high.\n- **Bias:** **Mildly bullish / buy-the-dip** while ES holds the overnight mid **7386** and Friday's high **7384**. Upside: ES overnight high **7418**. Below **7384–7386**, look to the overnight low **7354.50**. NQ: hold **28165** mid / **28136** Friday high; lose those and **27988.75** overnight low is the next support. Headline risk: Senate passed tighter China chip-export controls Sunday (House next).\n\n## Prior-Day Recap (Fri Dec 18, 2026)\n- **Equities:** Third straight up day. S&P 500 **+1.46%** to **7,301.33**, Nasdaq Composite **+1.92%** to **24,888.18**, Dow **+600.84 / +1.23%** to **49,574.63** (Reuters). Best three-day stretch since late April 2025 (S&P +5.9%, Nasdaq +7.7%). Week: S&P +3.33%, Nasdaq +5.51%, Dow +1.19%. Micron fell **6.2%** after flagging export-control, China and data-center headwinds; the SOX still finished +0.1%. Quarterly triple witching expired about **$8.3T** of equity options (Asym Research, via Reuters); VIX closed **17.39**, lowest since Nov 4.\n- **Official completed closes** (prefetch cache, as_of 2026-12-18 09:30 ET equities / 03:00 ET VIX; BTC as_of 2026-12-20 19:00 ET, the prior UTC-day bar): **SPY** $727.39 (+1.15%), **TLT** $80.34 (-0.30%), **GLD** $333.99 (-1.53%), **^VIX** 17.39 (-14.67%), **BTC-USD** $45,071.29 (-2.88% vs prior UTC day). QQQ Friday close $677.90 (Yahoo daily).\n- **Friday futures RTH** (cache prior_rth, completed regular session Dec 18): ES H/L/C **7383.75 / 7242.25 / 7375.00**; NQ **28136.25 / 27519.25 / 28130.00**. Cache daily futures closes (ES=F 7215.06, NQ=F 27370.68) do not match these RTH closes and are not used as session marks.\n\n## Desk Activity & Strategy Recap\n- **Desk activity:** No new trades. Only open position is **SB29** (paper, 3-leg inverse-vol basket). Marked to Fri Dec 18 official closes: SPY 0.029914 sh = $21.76, TLT 0.476505 sh = $38.28, GLD 0.052409 sh = $17.50, **$77.55** total (-$2.45 / -3.07% vs $80 start; **$5.55 cushion** above the $72.00 daily-close portfolio stop; next rebalance Dec 31 close). Premarket marks (~8:17 AM ET): SPY $731.17, TLT $80.02, GLD $333.56.\n- **Strategy status (153 tracked: 4 PAPER_APPROVED, 1 PAUSED, 148 REJECT):**\n  - **SB29** (PAPER_APPROVED, paper): 1 open / 0 closed, win rate n/a, -$0.30 realized / -$2.45 total vs $80. Active; no pause/retire flag.",
     "path": "desk/daily_briefing.md",
-    "sha256": "d7ad13cd6a6c8ffd2569086ed586b87b5b3a47f88942ff7d940ead2aff959075",
+    "sha256": "07c84846e443a8e613b79961b4a867aa9362ede8bd3be84a8e447802b91900a6",
     "status": "ok"
   },
-  "built_at": "2026-12-21T08:15:04.621582-05:00",
-  "content_hash": "002879d43c45a3645e6211ad676e2226c72682453e62f2bca393239a8e02eda9",
+  "built_at": "2026-12-21T08:25:01.719145-05:00",
+  "content_hash": "787da77eaacb2773fa944254847639d58522582431e5250403b028b3dd6e2e22",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 146
+      "REJECT": 148
     },
     "approval_status": [
       {
@@ -1447,6 +1447,24 @@
         "live_eligible": false,
         "name": "QuantpTrader December EEM year-end long (buy after first session on/after Dec 16; exit on close >2% above SMA14 or first January session; no stop)",
         "score": 2
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-21T08:15:42-05:00",
+        "decision": "REJECT",
+        "id": "CX38",
+        "live_eligible": false,
+        "name": "CoinQuant daily CMO(14) zero-cross, long-only, 15-coin basket (5 x $40)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-21T08:17:28-05:00",
+        "decision": "REJECT",
+        "id": "SE69",
+        "live_eligible": false,
+        "name": "QS USO rebound after WTI expiration (buy USO close D+1, sell close D+2); BNO/SCO/short variants info",
+        "score": 1
       }
     ],
     "as_of": "2026-12-18 16:00:00 ET",
@@ -1467,11 +1485,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 98,
+        "Crypto": 99,
         "Options": 27,
-        "Stocks & ETFs": 226
+        "Stocks & ETFs": 230
       },
-      "tested_total": 351
+      "tested_total": 356
     },
     "deterioration": {
       "flagged": [],
@@ -1496,7 +1514,7 @@
         "source": "daily_regime.md"
       },
       {
-        "as_of": "Mon Dec 14, 2026, ~8:35 AM ET (by BRIEFING). Next refresh: Mon Dec 21 (weekly).",
+        "as_of": "Mon Dec 21, 2026, ~8:25 AM ET (by BRIEFING). Next refresh: Mon Dec 28 (weekly).",
         "label": "Events calendar",
         "source": "events_calendar.md"
       },
@@ -1508,12 +1526,12 @@
     ],
     "funnel": [
       {
-        "count": 351,
+        "count": 356,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 151,
+        "count": 153,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1572,7 +1590,7 @@
       },
       {
         "format": "int",
-        "hint": "146 rejected in approved_strategies.json",
+        "hint": "148 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1683,7 +1701,7 @@
     },
     "min_account": [
       {
-        "count": 285,
+        "count": 289,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -1693,7 +1711,7 @@
         "tier": "500_1000"
       },
       {
-        "count": 18,
+        "count": 19,
         "label": "$1,000+",
         "tier": "1000_plus"
       },
@@ -5579,116 +5597,148 @@
       }
     ],
     "regime": {
-      "briefing_head": "# Daily Briefing — Fri Dec 18, 2026\nPrepared ~8:20 AM ET by BRIEFING. Completed prior-session marks use the validated prefetch cache (built 2026-12-18 8:10 AM ET, status `live`, split-adjusted Yahoo closes); live/overnight ES, NQ, VIX, and premarket ETFs come from TradingView and Yahoo intraday charts (~8:05–8:18 AM ET).\n\n## ES / NQ Bias, Key Levels & Overnight Action\n- **Overnight action:** Futures are digesting Thursday's huge AI-led surge ahead of ~$9T quarterly triple/quadruple witching opex. TradingView `ES1!` (March roll contract) is **7240.25** (-20.50 / -0.28%; ON H/L **7256.75 / 7218.50**, mid **7237.63**; Yahoo `ES=F` 8:05 AM ET 7243.50). `NQ1!` is **27519.50** (-148.50 / -0.54%; ON H/L **27608.75 / 27371.00**, mid **27489.88**; Yahoo `NQ=F` 8:05 AM ET 27529.00). `VIX` is **20.80** (+0.43 / +2.11%; ON H/L 21.19 / 20.64). *Roll note: prefetch Dec 17 daily closes (`ES=F` 7196.25, `NQ=F` 27385.75) reflect the expiring Dec contract; intraday/TV levels reflect the rolled Mar contract (Thu RTH H/L/C: ES **7276.75 / 7120.00 / 7258.75**, NQ **27724.25 / 26985.00 / 27616.25**).*\n- **Bias:** **Neutral to choppy mean-reversion** on opex pinning, with a mild downside lean in tech while MU drags semis. Above ON mids (**ES 7238 / NQ 27490**), look for a retest of ON highs (**7256.75 / 27608.75**) and Thu RTH highs (**7276.75 / 27724.25**). Below ON mids, risk opens to ON lows (**7218.50 / 27371.00**) and Thu RTH midpoint (~7198 / ~27355). Expect heavy dealer gamma and close-imbalance volatility.\n\n## Prior-Day Recap (Thu Dec 17, 2026)\n- **Equities:** Monster relief rally — S&P 500 **+3.19%** to 7,196.60, Nasdaq **+4.14%**, Dow **+1,058 pts (+2.21%)** (AP/CNN). Commerce Sec. Lutnick's Senate testimony eased fears that the Nvidia chip-smuggling probe would escalate, sending NVDA up ~12% (~$350B added); US-China chip-cooperation chatter, Anthropic's $17B chip-buying plan, and a 57-year low in jobless claims fueled broad risk-on.\n- **Official completed closes** *(prefetch cache, `as_of` 2026-12-17 09:30 ET equities / 00:00 ET futures / 03:00 ET VIX / 19:00 ET BTC)*: **SPY** $719.14 (+3.30%), **TLT** $80.58 (-1.30%), **GLD** $339.19 (+1.22%), **^VIX** 20.38 (-14.26%), **ES=F** 7196.25 (+3.21%), **NQ=F** 27385.75 (+4.33%), **BTC-USD** $44,203.23 (-1.27%).\n- **After-hours earnings:** **Micron (MU)** beat Q1 FY27 (rev $63.61B vs $62.12B est, adj EPS $39.93 vs $38.34 est, GM 87%) and guided Q2 above consensus ($68B rev, $43.50 EPS), yet fell ~5–7% AH/premarket on profit-taking and a modest $36B buyback boost. **Nike (NKE)** fell ~2.5% after Q2 revenue dropped 11% to $11.0B (EPS $0.37 vs $0.53).\n\n## Desk Activity & Strategy Recap\n- **Desk activity:** No new trades. Only open position is **SB29** (paper, 3-leg inverse-vol basket). Marked to Thu Dec 17 official closes: SPY 0.029914 sh = $21.51, TLT 0.476505 sh = $38.40, GLD 0.052409 sh = $17.78 → **$77.69** total (-$2.31 / -2.89% vs $80 start; **$5.69 cushion** above the $72.00 daily-close portfolio stop; next rebalance Dec 31 close). Strategy evaluations since Wed: **SE63, CX35, SE65** rejected Dec 17; **SE64, CX37** rejected this morning (Dec 18).\n- **Strategy status (148 tracked: 4 PAPER_APPROVED, 1 PAUSED, 143 REJECT):**\n  - **SB29** (*PAPER_APPROVED*, paper): 1 open / 0 closed, win rate n/a, -$0.30 realized / -$2.31 total vs $80. Active; no pause/retire flag.\n  - **SB26, NC06, CX06B** (*PAPER_APPROVED*, paper): 0 trades, win rate n/a. No flags.\n  - **SB11** (*PAUSED*): 1 closed (0W-1L, **0% win rate**, -$0.47 realized). Remains **PAUSED**; no change.\n  - **SE01** (*REJECT / CLOSED_TESTER_ONLY*): 1 closed (1W-0L, 100% win rate, +$3.51 realized). Non-production; retired/rejected.\n\n## News & Earnings for Held Names (SPY, TLT, GLD)\n- **SPY** *(Thu $719.14; premarket $714.40, -0.66%)*: Pullback driven by MU/NKE post-earnings drag and ~$9T opex positioning; no ETF earnings.\n- **TLT** *(Thu $80.58; premarket $80.30, -0.35%)*: Pressured as 10Y Treasury yield surged +9bp to **4.99%** (30Y 5.37%, 2Y 4.80%) alongside Japan hiking rates to a 31-year high and hawkish Fed pricing.\n- **GLD** *(Thu $339.19; premarket $334.75, -1.31%)*: Slipping beneath Thursday's low as the USD firms and crude pares part of Thursday's +4% Strait of Hormuz tanker-attack surge (Brent settled $89.66).",
+      "briefing_head": "# Daily Briefing — Mon Dec 21, 2026\nPrepared ~8:25 AM ET by BRIEFING. Completed prior-session marks use the validated prefetch cache (built 2026-12-21 8:15 AM ET, status live, split-adjusted Yahoo closes; weekend stale_completed_bar accepted because the bars are Friday Dec 18). Live/overnight ES, NQ and VIX come from TradingView and Yahoo 5-minute charts (~8:08–8:18 AM ET). NYSE is open today.\n\n## ES / NQ Bias, Key Levels & Overnight Action\n- **Overnight action:** Futures are higher into a shortened Christmas week. TradingView ES1! is **7411.25** (+39.25 / +0.53%; ON H/L **7418.00 / 7354.50**, mid **7386.25**; Yahoo ES=F 8:08 AM ET 7414.00). NQ1! is **28235.50** (+117.25 / +0.42%; ON H/L **28342.25 / 27988.75**, mid **28165.50**; Yahoo NQ=F 8:08 AM ET 28256.75). VIX is **17.37** (-0.03; ON H/L 17.85 / 17.27). ES is holding near the overnight high and above Friday's RTH high (**7383.75**); NQ is above Friday's RTH high (**28136.25**) but off its overnight high. Reuters: Nasdaq 100 futures hit a five-week high.\n- **Bias:** **Mildly bullish / buy-the-dip** while ES holds the overnight mid **7386** and Friday's high **7384**. Upside: ES overnight high **7418**. Below **7384–7386**, look to the overnight low **7354.50**. NQ: hold **28165** mid / **28136** Friday high; lose those and **27988.75** overnight low is the next support. Headline risk: Senate passed tighter China chip-export controls Sunday (House next).\n\n## Prior-Day Recap (Fri Dec 18, 2026)\n- **Equities:** Third straight up day. S&P 500 **+1.46%** to **7,301.33**, Nasdaq Composite **+1.92%** to **24,888.18**, Dow **+600.84 / +1.23%** to **49,574.63** (Reuters). Best three-day stretch since late April 2025 (S&P +5.9%, Nasdaq +7.7%). Week: S&P +3.33%, Nasdaq +5.51%, Dow +1.19%. Micron fell **6.2%** after flagging export-control, China and data-center headwinds; the SOX still finished +0.1%. Quarterly triple witching expired about **$8.3T** of equity options (Asym Research, via Reuters); VIX closed **17.39**, lowest since Nov 4.\n- **Official completed closes** (prefetch cache, as_of 2026-12-18 09:30 ET equities / 03:00 ET VIX; BTC as_of 2026-12-20 19:00 ET, the prior UTC-day bar): **SPY** $727.39 (+1.15%), **TLT** $80.34 (-0.30%), **GLD** $333.99 (-1.53%), **^VIX** 17.39 (-14.67%), **BTC-USD** $45,071.29 (-2.88% vs prior UTC day). QQQ Friday close $677.90 (Yahoo daily).\n- **Friday futures RTH** (cache prior_rth, completed regular session Dec 18): ES H/L/C **7383.75 / 7242.25 / 7375.00**; NQ **28136.25 / 27519.25 / 28130.00**. Cache daily futures closes (ES=F 7215.06, NQ=F 27370.68) do not match these RTH closes and are not used as session marks.\n\n## Desk Activity & Strategy Recap\n- **Desk activity:** No new trades. Only open position is **SB29** (paper, 3-leg inverse-vol basket). Marked to Fri Dec 18 official closes: SPY 0.029914 sh = $21.76, TLT 0.476505 sh = $38.28, GLD 0.052409 sh = $17.50, **$77.55** total (-$2.45 / -3.07% vs $80 start; **$5.55 cushion** above the $72.00 daily-close portfolio stop; next rebalance Dec 31 close). Premarket marks (~8:17 AM ET): SPY $731.17, TLT $80.02, GLD $333.56.\n- **Strategy status (153 tracked: 4 PAPER_APPROVED, 1 PAUSED, 148 REJECT):**\n  - **SB29** (PAPER_APPROVED, paper): 1 open / 0 closed, win rate n/a, -$0.30 realized / -$2.45 total vs $80. Active; no pause/retire flag.\n  - **SB26, NC06, CX06B** (PAPER_APPROVED, paper): 0 trades, win rate n/a. No flags.\n  - **SB11** (PAUSED): 1 closed (0W-1L, **0% win rate**, -$0.47 realized). Remains **PAUSED**.\n  - **SE01** (REJECT / CLOSED_TESTER_ONLY): 1 closed (1W-0L, 100% win rate, +$3.51 realized). Non-production.\n  - Rejected since Friday's briefing: **SE66, SE67** (Fri Dec 18) and **SE71, CX38, SE69** (this morning).\n\n## News & Earnings for Held Names (SPY, TLT, GLD)\n- **SPY** (Fri $727.39; premarket $731.17, +0.52%): Extending the three-day rally. The Senate export-control bill is a semis headline, but futures are shrugging it off so far (Yahoo Finance). No ETF earnings. Key data Wednesday: Q3 GDP final and November PCE.\n- **TLT** (Fri $80.34; premarket $80.02, -0.40%): Soft as the 10-year yield is **5.007%** (TradingView US10Y, +0.02). Markets still price further Fed hikes next year (Reuters, Friday).",
       "briefing_source": "daily_briefing.md",
       "events": [
         {
-          "date": "Mon Dec 14",
-          "date_iso": "2026-12-14",
-          "event": "13-week and 26-week bill auctions",
-          "impact": "Med",
-          "source": "helious.io",
+          "date": "Mon Dec 21",
+          "date_iso": "2026-12-21",
+          "event": "Chicago Fed National Activity Index (Nov)",
+          "impact": "Low",
+          "source": "Newsquawk",
+          "time_et": "8:30 AM"
+        },
+        {
+          "date": "Mon Dec 21",
+          "date_iso": "2026-12-21",
+          "event": "13- and 26-week bill auctions",
+          "impact": "Low/Med",
+          "source": "Newsquawk",
           "time_et": "11:30 AM"
         },
         {
-          "date": "Mon Dec 14",
-          "date_iso": "2026-12-14",
-          "event": "Earnings: Oracle (ORCL)",
-          "impact": "High",
-          "source": "Yahoo Finance",
+          "date": "Mon Dec 21",
+          "date_iso": "2026-12-21",
+          "event": "WTI January 2027 futures expiry",
+          "impact": "Med",
+          "source": "Newsquawk",
+          "time_et": "2:30 PM"
+        },
+        {
+          "date": "Mon Dec 21",
+          "date_iso": "2026-12-21",
+          "event": "Earnings: RF Industries (RFIL)",
+          "impact": "Low",
+          "source": "StockTitan",
           "time_et": "AMC"
         },
         {
-          "date": "Tue Dec 15",
-          "date_iso": "2026-12-15",
-          "event": "ADP weekly employment",
+          "date": "Mon Dec 21",
+          "date_iso": "2026-12-21",
+          "event": "Senate passed tighter China chip-export controls Sunday; House next",
           "impact": "Med",
-          "source": "helious.io",
+          "source": "Reuters",
+          "time_et": "—"
+        },
+        {
+          "date": "Tue Dec 22",
+          "date_iso": "2026-12-22",
+          "event": "ADP weekly employment",
+          "impact": "Low/Med",
+          "source": "Newsquawk",
           "time_et": "8:15 AM"
         },
         {
-          "date": "Tue Dec 15",
-          "date_iso": "2026-12-15",
-          "event": "PPI (Nov): headline fcst -0.2% m/m; core fcst +0.2% m/m. Also Empire State",
-          "impact": "High",
-          "source": "helious.io",
-          "time_et": "8:30 AM"
-        },
-        {
-          "date": "Tue Dec 15",
-          "date_iso": "2026-12-15",
-          "event": "Trump–Xi bilateral dinner (Mar-a-Lago)",
-          "impact": "Med/High",
-          "source": "Yahoo Finance",
-          "time_et": "evening"
-        },
-        {
-          "date": "Wed Dec 16",
-          "date_iso": "2026-12-16",
-          "event": "Retail sales (Nov): fcst 0.0% m/m; ex-autos -0.1%",
-          "impact": "High",
-          "source": "helious.io",
-          "time_et": "8:30 AM"
-        },
-        {
-          "date": "Wed Dec 16",
-          "date_iso": "2026-12-16",
-          "event": "Industrial production",
+          "date": "Tue Dec 22",
+          "date_iso": "2026-12-22",
+          "event": "Earnings: Paychex (PAYX)",
           "impact": "Med",
-          "source": "helious.io",
-          "time_et": "9:15 AM"
+          "source": "StockTitan",
+          "time_et": "BMO"
         },
         {
-          "date": "Wed Dec 16",
-          "date_iso": "2026-12-16",
-          "event": "S&P Global flash PMIs (Mfg/Services)",
-          "impact": "High",
-          "source": "helious.io",
-          "time_et": "9:45 AM"
-        },
-        {
-          "date": "Thu Dec 17",
-          "date_iso": "2026-12-17",
-          "event": "Jobless claims, Philly Fed, housing starts and permits",
+          "date": "Tue Dec 22",
+          "date_iso": "2026-12-22",
+          "event": "Conference Board consumer confidence (Dec); Richmond Fed",
           "impact": "Med",
-          "source": "helious.io",
-          "time_et": "8:30 AM"
-        },
-        {
-          "date": "Thu Dec 17",
-          "date_iso": "2026-12-17",
-          "event": "Commerce Sec. Lutnick testifies on export controls (NVDA)",
-          "impact": "Med",
-          "source": "Yahoo Finance",
-          "time_et": "TBD"
-        },
-        {
-          "date": "Thu Dec 17",
-          "date_iso": "2026-12-17",
-          "event": "Earnings: Micron (MU), timing [UNVERIFIED]",
-          "impact": "High",
-          "source": "Yahoo Finance",
-          "time_et": "TBD"
-        },
-        {
-          "date": "Fri Dec 18",
-          "date_iso": "2026-12-18",
-          "event": "UMich sentiment",
-          "impact": "Med",
-          "source": "helious.io",
+          "source": "Newsquawk / StockTitan",
           "time_et": "10:00 AM"
         },
         {
-          "date": "Fri Dec 18",
-          "date_iso": "2026-12-18",
-          "event": "Quarterly triple witching (opex)",
+          "date": "Tue Dec 22",
+          "date_iso": "2026-12-22",
+          "event": "$13bn 20-year bond auction",
+          "impact": "Med",
+          "source": "Newsquawk",
+          "time_et": "1:00 PM"
+        },
+        {
+          "date": "Tue Dec 22",
+          "date_iso": "2026-12-22",
+          "event": "Earnings: KB Home (KBH)",
+          "impact": "Med",
+          "source": "StockTitan",
+          "time_et": "AMC"
+        },
+        {
+          "date": "Wed Dec 23",
+          "date_iso": "2026-12-23",
+          "event": "PCE / core PCE (Nov); PCE YY exp 3.7%, core PCE YY exp 3.4%",
           "impact": "High",
-          "source": "Yahoo Finance",
+          "source": "Newsquawk",
+          "time_et": "8:30 AM"
+        },
+        {
+          "date": "Wed Dec 23",
+          "date_iso": "2026-12-23",
+          "event": "GDP Q3 final (prior 2.2% QQ) and corporate profits",
+          "impact": "High",
+          "source": "Newsquawk / StockTitan",
+          "time_et": "8:30 AM"
+        },
+        {
+          "date": "Wed Dec 23",
+          "date_iso": "2026-12-23",
+          "event": "Durable goods (Nov) exp +0.1%",
+          "impact": "High",
+          "source": "Newsquawk / StockTitan",
+          "time_et": "8:30 AM"
+        },
+        {
+          "date": "Wed Dec 23",
+          "date_iso": "2026-12-23",
+          "event": "New home sales (Nov)",
+          "impact": "Med",
+          "source": "Newsquawk",
+          "time_et": "10:00 AM"
+        },
+        {
+          "date": "Thu Dec 24",
+          "date_iso": "2026-12-24",
+          "event": "Initial jobless claims",
+          "impact": "Med",
+          "source": "Newsquawk",
+          "time_et": "8:30 AM"
+        },
+        {
+          "date": "Thu Dec 24",
+          "date_iso": "2026-12-24",
+          "event": "US equity early close (Christmas Eve)",
+          "impact": "Med",
+          "source": "Newsquawk / StockTitan",
+          "time_et": "1:00 PM"
+        },
+        {
+          "date": "Fri Dec 25",
+          "date_iso": "2026-12-25",
+          "event": "Christmas Day — US markets closed",
+          "impact": "—",
+          "source": "Newsquawk",
           "time_et": "all day"
         }
       ],
-      "events_updated": "Mon Dec 14, 2026, ~8:35 AM ET (by BRIEFING). Next refresh: Mon Dec 21 (weekly).",
-      "head": "# Daily Regime: Fri Dec 18, 2026\nWritten ~8:20 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from TradingView (`CME_MINI:ES1!`, `CME_MINI:NQ1!`, `TVC:VIX`) and Yahoo intraday charts (~8:05–8:18 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Counter-trend relief surge pausing into opex.** Thu: S&P +3.19% (SPY $719.14), Nasdaq +4.14%, Dow +1,058 pts after Lutnick testimony eased NVDA China-probe fears. Overnight ES1! 7240.25 (-0.28%) / NQ1! 27519.50 (-0.54%) are digesting gains as MU fades post-earnings.\n- Risk: **Elevated-normal, opex-heavy.** VIX 20.80 (Thu close 20.38, -14.3%). 10Y yield at 4.99%, BoJ hiked to 31-yr high, and ~$9T quarterly triple/quadruple witching drives gamma/pin risk.\n\n## Bias\n- Neutral to choppy mean-reversion; mild tech drag from MU. Above ON mids (ES 7238 / NQ 27490), target ON highs (7256.75 / 27608.75) then Thu RTH highs (7276.75 / 27724.25). Below ON mids, look to ON lows (7218.50 / 27371.00).\n\n## Key levels (ES1! / NQ1!, rolled Mar contract)\nES: last 7240.25 | ON H/L 7256.75 / 7218.50 | Thu RTH H/L/C 7276.75 / 7120.00 / 7258.75\nNQ: last 27519.50 | ON H/L 27608.75 / 27371.00 | Thu RTH H/L/C 27724.25 / 26985.00 / 27616.25\n\n## Notes for SETUP_FINDER\n1. The QQQ 10-month filter is BELOW (Nov), so gated strategies stay flat or reduced despite Thu's rally.\n2. Events: Quarterly triple/quadruple witching all day (~$9T opex); UMich sentiment final at 10:00 AM ET (fcst 55.8).\n3. Headline names: MU (-5–7% PM after beat/raise), NVDA, AMD, NKE (-2.5% PM), MRNA; rates/TLT near 5% 10Y, GLD -1.3% PM.",
+      "events_updated": "Mon Dec 21, 2026, ~8:25 AM ET (by BRIEFING). Next refresh: Mon Dec 28 (weekly).",
+      "head": "# Daily Regime: Mon Dec 21, 2026\nWritten ~8:25 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from TradingView (CME_MINI:ES1!, CME_MINI:NQ1!, TVC:VIX) and Yahoo 5-minute charts (~8:08–8:18 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Trend continuation after a three-day rally.** Friday: S&P +1.46% to 7,301.33, Nasdaq +1.92%, Dow +1.23%. Overnight ES1! 7411.25 (+0.53%) / NQ1! 28235.50 (+0.42%) are above Friday RTH highs (7383.75 / 28136.25).\n- Risk: **Calmer, holiday week.** VIX 17.37 (Friday close 17.39, lowest since Nov 4). 10Y ~5.01%. Wednesday PCE/GDP is the week's main event risk. Senate chip export-control bill is a semis headline.\n\n## Bias\n- Mildly bullish while ES holds the overnight mid 7386 and Friday high 7384. Above, look to the overnight high 7418. Below, overnight low 7354.50. NQ: hold 28165 / 28136; below, 27988.75.\n\n## Key levels (ES1! / NQ1!)\nES: last 7411.25 | ON H/L 7418.00 / 7354.50 | Fri RTH H/L/C 7383.75 / 7242.25 / 7375.00\nNQ: last 28235.50 | ON H/L 28342.25 / 27988.75 | Fri RTH H/L/C 28136.25 / 27519.25 / 28130.00\n\n## Notes for SETUP_FINDER\n1. The QQQ 10-month filter is BELOW (Nov), so gated strategies stay flat or reduced despite the bounce.\n2. Events today: no high-impact US data. Chicago Fed activity index 8:30 AM ET; WTI Jan expiry 2:30 PM ET. Wednesday 8:30 AM ET: PCE, Q3 GDP final, durable goods.\n3. Headline names: NVDA (export controls), MU (Friday -6.2%), VKTX, ANT. Held basket: SPY firm premarket, TLT softer, GLD flat.",
       "source": "daily_regime.md"
     },
     "rejected_high_score": [
@@ -5928,6 +5978,10 @@
       },
       {
         "batch": "2026-11-26_SE16-19",
+        "count": 4
+      },
+      {
+        "batch": "2026-12-21_SE69",
         "count": 4
       },
       {
@@ -6233,10 +6287,14 @@
       {
         "batch": "2026-12-18_CX37_CRYPTO_TESTER",
         "count": 1
+      },
+      {
+        "batch": "2026-12-21_CX38_CRYPTO_TESTER",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 170,
+      "1": 175,
       "2": 152,
       "3": 19,
       "4": 5,
@@ -6517,9 +6575,9 @@
         "status": "ok"
       },
       {
-        "bytes": 127318,
+        "bytes": 129389,
         "path": "approved_strategies.json",
-        "sha256": "e7842646a2fb63a10696df849074e3a349187732975d5d946ce943a13e6e9784",
+        "sha256": "02c972cecd68a5c0591e2cdcc3e909696f40120ddad25087619bfdc8861c963e",
         "status": "ok"
       },
       {
@@ -6541,21 +6599,21 @@
         "status": "ok"
       },
       {
-        "bytes": 6359,
+        "bytes": 7762,
         "path": "daily_briefing.md",
-        "sha256": "d7ad13cd6a6c8ffd2569086ed586b87b5b3a47f88942ff7d940ead2aff959075",
+        "sha256": "07c84846e443a8e613b79961b4a867aa9362ede8bd3be84a8e447802b91900a6",
         "status": "ok"
       },
       {
-        "bytes": 2196,
+        "bytes": 2132,
         "path": "daily_regime.md",
-        "sha256": "7dfeac0a95df9321da4510df59ea3d1465751afba0253427bde09ae35656026a",
+        "sha256": "c06a9e87413f407d9ac7bf3f053c0900e1b11abf6294bdeeb7e7a641218f3ef4",
         "status": "ok"
       },
       {
         "kind": "parsed_events",
         "path": "events_calendar.md",
-        "sha256": "3d646ab9881d033121ed23bb83f430fe02b9e96407e32da94b2202afd2eab431",
+        "sha256": "eefdf3933963cf133459714ea8755276e16c024d89c1080afa5a167b07c764d4",
         "status": "ok"
       },
       {
@@ -6583,15 +6641,15 @@
         "status": "ok"
       },
       {
-        "bytes": 243555,
+        "bytes": 247424,
         "path": "research/results_table.csv",
-        "sha256": "e87e8541865ee4c6529be1bc33f07b7a542f1b00ae25f1fcc0c9b432a9432807",
+        "sha256": "2dc6f6900ab09137abbc37c7dcbbcbc67ae4894bdb35095810953a44f523acf7",
         "status": "ok"
       },
       {
-        "bytes": 31686,
+        "bytes": 32428,
         "path": "research/queue.md",
-        "sha256": "19cc2da6985fcc155d5dabdac2ad32923aabe887d44b54ecce81ce39b40d889c",
+        "sha256": "673d5107f991f033e48a66601261e18a6b1bab5ddc28183799e83817fbb50e61",
         "status": "ok"
       },
       {
@@ -14075,9 +14133,9 @@
   "publish_blocker": "No non-AI publish path: pages.grok.bot Pages are updated only by a Bot (official docs: https://cursor.com/help/grok-bot/pages). No wrangler/CLI or stored publish credential found on this box. Live URL is login-gated (HTTP 302 apps-gate). Canvas a875f485 is private and must not be modified. Local generator is ready; republish remains a parent/Bot-in-chat step.",
   "publish_status": "blocked_no_non_ai_path",
   "regime_head": {
-    "head": "# Daily Regime: Fri Dec 18, 2026\nWritten ~8:20 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from TradingView (`CME_MINI:ES1!`, `CME_MINI:NQ1!`, `TVC:VIX`) and Yahoo intraday charts (~8:05–8:18 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Counter-trend relief surge pausing into opex.** Thu: S&P +3.19% (SPY $719.14), Nasdaq +4.14%, Dow +1,058 pts after Lutnick testimony eased NVDA China-probe fears. Overnight ES1! 7240.25 (-0.28%) / NQ1! 27519.50 (-0.54%) are digesting gains as MU fades post-earnings.\n- Risk: **Elevated-normal, opex-heavy.** VIX 20.80 (Thu close 20.38, -14.3%). 10Y yield at 4.99%, BoJ hiked to 31-yr high, and ~$9T quarterly triple/quadruple witching drives gamma/pin risk.\n\n## Bias\n- Neutral to choppy mean-reversion; mild tech drag from MU. Above ON mids (ES 7238 / NQ 27490), target ON highs (7256.75 / 27608.75) then Thu RTH highs (7276.75 / 27724.25). Below ON mids, look to ON lows (7218.50 / 27371.00).\n\n## Key levels (ES1! / NQ1!, rolled Mar contract)",
+    "head": "# Daily Regime: Mon Dec 21, 2026\nWritten ~8:25 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from TradingView (CME_MINI:ES1!, CME_MINI:NQ1!, TVC:VIX) and Yahoo 5-minute charts (~8:08–8:18 AM ET).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime\n- Structure: **Trend continuation after a three-day rally.** Friday: S&P +1.46% to 7,301.33, Nasdaq +1.92%, Dow +1.23%. Overnight ES1! 7411.25 (+0.53%) / NQ1! 28235.50 (+0.42%) are above Friday RTH highs (7383.75 / 28136.25).\n- Risk: **Calmer, holiday week.** VIX 17.37 (Friday close 17.39, lowest since Nov 4). 10Y ~5.01%. Wednesday PCE/GDP is the week's main event risk. Senate chip export-control bill is a semis headline.\n\n## Bias\n- Mildly bullish while ES holds the overnight mid 7386 and Friday high 7384. Above, look to the overnight high 7418. Below, overnight low 7354.50. NQ: hold 28165 / 28136; below, 27988.75.\n\n## Key levels (ES1! / NQ1!)",
     "path": "desk/daily_regime.md",
-    "sha256": "7dfeac0a95df9321da4510df59ea3d1465751afba0253427bde09ae35656026a",
+    "sha256": "c06a9e87413f407d9ac7bf3f053c0900e1b11abf6294bdeeb7e7a641218f3ef4",
     "status": "ok"
   },
   "schema_version": 2,
@@ -14085,7 +14143,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 146
+      "REJECT": 148
     },
     "approvals": [
       {
@@ -15295,6 +15353,22 @@
         "id": "SE71",
         "live_eligible": false,
         "name": "QuantpTrader December EEM year-end long (buy after first session on/after Dec 16; exit on close >2% above SMA14 or first January session; no stop)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-21T08:15:42-05:00",
+        "decision": "REJECT",
+        "id": "CX38",
+        "live_eligible": false,
+        "name": "CoinQuant daily CMO(14) zero-cross, long-only, 15-coin basket (5 x $40)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-21T08:17:28-05:00",
+        "decision": "REJECT",
+        "id": "SE69",
+        "live_eligible": false,
+        "name": "QS USO rebound after WTI expiration (buy USO close D+1, sell close D+2); BNO/SCO/short variants info"
       }
     ],
     "calculation_notes": [
