@@ -16,8 +16,8 @@
     "sha256": "07c84846e443a8e613b79961b4a867aa9362ede8bd3be84a8e447802b91900a6",
     "status": "ok"
   },
-  "built_at": "2026-12-21T08:25:01.719145-05:00",
-  "content_hash": "787da77eaacb2773fa944254847639d58522582431e5250403b028b3dd6e2e22",
+  "built_at": "2026-12-21T08:30:10.101233-05:00",
+  "content_hash": "1bd16ae1d820a988c99ec4da33bcfa87059cf9fd89e0630176dd3f0631d4dac8",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 148
+      "REJECT": 149
     },
     "approval_status": [
       {
@@ -1465,6 +1465,15 @@
         "live_eligible": false,
         "name": "QS USO rebound after WTI expiration (buy USO close D+1, sell close D+2); BNO/SCO/short variants info",
         "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-21T08:26:58-05:00",
+        "decision": "REJECT",
+        "id": "CX39",
+        "live_eligible": false,
+        "name": "CoinQuant daily 50-day linear-regression close cross, long-only, 15-coin basket (5 x $40)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-18 16:00:00 ET",
@@ -1485,11 +1494,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 99,
+        "Crypto": 100,
         "Options": 27,
         "Stocks & ETFs": 230
       },
-      "tested_total": 356
+      "tested_total": 357
     },
     "deterioration": {
       "flagged": [],
@@ -1526,12 +1535,12 @@
     ],
     "funnel": [
       {
-        "count": 356,
+        "count": 357,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 153,
+        "count": 154,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1590,7 +1599,7 @@
       },
       {
         "format": "int",
-        "hint": "148 rejected in approved_strategies.json",
+        "hint": "149 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1701,7 +1710,7 @@
     },
     "min_account": [
       {
-        "count": 289,
+        "count": 290,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -6291,10 +6300,14 @@
       {
         "batch": "2026-12-21_CX38_CRYPTO_TESTER",
         "count": 1
+      },
+      {
+        "batch": "2026-12-21_CX39_CRYPTO_TESTER",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 175,
+      "1": 176,
       "2": 152,
       "3": 19,
       "4": 5,
@@ -6575,9 +6588,9 @@
         "status": "ok"
       },
       {
-        "bytes": 129389,
+        "bytes": 130360,
         "path": "approved_strategies.json",
-        "sha256": "02c972cecd68a5c0591e2cdcc3e909696f40120ddad25087619bfdc8861c963e",
+        "sha256": "3e1a37316e12f41e143577b0e26f75104972d5386314f9e290fc37f2fc8e3f8d",
         "status": "ok"
       },
       {
@@ -6641,9 +6654,9 @@
         "status": "ok"
       },
       {
-        "bytes": 247424,
+        "bytes": 248909,
         "path": "research/results_table.csv",
-        "sha256": "2dc6f6900ab09137abbc37c7dcbbcbc67ae4894bdb35095810953a44f523acf7",
+        "sha256": "8d4b152840494686fbd8cb1d870b848df91b90401b7871d3c5e09b55c220a9d0",
         "status": "ok"
       },
       {
@@ -14143,7 +14156,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 148
+      "REJECT": 149
     },
     "approvals": [
       {
@@ -15369,6 +15382,14 @@
         "id": "SE69",
         "live_eligible": false,
         "name": "QS USO rebound after WTI expiration (buy USO close D+1, sell close D+2); BNO/SCO/short variants info"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-21T08:26:58-05:00",
+        "decision": "REJECT",
+        "id": "CX39",
+        "live_eligible": false,
+        "name": "CoinQuant daily 50-day linear-regression close cross, long-only, 15-coin basket (5 x $40)"
       }
     ],
     "calculation_notes": [
