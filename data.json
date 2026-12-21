@@ -16,8 +16,8 @@
     "sha256": "07c84846e443a8e613b79961b4a867aa9362ede8bd3be84a8e447802b91900a6",
     "status": "ok"
   },
-  "built_at": "2026-12-21T08:40:04.140217-05:00",
-  "content_hash": "67a5506a8cff36bfddeba8a19065a15ab8a030a31463ec575d93b18ee2507f7d",
+  "built_at": "2026-12-21T08:50:04.815249-05:00",
+  "content_hash": "4628fab46e9a8e982fa675b09f2039a0e5ce14b6c1a9221d26966f3c76b6fd66",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 149
+      "REJECT": 150
     },
     "approval_status": [
       {
@@ -1474,6 +1474,15 @@
         "live_eligible": false,
         "name": "CoinQuant daily 50-day linear-regression close cross, long-only, 15-coin basket (5 x $40)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-21T08:48:46-05:00",
+        "decision": "REJECT",
+        "id": "SE70",
+        "live_eligible": false,
+        "name": "QuantpTrader reversed Raschke 2-day ROC flip at 40-session closing low on wide-range day, exit next open after 4-day closing high (SPY primary; 7-ETF basket; 8% stop variants)",
+        "score": 3
       }
     ],
     "as_of": "2026-12-21 08:35:24 ET",
@@ -1496,9 +1505,9 @@
       "tested": {
         "Crypto": 100,
         "Options": 27,
-        "Stocks & ETFs": 230
+        "Stocks & ETFs": 236
       },
-      "tested_total": 357
+      "tested_total": 363
     },
     "deterioration": {
       "flagged": [],
@@ -1535,12 +1544,12 @@
     ],
     "funnel": [
       {
-        "count": 357,
+        "count": 363,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 154,
+        "count": 155,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1599,7 +1608,7 @@
       },
       {
         "format": "int",
-        "hint": "149 rejected in approved_strategies.json",
+        "hint": "150 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1710,7 +1719,7 @@
     },
     "min_account": [
       {
-        "count": 290,
+        "count": 296,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -5970,6 +5979,10 @@
         "count": 6
       },
       {
+        "batch": "2026-12-21_SE70",
+        "count": 6
+      },
+      {
         "batch": "2026-11-30_SE23-27_intraday",
         "count": 5
       },
@@ -6308,8 +6321,8 @@
     ],
     "score_counts": {
       "1": 176,
-      "2": 152,
-      "3": 19,
+      "2": 156,
+      "3": 21,
       "4": 5,
       "5": 5
     },
@@ -6588,9 +6601,9 @@
         "status": "ok"
       },
       {
-        "bytes": 130360,
+        "bytes": 131728,
         "path": "approved_strategies.json",
-        "sha256": "3e1a37316e12f41e143577b0e26f75104972d5386314f9e290fc37f2fc8e3f8d",
+        "sha256": "497c15accf74bee7c0efee646a859248627abf11aaf20a77d4a8a813f7bf4c33",
         "status": "ok"
       },
       {
@@ -6654,15 +6667,15 @@
         "status": "ok"
       },
       {
-        "bytes": 248909,
+        "bytes": 252986,
         "path": "research/results_table.csv",
-        "sha256": "8d4b152840494686fbd8cb1d870b848df91b90401b7871d3c5e09b55c220a9d0",
+        "sha256": "3f625b6b2ea18086473d4976d6a735b64ddf24ea981ac3aff3a5b8a11b288ee5",
         "status": "ok"
       },
       {
-        "bytes": 32428,
+        "bytes": 33272,
         "path": "research/queue.md",
-        "sha256": "673d5107f991f033e48a66601261e18a6b1bab5ddc28183799e83817fbb50e61",
+        "sha256": "0ac5619682058ed1fbaa5b573f9a5ee1e60c766ab1f173df68e4dca435ed4fa5",
         "status": "ok"
       },
       {
@@ -14156,7 +14169,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 149
+      "REJECT": 150
     },
     "approvals": [
       {
@@ -15390,6 +15403,14 @@
         "id": "CX39",
         "live_eligible": false,
         "name": "CoinQuant daily 50-day linear-regression close cross, long-only, 15-coin basket (5 x $40)"
+      },
+      {
+        "backtest_score": 3,
+        "decided_at": "2026-12-21T08:48:46-05:00",
+        "decision": "REJECT",
+        "id": "SE70",
+        "live_eligible": false,
+        "name": "QuantpTrader reversed Raschke 2-day ROC flip at 40-session closing low on wide-range day, exit next open after 4-day closing high (SPY primary; 7-ETF basket; 8% stop variants)"
       }
     ],
     "calculation_notes": [
