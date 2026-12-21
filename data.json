@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18 16:00:00 ET",
+  "as_of": "2026-12-21 08:35:24 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -16,8 +16,8 @@
     "sha256": "07c84846e443a8e613b79961b4a867aa9362ede8bd3be84a8e447802b91900a6",
     "status": "ok"
   },
-  "built_at": "2026-12-21T08:30:10.101233-05:00",
-  "content_hash": "1bd16ae1d820a988c99ec4da33bcfa87059cf9fd89e0630176dd3f0631d4dac8",
+  "built_at": "2026-12-21T08:40:04.140217-05:00",
+  "content_hash": "67a5506a8cff36bfddeba8a19065a15ab8a030a31463ec575d93b18ee2507f7d",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -1476,8 +1476,8 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-18 16:00:00 ET",
-    "as_of_source": "mark PT-SB29-2026-10-30-001",
+    "as_of": "2026-12-21 08:35:24 ET",
+    "as_of_source": "watch_levels.json generated_at",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
@@ -1513,7 +1513,7 @@
         "source": "risk_decisions.json"
       },
       {
-        "as_of": "2026-12-18T10:39:24.064368-05:00",
+        "as_of": "2026-12-21T08:35:24.965882-05:00",
         "label": "Watch levels",
         "source": "watch_levels.json"
       },
@@ -6427,8 +6427,8 @@
     ],
     "usage_source": "USAGE_RULES.md",
     "watcher": {
-      "freshness": "stale",
-      "generated_at": "2026-12-18T10:39:24.064368-05:00",
+      "freshness": "recent",
+      "generated_at": "2026-12-21T08:35:24.965882-05:00",
       "level_count": 8,
       "levels": [
         {
@@ -6436,7 +6436,7 @@
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-BTC-USD-ENTRY-20261217",
+          "id": "CX06B-BTC-USD-ENTRY-20261220",
           "kind": "entry",
           "level": 81267.586,
           "strategy_id": "CX06B",
@@ -6448,7 +6448,7 @@
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-ETH-USD-ENTRY-20261217",
+          "id": "CX06B-ETH-USD-ENTRY-20261220",
           "kind": "entry",
           "level": 2422.312,
           "strategy_id": "CX06B",
@@ -6486,7 +6486,7 @@
           "enabled": true,
           "id": "NC06-TLT-WINDOW-2026-12-23",
           "kind": "calendar_window",
-          "level": 80.58,
+          "level": 80.34,
           "strategy_id": "NC06",
           "ticker": "TLT",
           "trigger": "calendar"
@@ -6498,7 +6498,7 @@
           "enabled": true,
           "id": "SB29-SPY-REBALANCE-20261130",
           "kind": "monthly_rebalance_window",
-          "level": 719.140015,
+          "level": 727.390015,
           "strategy_id": "SB29",
           "ticker": "SPY",
           "trigger": "calendar"
@@ -6510,7 +6510,7 @@
           "enabled": true,
           "id": "SB29-TLT-REBALANCE-20261130",
           "kind": "monthly_rebalance_window",
-          "level": 80.580002,
+          "level": 80.339996,
           "strategy_id": "SB29",
           "ticker": "TLT",
           "trigger": "calendar"
@@ -6522,7 +6522,7 @@
           "enabled": true,
           "id": "SB29-GLD-REBALANCE-20261130",
           "kind": "monthly_rebalance_window",
-          "level": 339.190002,
+          "level": 333.98999,
           "strategy_id": "SB29",
           "ticker": "GLD",
           "trigger": "calendar"
@@ -6594,9 +6594,9 @@
         "status": "ok"
       },
       {
-        "bytes": 9937,
+        "bytes": 9936,
         "path": "watch_levels.json",
-        "sha256": "ab589bb615064593daafa50d2ee728e6845d32cafa96432537a57813a7e9ebe1",
+        "sha256": "776f97c1c4d7dd60802ef21fbd585ff3ecf9c58f4357494d99cb823747582bb2",
         "status": "ok"
       },
       {
@@ -15725,52 +15725,52 @@
     "watch": {
       "coverage_complete": null,
       "freshness": {
-        "et": "2026-12-18T10:39:24.064368-05:00",
-        "source": "2026-12-18T10:39:24.064368-05:00",
-        "status": "stale"
+        "et": "2026-12-21T08:35:24.965882-05:00",
+        "source": "2026-12-21T08:35:24.965882-05:00",
+        "status": "recent"
       },
       "gaps": null,
-      "generated_at": "2026-12-18T10:39:24.064368-05:00",
+      "generated_at": "2026-12-21T08:35:24.965882-05:00",
       "levels": [
         {
           "bar": "daily_close",
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-BTC-USD-ENTRY-20261217",
+          "id": "CX06B-BTC-USD-ENTRY-20261220",
           "invalidation_rule": "After a genuine entry, daily close below entry close - 2*N (N = 20-day mean absolute daily change), or below prior-20-day close low",
           "kind": "entry",
-          "last_full_close_utc": "2026-12-17T00:00:00+00:00",
+          "last_full_close_utc": "2026-12-20T00:00:00+00:00",
           "level": 81267.586,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1728.804,
+          "reference_atr": 1794.203,
           "strategy_id": "CX06B",
           "target_rule": "None; exit uses closing stop or channel exit. 25% per coin cap.",
           "ticker": "BTC-USD",
           "trigger": "cross_above",
-          "valid_from_utc": "2026-12-17T00:00:00+00:00"
+          "valid_from_utc": "2026-12-20T00:00:00+00:00"
         },
         {
           "bar": "daily_close",
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-ETH-USD-ENTRY-20261217",
+          "id": "CX06B-ETH-USD-ENTRY-20261220",
           "invalidation_rule": "After a genuine entry, daily close below entry close - 2*N (N = 20-day mean absolute daily change), or below prior-20-day close low",
           "kind": "entry",
-          "last_full_close_utc": "2026-12-17T00:00:00+00:00",
+          "last_full_close_utc": "2026-12-20T00:00:00+00:00",
           "level": 2422.312,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 42.286,
+          "reference_atr": 48.243,
           "strategy_id": "CX06B",
           "target_rule": "None; exit uses closing stop or channel exit. 25% per coin cap.",
           "ticker": "ETH-USD",
           "trigger": "cross_above",
-          "valid_from_utc": "2026-12-17T00:00:00+00:00"
+          "valid_from_utc": "2026-12-20T00:00:00+00:00"
         },
         {
           "bar": "weekly_close",
@@ -15784,7 +15784,7 @@
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1728.804,
+          "reference_atr": 1794.203,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_above"
@@ -15801,7 +15801,7 @@
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1728.804,
+          "reference_atr": 1794.203,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_below"
@@ -15815,7 +15815,7 @@
           "id": "NC06-TLT-WINDOW-2026-12-23",
           "invalidation_rule": "Always-invested calendar strategy; official last-five-session timing. No fabricated price stop.",
           "kind": "calendar_window",
-          "level": 80.58,
+          "level": 80.34,
           "near_pct": 0,
           "price_source": "Yahoo",
           "start": "2026-12-23T16:00:00-05:00",
@@ -15832,11 +15832,11 @@
           "id": "SB29-SPY-REBALANCE-20261130",
           "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
           "kind": "monthly_rebalance_window",
-          "level": 719.140015,
+          "level": 727.390015,
           "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=719.14; TLT=80.58; GLD=339.19",
+          "reference_leg_prices_soft": "SPY=727.39; TLT=80.34; GLD=333.99",
           "start": "2026-11-30T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "SPY",
@@ -15851,11 +15851,11 @@
           "id": "SB29-TLT-REBALANCE-20261130",
           "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
           "kind": "monthly_rebalance_window",
-          "level": 80.580002,
+          "level": 80.339996,
           "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=719.14; TLT=80.58; GLD=339.19",
+          "reference_leg_prices_soft": "SPY=727.39; TLT=80.34; GLD=333.99",
           "start": "2026-11-30T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "TLT",
@@ -15870,11 +15870,11 @@
           "id": "SB29-GLD-REBALANCE-20261130",
           "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
           "kind": "monthly_rebalance_window",
-          "level": 339.190002,
+          "level": 333.98999,
           "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=719.14; TLT=80.58; GLD=339.19",
+          "reference_leg_prices_soft": "SPY=727.39; TLT=80.34; GLD=333.99",
           "start": "2026-11-30T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "GLD",
