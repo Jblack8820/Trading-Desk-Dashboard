@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21 09:30:01 ET",
+  "as_of": "2026-12-21 09:40:00 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -16,8 +16,8 @@
     "sha256": "07c84846e443a8e613b79961b4a867aa9362ede8bd3be84a8e447802b91900a6",
     "status": "ok"
   },
-  "built_at": "2026-12-21T09:30:04.906231-05:00",
-  "content_hash": "ff3564f926c393cea5de65d8b2dd36848f4b2325c8a8a75bdadd2f222edeee5e",
+  "built_at": "2026-12-21T09:40:04.867000-05:00",
+  "content_hash": "b50276c40190566c0405596e48be5efcbcef25690f091e4a7699cf1dbf9a6fb4",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -25,9 +25,9 @@
       "cash_usd": 120.0,
       "current_tier": {},
       "deployed_usd": 80.0,
-      "mark_adjusted_equity": 197.4432,
+      "mark_adjusted_equity": 197.3566,
       "max_open_risk": null,
-      "open_unrealized_pnl": -2.5568,
+      "open_unrealized_pnl": -2.6434,
       "recorded_equity": 200.0,
       "recorded_equity_source": "risk_decisions.json account_equity",
       "total_open_risk": 8.0,
@@ -36,7 +36,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 150
+      "REJECT": 151
     },
     "approval_status": [
       {
@@ -1483,9 +1483,18 @@
         "live_eligible": false,
         "name": "QuantpTrader reversed Raschke 2-day ROC flip at 40-session closing low on wide-range day, exit next open after 4-day closing high (SPY primary; 7-ETF basket; 8% stop variants)",
         "score": 3
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-21T09:33:39-05:00",
+        "decision": "REJECT",
+        "id": "SE68",
+        "live_eligible": false,
+        "name": "Quantpedia IBS skip-the-euphoria overlay on 15 global equity ETFs (long unless IBS>=0.80, then cash; same-close fills)",
+        "score": 1
       }
     ],
-    "as_of": "2026-12-21 09:30:01 ET",
+    "as_of": "2026-12-21 09:40:00 ET",
     "as_of_source": "mark PT-SB29-2026-10-30-001",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
@@ -1505,9 +1514,9 @@
       "tested": {
         "Crypto": 100,
         "Options": 27,
-        "Stocks & ETFs": 236
+        "Stocks & ETFs": 240
       },
-      "tested_total": 363
+      "tested_total": 367
     },
     "deterioration": {
       "flagged": [],
@@ -1544,12 +1553,12 @@
     ],
     "funnel": [
       {
-        "count": 363,
+        "count": 367,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 155,
+        "count": 156,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -1585,13 +1594,13 @@
         "format": "money",
         "hint": "Recorded equity plus open production-book unrealized P&L from the freshest sourced mark. Not a brokerage stream.",
         "label": "Mark-adjusted equity",
-        "value": 197.4432
+        "value": 197.3566
       },
       {
         "format": "pnl",
         "hint": "Open production paper trades only",
         "label": "Open unrealized P&L",
-        "value": -2.5568
+        "value": -2.6434
       },
       {
         "format": "money",
@@ -1608,7 +1617,7 @@
       },
       {
         "format": "int",
-        "hint": "150 rejected in approved_strategies.json",
+        "hint": "151 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -1661,9 +1670,9 @@
           "id": "SB29",
           "losses": 0,
           "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
-          "open_mark_as_of": "2026-12-21 09:30:01 ET",
+          "open_mark_as_of": "2026-12-21 09:40:00 ET",
           "open_trades": 1,
-          "open_unrealized_pnl_usd": -2.5568,
+          "open_unrealized_pnl_usd": -2.6434,
           "reachable_by_trade_50": true,
           "realized_pnl_usd": 0,
           "score": 3,
@@ -1719,7 +1728,7 @@
     },
     "min_account": [
       {
-        "count": 296,
+        "count": 300,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -1761,9 +1770,9 @@
         "executed_at": null,
         "legs": [
           {
-            "change_pct": -3.2140457324578002,
+            "change_pct": -2.816198630820505,
             "fill_price": 751.545,
-            "last_price": 727.39,
+            "last_price": 730.38,
             "notional_usd": 33.68,
             "price_time": "2026-10-30T14:43:21-04:00 (latest available Yahoo print; feed stale)",
             "shares": 0.044814,
@@ -1772,9 +1781,9 @@
             "weight_pct": 42.1
           },
           {
-            "change_pct": -1.5441176470588125,
+            "change_pct": -2.052696078431369,
             "fill_price": 81.6,
-            "last_price": 80.34,
+            "last_price": 79.925,
             "notional_usd": 31.76,
             "price_time": "2026-10-30T15:44:57-04:00",
             "shares": 0.389216,
@@ -1783,9 +1792,9 @@
             "weight_pct": 39.7
           },
           {
-            "change_pct": -6.482185607660888,
+            "change_pct": -6.3653006618786145,
             "fill_price": 355.05,
-            "last_price": 332.035,
+            "last_price": 332.45,
             "notional_usd": 14.56,
             "price_time": "2026-10-30T15:44:04-04:00",
             "shares": 0.041008,
@@ -1795,12 +1804,12 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-21 09:30:01 ET",
-          "basket_value_usd": 77.4432,
+          "as_of": "2026-12-21 09:40:00 ET",
+          "basket_value_usd": 77.3566,
           "freshness": "recent",
           "mark_source": "alerts/poll.log",
           "realized_pnl_net_fees_usd": null,
-          "unrealized_pnl_usd": -2.5568
+          "unrealized_pnl_usd": -2.6434
         },
         "mode": "paper",
         "name": null,
@@ -6007,6 +6016,10 @@
         "count": 4
       },
       {
+        "batch": "2026-12-21_SE68",
+        "count": 4
+      },
+      {
         "batch": "2026-11-26_CX19",
         "count": 3
       },
@@ -6320,7 +6333,7 @@
       }
     ],
     "score_counts": {
-      "1": 176,
+      "1": 180,
       "2": 156,
       "3": 21,
       "4": 5,
@@ -6601,9 +6614,9 @@
         "status": "ok"
       },
       {
-        "bytes": 131728,
+        "bytes": 132814,
         "path": "approved_strategies.json",
-        "sha256": "497c15accf74bee7c0efee646a859248627abf11aaf20a77d4a8a813f7bf4c33",
+        "sha256": "a61434ec2eee95017349e1c1a5afd1379448c0db38b84318e02d277a21da5871",
         "status": "ok"
       },
       {
@@ -6667,15 +6680,15 @@
         "status": "ok"
       },
       {
-        "bytes": 252986,
+        "bytes": 255500,
         "path": "research/results_table.csv",
-        "sha256": "3f625b6b2ea18086473d4976d6a735b64ddf24ea981ac3aff3a5b8a11b288ee5",
+        "sha256": "b927d29471f233aebe287f16ad50fe660cdc50b5626d4380fe9ec3a22b520f2a",
         "status": "ok"
       },
       {
-        "bytes": 33272,
+        "bytes": 34167,
         "path": "research/queue.md",
-        "sha256": "0ac5619682058ed1fbaa5b573f9a5ee1e60c766ab1f173df68e4dca435ed4fa5",
+        "sha256": "bdd67de8b853d0beb88e7ba76c8b2fcd9895d2daabcf2fcd8cd83b516b9e7f87",
         "status": "ok"
       },
       {
@@ -6755,25 +6768,25 @@
         }
       ],
       "mark": {
-        "as_of": "2026-12-21 09:30:01 ET",
-        "basket_value_usd": 77.4432,
+        "as_of": "2026-12-21 09:40:00 ET",
+        "basket_value_usd": 77.3566,
         "leg_prices": {
-          "GLD": 332.035,
-          "SPY": 727.39,
-          "TLT": 80.34
+          "GLD": 332.45,
+          "SPY": 730.38,
+          "TLT": 79.925
         },
-        "mark_as_of": "2026-12-21 09:30:01 ET",
+        "mark_as_of": "2026-12-21 09:40:00 ET",
         "mark_source": "alerts/poll.log",
         "price_kind": "official_close",
         "price_source": "alerts poller output",
         "realized_pnl_usd": -0.2963,
         "total_pnl_pct": -3.068,
         "total_pnl_usd": -2.4547,
-        "unrealized_pnl_usd": -2.5568
+        "unrealized_pnl_usd": -2.6434
       },
       "mark_freshness": {
-        "et": "2026-12-21T09:30:01-05:00",
-        "source": "2026-12-21 09:30:01 ET",
+        "et": "2026-12-21T09:40:00-05:00",
+        "source": "2026-12-21 09:40:00 ET",
         "status": "recent"
       },
       "mode": "paper",
@@ -14169,7 +14182,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 150
+      "REJECT": 151
     },
     "approvals": [
       {
@@ -15411,6 +15424,14 @@
         "id": "SE70",
         "live_eligible": false,
         "name": "QuantpTrader reversed Raschke 2-day ROC flip at 40-session closing low on wide-range day, exit next open after 4-day closing high (SPY primary; 7-ETF basket; 8% stop variants)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-21T09:33:39-05:00",
+        "decision": "REJECT",
+        "id": "SE68",
+        "live_eligible": false,
+        "name": "Quantpedia IBS skip-the-euphoria overlay on 15 global equity ETFs (long unless IBS>=0.80, then cash; same-close fills)"
       }
     ],
     "calculation_notes": [
@@ -15472,25 +15493,25 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-21 09:30:01 ET",
-          "basket_value_usd": 77.4432,
+          "as_of": "2026-12-21 09:40:00 ET",
+          "basket_value_usd": 77.3566,
           "leg_prices": {
-            "GLD": 332.035,
-            "SPY": 727.39,
-            "TLT": 80.34
+            "GLD": 332.45,
+            "SPY": 730.38,
+            "TLT": 79.925
           },
-          "mark_as_of": "2026-12-21 09:30:01 ET",
+          "mark_as_of": "2026-12-21 09:40:00 ET",
           "mark_source": "alerts/poll.log",
           "price_kind": "official_close",
           "price_source": "alerts poller output",
           "realized_pnl_usd": -0.2963,
           "total_pnl_pct": -3.068,
           "total_pnl_usd": -2.4547,
-          "unrealized_pnl_usd": -2.5568
+          "unrealized_pnl_usd": -2.6434
         },
         "mark_freshness": {
-          "et": "2026-12-21T09:30:01-05:00",
-          "source": "2026-12-21 09:30:01 ET",
+          "et": "2026-12-21T09:40:00-05:00",
+          "source": "2026-12-21 09:40:00 ET",
           "status": "recent"
         },
         "mode": "paper",
