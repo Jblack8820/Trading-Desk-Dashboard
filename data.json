@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22 15:05:01 ET",
+  "as_of": "2026-12-22 15:35:01 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -16,8 +16,8 @@
     "sha256": "7574a8bfff2a71c1822b7842c661728814beb573fa9b148f36510181dd7bacd6",
     "status": "ok"
   },
-  "built_at": "2026-12-22T15:05:04.883737-05:00",
-  "content_hash": "6c1051e1366aad3d5ee3852559ccdbeb5c16b9a752e929da391ea36c1ab0fcfe",
+  "built_at": "2026-12-22T15:35:03.187297-05:00",
+  "content_hash": "870ec00707d62a9bf7a5297e08c8673069f42000d945afc1b06e9b4fdeb7705d",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -25,9 +25,9 @@
       "cash_usd": 120.0,
       "current_tier": {},
       "deployed_usd": 80.0,
-      "mark_adjusted_equity": 197.0728,
+      "mark_adjusted_equity": 197.1013,
       "max_open_risk": null,
-      "open_unrealized_pnl": -2.9272,
+      "open_unrealized_pnl": -2.8987,
       "recorded_equity": 200.0,
       "recorded_equity_source": "risk_decisions.json account_equity",
       "total_open_risk": 8.0,
@@ -1494,7 +1494,7 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-22 15:05:01 ET",
+    "as_of": "2026-12-22 15:35:01 ET",
     "as_of_source": "mark PT-SB29-2026-10-30-001",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
@@ -1593,13 +1593,13 @@
         "format": "money",
         "hint": "Recorded equity plus open production-book unrealized P&L from the freshest sourced mark. Not a brokerage stream.",
         "label": "Mark-adjusted equity",
-        "value": 197.0728
+        "value": 197.1013
       },
       {
         "format": "pnl",
         "hint": "Open production paper trades only",
         "label": "Open unrealized P&L",
-        "value": -2.9272
+        "value": -2.8987
       },
       {
         "format": "money",
@@ -1669,9 +1669,9 @@
           "id": "SB29",
           "losses": 0,
           "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
-          "open_mark_as_of": "2026-12-22 15:05:01 ET",
+          "open_mark_as_of": "2026-12-22 15:35:01 ET",
           "open_trades": 1,
-          "open_unrealized_pnl_usd": -2.9272,
+          "open_unrealized_pnl_usd": -2.8987,
           "reachable_by_trade_50": true,
           "realized_pnl_usd": 0,
           "score": 3,
@@ -1769,9 +1769,9 @@
         "executed_at": null,
         "legs": [
           {
-            "change_pct": -3.230678136372403,
+            "change_pct": -3.1528384860520577,
             "fill_price": 751.545,
-            "last_price": 727.265,
+            "last_price": 727.85,
             "notional_usd": 33.68,
             "price_time": "2026-10-30T14:43:21-04:00 (latest available Yahoo print; feed stale)",
             "shares": 0.044814,
@@ -1791,9 +1791,9 @@
             "weight_pct": 39.7
           },
           {
-            "change_pct": -7.325728770595688,
+            "change_pct": -7.26658217152514,
             "fill_price": 355.05,
-            "last_price": 329.04,
+            "last_price": 329.25,
             "notional_usd": 14.56,
             "price_time": "2026-10-30T15:44:04-04:00",
             "shares": 0.041008,
@@ -1803,12 +1803,12 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-22 15:05:01 ET",
-          "basket_value_usd": 77.0728,
+          "as_of": "2026-12-22 15:35:01 ET",
+          "basket_value_usd": 77.1013,
           "freshness": "recent",
           "mark_source": "alerts/poll.log",
           "realized_pnl_net_fees_usd": null,
-          "unrealized_pnl_usd": -2.9272
+          "unrealized_pnl_usd": -2.8987
         },
         "mode": "paper",
         "name": null,
@@ -6771,25 +6771,25 @@
         }
       ],
       "mark": {
-        "as_of": "2026-12-22 15:05:01 ET",
-        "basket_value_usd": 77.0728,
+        "as_of": "2026-12-22 15:35:01 ET",
+        "basket_value_usd": 77.1013,
         "leg_prices": {
-          "GLD": 329.04,
-          "SPY": 727.265,
+          "GLD": 329.25,
+          "SPY": 727.85,
           "TLT": 79.9
         },
-        "mark_as_of": "2026-12-22 15:05:01 ET",
+        "mark_as_of": "2026-12-22 15:35:01 ET",
         "mark_source": "alerts/poll.log",
         "price_kind": "official_close",
         "price_source": "alerts poller output",
         "realized_pnl_usd": -0.2963,
         "total_pnl_pct": -3.3067,
         "total_pnl_usd": -2.6454,
-        "unrealized_pnl_usd": -2.9272
+        "unrealized_pnl_usd": -2.8987
       },
       "mark_freshness": {
-        "et": "2026-12-22T15:05:01-05:00",
-        "source": "2026-12-22 15:05:01 ET",
+        "et": "2026-12-22T15:35:01-05:00",
+        "source": "2026-12-22 15:35:01 ET",
         "status": "recent"
       },
       "mode": "paper",
@@ -15491,25 +15491,25 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-22 15:05:01 ET",
-          "basket_value_usd": 77.0728,
+          "as_of": "2026-12-22 15:35:01 ET",
+          "basket_value_usd": 77.1013,
           "leg_prices": {
-            "GLD": 329.04,
-            "SPY": 727.265,
+            "GLD": 329.25,
+            "SPY": 727.85,
             "TLT": 79.9
           },
-          "mark_as_of": "2026-12-22 15:05:01 ET",
+          "mark_as_of": "2026-12-22 15:35:01 ET",
           "mark_source": "alerts/poll.log",
           "price_kind": "official_close",
           "price_source": "alerts poller output",
           "realized_pnl_usd": -0.2963,
           "total_pnl_pct": -3.3067,
           "total_pnl_usd": -2.6454,
-          "unrealized_pnl_usd": -2.9272
+          "unrealized_pnl_usd": -2.8987
         },
         "mark_freshness": {
-          "et": "2026-12-22T15:05:01-05:00",
-          "source": "2026-12-22 15:05:01 ET",
+          "et": "2026-12-22T15:35:01-05:00",
+          "source": "2026-12-22 15:35:01 ET",
           "status": "recent"
         },
         "mode": "paper",
