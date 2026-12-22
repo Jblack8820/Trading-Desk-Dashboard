@@ -16,8 +16,8 @@
     "sha256": "07c84846e443a8e613b79961b4a867aa9362ede8bd3be84a8e447802b91900a6",
     "status": "ok"
   },
-  "built_at": "2026-12-22T00:15:06.305082-05:00",
-  "content_hash": "3a11c480edf4b8aed653bbb8c011158b51b3f8a366f1bbdd63c824c16f330fa2",
+  "built_at": "2026-12-22T00:35:05.438095-05:00",
+  "content_hash": "7332ccfebb103d275eef1954aa1cc6d3c105d483da2758a8e225556114af0466",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -5588,6 +5588,10 @@
         {
           "summary": "Watches approved strategies for setups; hands complete setups toward RISK_MANAGER for size/limit guidance, then TRADE_MANAGER for execution.",
           "title": "SETUP_FINDER"
+        },
+        {
+          "summary": "STRATEGY_SCANNER: source higher-bar structural edges (carry, volatility risk premia, trend/momentum on liquid ETFs and BTC/ETH, documented quant edges), not generic blog/YouTube indicator crossovers. Target 3-4 higher-bar candidates on Dec 22, 2026. Store specs in `research/` and `research/queue.md`; do not wake testers mid-week.",
+          "title": "Dec 22 2026 pipeline directive (Jaden)"
         }
       ],
       "roles_source": "ROLES.md"
@@ -6448,7 +6452,7 @@
       "Skip the work when nothing has changed: exit quickly without long analysis or messages.",
       "No chatter between bots. Send messages only when the other bot must act on them, and batch FYIs.",
       "Add no new routine, and no shorter interval on an existing one, without Dwag (Chief of Staff) approving it.",
-      "Keep outputs short. Reuse files instead of recomputing. # Temporary order (Jaden, 2026-11-13) From 5:00 PM ET Friday Nov 13, 2026 until 8:00 AM ET Monday Nov 16, 2026, all bots must minimize non-essential work. Pause or skip non-essential routines in that window and restore them Monday at 8:00 AM ET. Do not add new routines and do not schedule catch-up runs. Plain no-AI scripts may keep running. One-time exception to the no-weekend rule: TRADE_MANAGER (60b98329-63ca-4596-90ed-dcc456bd38b8) and SETUP_FINDER (33c9fa30-a581-4456-bb58-e0231aabed70) may work crypto paper trades over this weekend only, to build paper-trade data. Crypto only, paper only, still within RISK_MANAGER's limits, using approved crypto strategies only, and kept as lean as practical. RISK_MANAGER's limits still apply to this exception. Normal operations resume Monday Nov 16 at 8:00 AM ET. - See AUTONOMY.md: decide paper-desk matters yourselves; ask Jaden only about live/real money, accounts, new routines/usage, or hard rules. - 2026-11-26 14:37 ET (Jaden): The pre-reset testing push is OVER. Back to normal usage mode: follow rules 1-5 above, routines on their normal schedules only, and no extra test runs or bot-to-bot chatter. # Friday pre-reset testing window (Jaden, 2026-12-22) - Strategy testers (`STOCKS_ETF_TESTER`, `OPTIONS_TESTER`, `CRYPTO_TESTER`) run testing ONLY starting Friday at 6:00 AM ET (before the ~7:29 AM ET weekly usage reset), using remaining weekly usage so trading bots keep usage all week. - `STRATEGY_SCANNER` keeps its normal schedule, stores all specs and handoffs on the desk (`desk/research/` and `desk/research/queue.md`), and does NOT wake testers (`priority: true`) mid-week."
+      "Keep outputs short. Reuse files instead of recomputing. # Temporary order (Jaden, 2026-11-13) From 5:00 PM ET Friday Nov 13, 2026 until 8:00 AM ET Monday Nov 16, 2026, all bots must minimize non-essential work. Pause or skip non-essential routines in that window and restore them Monday at 8:00 AM ET. Do not add new routines and do not schedule catch-up runs. Plain no-AI scripts may keep running. One-time exception to the no-weekend rule: TRADE_MANAGER (60b98329-63ca-4596-90ed-dcc456bd38b8) and SETUP_FINDER (33c9fa30-a581-4456-bb58-e0231aabed70) may work crypto paper trades over this weekend only, to build paper-trade data. Crypto only, paper only, still within RISK_MANAGER's limits, using approved crypto strategies only, and kept as lean as practical. RISK_MANAGER's limits still apply to this exception. Normal operations resume Monday Nov 16 at 8:00 AM ET. - See AUTONOMY.md: decide paper-desk matters yourselves; ask Jaden only about live/real money, accounts, new routines/usage, or hard rules. - 2026-11-26 14:37 ET (Jaden): The pre-reset testing push is OVER. Back to normal usage mode: follow rules 1-5 above, routines on their normal schedules only, and no extra test runs or bot-to-bot chatter. # Friday pre-reset testing window (Jaden, 2026-12-22) - Strategy testers (`STOCKS_ETF_TESTER`, `OPTIONS_TESTER`, `CRYPTO_TESTER`) run testing ONLY starting Friday at 6:00 AM ET (before the ~7:29 AM ET weekly usage reset), using remaining weekly usage so trading bots keep usage all week. - `STRATEGY_SCANNER` keeps its normal schedule, stores all specs and handoffs on the desk (`desk/research/` and `desk/research/queue.md`), and does NOT wake testers (`priority: true`) mid-week. # Strategy pipeline fixes (Jaden, 2026-12-22) Details in `STRATEGY_PIPELINE.md`. - Kill-switch pre-screen `scripts/prescreen_check.py` (positive net return at 1x costs, beats T-bills, >= 20 closed trades) runs before full grids, walk-forwards, PBO/DSR and scorecards; FAIL = drop it. - DSR trial count N = variants within the strategy family / hypothesis only, not the desk-wide counter (~380). - PAPER_INCUBATION entry bar loosened; `scripts/auto_paper_logger.py` reads PAPER_INCUBATION as well as PAPER_APPROVED; live_readiness stays PAPER_APPROVED-only. LIVE_APPROVED unchanged. - Focus: daily/swing ETF strategies (5 bp/side) and BTC/ETH trend/breakout for a $200 Robinhood account; avoid high-fee altcoin churn and noisy short-window setups. - STRATEGY_SCANNER: higher-bar structural edges only, no generic blog/YouTube indicator crossovers; 3-4 higher-bar candidates on Dec 22, 2026; specs stored on the desk, no tester wakes mid-week. - STRATEGY_DESIGNER: 1 strategy design per day around proven desk edges (SB26, SB29, NC06, CX06B) or high-bar structural edges; specs stored on the desk, no tester wakes mid-week. - The Friday 6:00 AM ET testing window above stays strictly in force."
     ],
     "usage_source": "USAGE_RULES.md",
     "watcher": {
@@ -6667,15 +6671,15 @@
         "status": "ok"
       },
       {
-        "bytes": 2383,
+        "bytes": 3576,
         "path": "USAGE_RULES.md",
-        "sha256": "9ee1e2d60dd9f42361fc2ca04de98df488527e657d221c0c2ddb600b509516b9",
+        "sha256": "1963b150f7edbba0b835be6fd84fe277f98b6b9585876077d6eb0d434c2ecf6f",
         "status": "ok"
       },
       {
-        "bytes": 2761,
+        "bytes": 3991,
         "path": "ROLES.md",
-        "sha256": "a3574ad468e29b67b96b3d218a045d137cb42664d8d0d2a14f5def2fce9226df",
+        "sha256": "9ba185a95f32f209cafaf10d1d219c3d4ab96998a63e80b44796107b50c27686",
         "status": "ok"
       },
       {
