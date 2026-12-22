@@ -3,40 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#070b14">
+  <meta name="theme-color" content="#07090E">
   <meta name="color-scheme" content="dark">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>Trading Desk Dashboard</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <a class="skip" href="#app">Skip to dashboard</a>
+  <div class="aurora" aria-hidden="true"></div>
   <div class="shell">
-    <header class="masthead" id="masthead">
-      <div class="masthead-brand">
+    <header class="topglass" id="masthead">
+      <div class="brand-row">
         <div class="mark" aria-hidden="true"></div>
         <div class="brand-copy">
           <div class="eyebrow" id="eyebrow">Trading team</div>
           <h1 id="title">Trading Desk Dashboard</h1>
-          <p class="summary" id="summary">Loading desk data…</p>
-          <p class="note-line" id="note"></p>
         </div>
+        <div class="live-chip"><span class="live-dot"></span> Paper desk</div>
       </div>
-      <div class="masthead-side">
-        <div class="hero-equity" id="acct" aria-live="polite">
-          <div class="hero-k">Account value · paper</div>
-          <div class="hero-v" id="acct-value">—</div>
-          <div class="hero-d" id="acct-delta"></div>
-        </div>
-        <div class="asof" id="asof"></div>
-      </div>
+      <p class="summary" id="summary">Loading desk data…</p>
+      <p class="note-line" id="note"></p>
+      <p class="asof" id="asof"></p>
+      <nav class="tabs" id="tabs" role="tablist" aria-label="Dashboard sections"></nav>
     </header>
 
-    <nav class="tabs" id="tabs" role="tablist" aria-label="Dashboard sections"></nav>
+    <section class="hero-banner" id="acct" aria-live="polite">
+      <div class="hero-main">
+        <div class="hero-k">Account equity · paper</div>
+        <div class="hero-v num" id="acct-value">—</div>
+        <div class="hero-meta">
+          <span class="pnl-badge" id="acct-pnl">—</span>
+          <span class="hero-d" id="acct-delta"></span>
+        </div>
+      </div>
+      <div class="hero-side">
+        <div class="alloc-lab">Cash vs deployed</div>
+        <div class="alloc-bar" id="alloc-bar" aria-hidden="true">
+          <span class="alloc-cash" id="alloc-cash"></span>
+          <span class="alloc-dep" id="alloc-dep"></span>
+        </div>
+        <div class="alloc-legend" id="alloc-legend"></div>
+        <div class="hero-pulse"><span class="live-dot"></span> Live snapshot from desk files</div>
+      </div>
+    </section>
 
     <main id="app" class="app">
       <div class="boot">
@@ -47,6 +61,7 @@
 
     <footer id="footer" class="footer"></footer>
   </div>
+  <nav class="dock" id="dock" role="tablist" aria-label="Mobile dashboard sections"></nav>
   <script src="./app.js" defer></script>
 </body>
 </html>

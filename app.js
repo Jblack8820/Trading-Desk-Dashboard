@@ -106,9 +106,9 @@
 
   function decisionKind(decision) {
     if (decision === "PAPER_APPROVED") return "good";
-    if (decision === "PAPER_INCUBATION") return "info";
-    if (decision === "PAUSED") return "warn";
-    if (decision === "REJECT") return "muted";
+    if (decision === "PAPER_INCUBATION") return "warn";
+    if (decision === "PAUSED") return "bad";
+    if (decision === "REJECT") return "bad";
     return "paper";
   }
 
@@ -339,10 +339,26 @@
     return '<div class="prices">' + rows.map(function (r) {
       var chg = r.change == null ? emdash() : pctAlready(r.change, 2);
       var last = r.last == null ? emdash() : money(r.last, r.last >= 1 ? 2 : 4);
+      var mag = r.change == null ? 0 : Math.max(8, Math.min(100, Math.abs(r.change) * 8));
+      var barColor = r.change == null ? "rgba(255,255,255,.12)" : (r.change >= 0 ? "#00E599" : "#FF4D6D");
       return '<article class="px"><div class="sym">' + esc(r.symbol) + '</div><div class="last num">' + last +
-        '</div><div class="meta">' + chg + " · " + pill(r.freshness || "sourced", freshnessKind(r.freshness)) +
+        '</div><div class="chgbar"><span style="width:' + mag + "%;background:" + barColor + '"></span></div>' +
+        '<div class="meta">' + chg + " · " + pill(r.freshness || "sourced", freshnessKind(r.freshness)) +
         '</div><div class="meta">' + esc(r.asOf ? formatEt(r.asOf) : (r.source || "")) + "</div></article>";
     }).join("") + "</div>";
+  }
+
+  function ring(pct, value, label, color) {
+    var p = Math.max(0, Math.min(100, toNum(pct) || 0));
+    var r = 26;
+    var c = 2 * Math.PI * r;
+    var dashLen = (p / 100) * c;
+    return '<div class="ring"><svg viewBox="0 0 72 72" aria-hidden="true">' +
+      '<circle cx="36" cy="36" r="' + r + '" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="7"></circle>' +
+      '<circle cx="36" cy="36" r="' + r + '" fill="none" stroke="' + color + '" stroke-width="7" stroke-linecap="round" ' +
+      'stroke-dasharray="' + dashLen.toFixed(2) + " " + c.toFixed(2) + '" transform="rotate(-90 36 36)"></circle>' +
+      '<text x="36" y="40" text-anchor="middle" fill="#F4F7FB" font-size="12" font-weight="800">' + esc(value) + "</text>" +
+      '</svg><div class="rk">' + esc(label) + "</div></div>";
   }
 
   function readinessCards(dash) {
@@ -362,11 +378,18 @@
       var wrPct = wr == null ? null : (wr <= 1 ? wr * 100 : wr);
       var score = toNum(r.score);
       var scoreGate = toNum(g.backtest_score) || 5;
+      var scorePct = score == null || !scoreGate ? 0 : (score / scoreGate) * 100;
+      var tradePct = tradeGate ? (closed / tradeGate) * 100 : 0;
+      var wrRing = wrPct == null ? 0 : (wrPct / winPct) * 100;
       return '<article class="ready"><div class="ready-top"><div><h3>' + esc(r.id) +
         '</h3><div class="name">' + esc(r.name || "") + "</div></div><div>" +
         '<span class="pill wrap ' + (r.gate_met ? "good" : (r.score_ok ? "info" : "warn")) + '">' +
         esc(r.gate_met ? "GATE MET" : (r.status || "IN PROGRESS")) + "</span>" +
-        '</div></div><div class="meters">' +
+        '</div></div><div class="rings">' +
+        ring(scorePct, score == null ? "—" : String(score), "Score", r.score_ok ? "#00E599" : "#FBBF24") +
+        ring(tradePct, String(closed), "Trades", closed >= tradeGate ? "#00E599" : "#38BDF8") +
+        ring(wrRing, wrPct == null ? "—" : wrPct.toFixed(0) + "%", "Win rate", wrPct != null && wrPct >= winPct ? "#00E599" : "#FBBF24") +
+        '</div><div class="meters">' +
         meter("Backtest score", score, scoreGate, r.score_ok ? "green" : "amber") +
         meter("Closed paper trades", closed, tradeGate, closed >= tradeGate ? "green" : "") +
         meter("Win rate vs " + Math.round(winPct) + "%", wrPct, winPct, wrPct != null && wrPct >= winPct ? "green" : "amber") +
@@ -437,12 +460,25 @@
 
   function renderOverview(root, dash) {
     var html = "";
+    var kpiTone = {
+      "Recorded equity": "",
+      "Mark-adjusted equity": "em",
+      "Open unrealized P&L": (toNum((dash.account || {}).open_unrealized_pnl) || 0) < 0 ? "coral" : "em",
+      "Deployed / cash": "gold",
+      "Open risk": "gold",
+      "Paper approved": "em",
+      "Open desk trades": "",
+      "Still pending review": ""
+    };
     html += '<div class="kpis">' + (dash.kpis || []).map(function (item) {
-      return '<article class="kpi"><div class="k">' + esc(item.label) + '</div><div class="v">' +
+      return '<article class="kpi ' + (kpiTone[item.label] || "") + '"><div class="k">' + esc(item.label) + '</div><div class="v">' +
         kpiValue(item) + "</div>" + (item.hint ? '<div class="h">' + esc(item.hint) + "</div>" : "") + "</article>";
     }).join("") + "</div>";
 
     html += section("Freshest market prices", priceBoard(root, dash), "Newest sourced mark per symbol");
+    if (dash.replay && dash.replay.rows && dash.replay.rows.length) {
+      html += section("Replay ending equity", replayChart(dash.replay.rows), "Sourced from replay_performance.json");
+    }
     html += section("Live readiness", readinessCards(dash), "50-trade / 80% win-rate gate");
 
     if (dash.issues && dash.issues.length) {
@@ -586,6 +622,17 @@
 
     html += '<section class="panel"><h2>Paper vs backtest (sourced)</h2>';
     html += '<p class="lede">Backtest columns are OOS figures from results_table.csv. Paper columns come from strategy_performance.json when present. Replay columns come from replay_performance.json. Missing cells are shown as em dashes — nothing is invented.</p>';
+    var pvbPreview = dash.paper_vs_backtest || [];
+    if (pvbPreview.length) {
+      var maxCagr = Math.max.apply(null, pvbPreview.map(function (r) { return Math.abs(toNum(r.oos_cagr) || 0); }).concat([0.01]));
+      html += '<div class="cmp">' + pvbPreview.map(function (r) {
+        var cagr = toNum(r.oos_cagr);
+        var w = cagr == null ? 0 : Math.max(4, Math.abs(cagr) / maxCagr * 100);
+        var color = cagr == null ? "rgba(255,255,255,.12)" : (cagr >= 0 ? "#00E599" : "#FF4D6D");
+        return '<div class="cmp-row"><div class="lab">' + esc(r.id) + '</div><div class="track"><div class="fill" style="width:' +
+          w + "%;background:" + color + '"></div></div><div class="n">' + (cagr == null ? emdash() : pctFrac(cagr, 1)) + "</div></div>";
+      }).join("") + "</div>";
+    }
     var pvb = (dash.paper_vs_backtest || []).map(function (r) {
       var paper = r.paper || ((root.snapshot && root.snapshot.performance) || {})[r.id] || null;
       return Object.assign({}, r, { paper: paper });
@@ -695,15 +742,15 @@
       var bh = (v == null || v <= 0) ? 0 : ((Math.log(v) - min) / (max - min)) * (h - pad * 2 - 8) + 8;
       var x = pad + i * bw + 8;
       var y = h - pad - bh;
-      var color = v != null && r.start_equity != null && v >= r.start_equity ? "#3cbe8c" : "#e06d76";
+      var color = v != null && r.start_equity != null && v >= r.start_equity ? "#00E599" : "#FF4D6D";
       return '<rect x="' + x + '" y="' + y + '" width="' + Math.max(10, bw - 16) + '" height="' + bh +
         '" rx="4" fill="' + color + '"></rect>' +
         '<text x="' + (x + Math.max(10, bw - 16) / 2) + '" y="' + (h - 8) +
-        '" text-anchor="middle" fill="#93a3b8" font-size="11">' + esc(r.id) + "</text>";
+        '" text-anchor="middle" fill="#9AA6B8" font-size="11">' + esc(r.id) + "</text>";
     }).join("");
     return '<svg class="chart" viewBox="0 0 ' + w + " " + h + '" role="img" aria-label="Replay ending equity by strategy, log scale">' +
-      bars + "</svg><div class=\"legend\"><span>Ending equity, log scale</span><span><i class=\"swatch\" style=\"background:#3cbe8c\"></i>At or above start equity</span>" +
-      "<span><i class=\"swatch\" style=\"background:#e06d76\"></i>Below start equity</span></div>";
+      bars + "</svg><div class=\"legend\"><span>Ending equity, log scale</span><span><i class=\"swatch\" style=\"background:#00E599\"></i>At or above start equity</span>" +
+      "<span><i class=\"swatch\" style=\"background:#FF4D6D\"></i>Below start equity</span></div>";
   }
 
   function renderReplay(root, dash) {
@@ -827,8 +874,14 @@
   }
 
   function paintTabs(active) {
-    document.getElementById("tabs").innerHTML = TABS.map(function (t) {
+    var html = TABS.map(function (t) {
       return '<button type="button" class="tab' + (t.id === active ? " active" : "") +
+        '" role="tab" aria-selected="' + (t.id === active ? "true" : "false") +
+        '" data-tab="' + t.id + '">' + esc(t.label) + "</button>";
+    }).join("");
+    document.getElementById("tabs").innerHTML = html;
+    document.getElementById("dock").innerHTML = TABS.map(function (t) {
+      return '<button type="button" class="dock-btn' + (t.id === active ? " active" : "") +
         '" role="tab" aria-selected="' + (t.id === active ? "true" : "false") +
         '" data-tab="' + t.id + '">' + esc(t.label) + "</button>";
     }).join("");
@@ -866,12 +919,29 @@
     var acc = dash.account || {};
     var av = acc.mark_adjusted_equity != null ? acc.mark_adjusted_equity : acc.recorded_equity;
     document.getElementById("acct-value").textContent = money(av);
-    var dl = [];
-    if (acc.open_unrealized_pnl != null) {
-      dl.push(pnlHtml(acc.open_unrealized_pnl) + " open P&amp;L");
+    var pnl = toNum(acc.open_unrealized_pnl);
+    var pnlEl = document.getElementById("acct-pnl");
+    if (pnl == null) {
+      pnlEl.className = "pnl-badge";
+      pnlEl.textContent = "P&L —";
+    } else {
+      pnlEl.className = "pnl-badge " + (pnl > 0 ? "up" : pnl < 0 ? "down" : "");
+      pnlEl.innerHTML = pnlHtml(pnl) + "&nbsp;open P&amp;L";
     }
+    var dl = [];
     if (acc.cash_usd != null) dl.push(money(acc.cash_usd) + " cash");
+    if (acc.deployed_usd != null) dl.push(money(acc.deployed_usd) + " deployed");
     document.getElementById("acct-delta").innerHTML = dl.join(" · ");
+    var cash = toNum(acc.cash_usd) || 0;
+    var dep = toNum(acc.deployed_usd) || 0;
+    var total = cash + dep;
+    var cashPct = total > 0 ? (cash / total) * 100 : 0;
+    var depPct = total > 0 ? (dep / total) * 100 : 0;
+    document.getElementById("alloc-cash").style.width = cashPct + "%";
+    document.getElementById("alloc-dep").style.width = depPct + "%";
+    document.getElementById("alloc-legend").textContent =
+      money(cash) + " cash · " + money(dep) + " deployed" +
+      (acc.recorded_equity != null ? " · recorded " + money(acc.recorded_equity) : "");
     var asof = dash.as_of || root.as_of;
     var built = root.built_at;
     document.getElementById("asof").innerHTML = asof
@@ -904,13 +974,15 @@
     document.getElementById("app").innerHTML = '<div class="err">' + esc(msg) + "</div>";
   }
 
-  document.getElementById("tabs").addEventListener("click", function (e) {
+  function onTabClick(e) {
     var btn = e.target.closest("[data-tab]");
     if (!btn || !state.root) return;
     var id = btn.getAttribute("data-tab");
     if (location.hash !== "#" + id) history.replaceState(null, "", "#" + id);
     show(id);
-  });
+  }
+  document.getElementById("tabs").addEventListener("click", onTabClick);
+  document.getElementById("dock").addEventListener("click", onTabClick);
 
   document.getElementById("app").addEventListener("click", function (e) {
     var decisionBtn = e.target.closest("[data-decision]");
