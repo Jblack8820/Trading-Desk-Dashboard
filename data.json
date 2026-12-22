@@ -16,8 +16,8 @@
     "sha256": "07c84846e443a8e613b79961b4a867aa9362ede8bd3be84a8e447802b91900a6",
     "status": "ok"
   },
-  "built_at": "2026-12-21T16:47:06.856881-05:00",
-  "content_hash": "2b482df147d5e7f7df0a2bbcc5546b80acbe3578ba50a569c9eb5a93a34a5883",
+  "built_at": "2026-12-22T00:15:06.305082-05:00",
+  "content_hash": "3a11c480edf4b8aed653bbb8c011158b51b3f8a366f1bbdd63c824c16f330fa2",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -6448,7 +6448,7 @@
       "Skip the work when nothing has changed: exit quickly without long analysis or messages.",
       "No chatter between bots. Send messages only when the other bot must act on them, and batch FYIs.",
       "Add no new routine, and no shorter interval on an existing one, without Dwag (Chief of Staff) approving it.",
-      "Keep outputs short. Reuse files instead of recomputing. # Temporary order (Jaden, 2026-11-13) From 5:00 PM ET Friday Nov 13, 2026 until 8:00 AM ET Monday Nov 16, 2026, all bots must minimize non-essential work. Pause or skip non-essential routines in that window and restore them Monday at 8:00 AM ET. Do not add new routines and do not schedule catch-up runs. Plain no-AI scripts may keep running. One-time exception to the no-weekend rule: TRADE_MANAGER (60b98329-63ca-4596-90ed-dcc456bd38b8) and SETUP_FINDER (33c9fa30-a581-4456-bb58-e0231aabed70) may work crypto paper trades over this weekend only, to build paper-trade data. Crypto only, paper only, still within RISK_MANAGER's limits, using approved crypto strategies only, and kept as lean as practical. RISK_MANAGER's limits still apply to this exception. Normal operations resume Monday Nov 16 at 8:00 AM ET. - See AUTONOMY.md: decide paper-desk matters yourselves; ask Jaden only about live/real money, accounts, new routines/usage, or hard rules. - 2026-11-26 14:37 ET (Jaden): The pre-reset testing push is OVER. Back to normal usage mode: follow rules 1-5 above, routines on their normal schedules only, and no extra test runs or bot-to-bot chatter."
+      "Keep outputs short. Reuse files instead of recomputing. # Temporary order (Jaden, 2026-11-13) From 5:00 PM ET Friday Nov 13, 2026 until 8:00 AM ET Monday Nov 16, 2026, all bots must minimize non-essential work. Pause or skip non-essential routines in that window and restore them Monday at 8:00 AM ET. Do not add new routines and do not schedule catch-up runs. Plain no-AI scripts may keep running. One-time exception to the no-weekend rule: TRADE_MANAGER (60b98329-63ca-4596-90ed-dcc456bd38b8) and SETUP_FINDER (33c9fa30-a581-4456-bb58-e0231aabed70) may work crypto paper trades over this weekend only, to build paper-trade data. Crypto only, paper only, still within RISK_MANAGER's limits, using approved crypto strategies only, and kept as lean as practical. RISK_MANAGER's limits still apply to this exception. Normal operations resume Monday Nov 16 at 8:00 AM ET. - See AUTONOMY.md: decide paper-desk matters yourselves; ask Jaden only about live/real money, accounts, new routines/usage, or hard rules. - 2026-11-26 14:37 ET (Jaden): The pre-reset testing push is OVER. Back to normal usage mode: follow rules 1-5 above, routines on their normal schedules only, and no extra test runs or bot-to-bot chatter. # Friday pre-reset testing window (Jaden, 2026-12-22) - Strategy testers (`STOCKS_ETF_TESTER`, `OPTIONS_TESTER`, `CRYPTO_TESTER`) run testing ONLY starting Friday at 6:00 AM ET (before the ~7:29 AM ET weekly usage reset), using remaining weekly usage so trading bots keep usage all week. - `STRATEGY_SCANNER` keeps its normal schedule, stores all specs and handoffs on the desk (`desk/research/` and `desk/research/queue.md`), and does NOT wake testers (`priority: true`) mid-week."
     ],
     "usage_source": "USAGE_RULES.md",
     "watcher": {
@@ -6667,9 +6667,9 @@
         "status": "ok"
       },
       {
-        "bytes": 1862,
+        "bytes": 2383,
         "path": "USAGE_RULES.md",
-        "sha256": "04ddeeaf44608b51f1e72db2a050744340f1c089375a16a1a0056b5010f8d190",
+        "sha256": "9ee1e2d60dd9f42361fc2ca04de98df488527e657d221c0c2ddb600b509516b9",
         "status": "ok"
       },
       {
