@@ -3,6 +3,7 @@
 
   var TABS = [
     { id: "overview", label: "Overview" },
+    { id: "pipeline", label: "Pipeline" },
     { id: "operations", label: "Operations" },
     { id: "strategies", label: "Strategies" },
     { id: "categories", label: "Categories" },
@@ -19,7 +20,16 @@
     tab: "overview",
     query: "",
     decision: "ALL",
-    sort: {}
+    sort: {},
+    chartWindow: "all",
+    chartSpy: false,
+    chartBtc: false,
+    expanded: {},
+    prescreenOpen: false,
+    prescreenFilter: "fail",
+    chartModel: null,
+    tickId: null,
+    freshId: null
   };
 
   function esc(s) {
@@ -398,7 +408,7 @@
         '<div class="stat"><div class="k">Realized P&amp;L</div><div class="v">' + pnlHtml(r.realized_pnl_usd) + "</div></div>" +
         '<div class="stat"><div class="k">Open / uPnL</div><div class="v">' + intOrDash(r.open_trades) + " · " + (r.open_unrealized_pnl_usd == null ? emdash() : pnlHtml(r.open_unrealized_pnl_usd)) + "</div></div>" +
         '<div class="stat"><div class="k">To gate</div><div class="v">' + intOrDash(r.trades_to_50) + " trades · " + intOrDash(r.wins_needed_for_80pct) + " wins</div></div>" +
-        "</div></article>";
+        "</div>" + strategyExpand(r.id) + "</article>";
     }).join("");
     return intro + '<div class="ready-grid">' + cards + "</div>";
   }
@@ -474,6 +484,9 @@
       return '<article class="kpi ' + (kpiTone[item.label] || "") + '"><div class="k">' + esc(item.label) + '</div><div class="v">' +
         kpiValue(item) + "</div>" + (item.hint ? '<div class="h">' + esc(item.hint) + "</div>" : "") + "</article>";
     }).join("") + "</div>";
+
+    html += section("Desk equity vs benchmarks", equityChartSection(root), "Window return re-baselined to 0%");
+    html += section("Risk & auto-pause distance", riskPanel(root), "Sourced from risk_exposure");
 
     html += section("Freshest market prices", priceBoard(root, dash), "Newest sourced mark per symbol");
     if (dash.replay && dash.replay.rows && dash.replay.rows.length) {
@@ -858,8 +871,660 @@
     return html;
   }
 
+  function dashVal(v) {
+    return v == null || v === "" ? emdash() : esc(v);
+  }
+
+  function priceOrDash(n) {
+    n = toNum(n);
+    if (n == null) return emdash();
+    return money(n, n >= 100 ? 2 : (n >= 1 ? 2 : 4));
+  }
+
+  function bpsOrDash(n) {
+    n = toNum(n);
+    return n == null ? emdash() : n.toFixed(2) + " bps";
+  }
+
+  function pctPoints(n, d) {
+    n = toNum(n);
+    if (n == null) return emdash();
+    if (d == null) d = 2;
+    var cls = n > 0 ? "up" : n < 0 ? "down" : "";
+    var sign = n > 0 ? "+" : n < 0 ? "−" : "";
+    return '<span class="' + cls + ' num">' + sign + Math.abs(n).toFixed(d) + "%</span>";
+  }
+
+  function dayKey(value) {
+    var m = String(value || "").match(/(\d{4}-\d{2}-\d{2})/);
+    return m ? m[1] : null;
+  }
+
+  function dayMs(value) {
+    var d = dayKey(value);
+    return d ? Date.parse(d + "T00:00:00Z") : null;
+  }
+
+  function ageMinutes(iso) {
+    var t = Date.parse(iso);
+    if (!isFinite(t)) return null;
+    return Math.max(0, (Date.now() - t) / 60000);
+  }
+
+  function ageLabel(mins) {
+    if (mins == null) return emdash();
+    if (mins < 1) return "<1m ago";
+    if (mins < 60) return Math.floor(mins) + "m ago";
+    var h = Math.floor(mins / 60);
+    var m = Math.floor(mins % 60);
+    if (h < 48) return h + "h " + m + "m ago";
+    return Math.floor(h / 24) + "d ago";
+  }
+
+  function freshnessState(fresh) {
+    if (!fresh || !fresh.generated_at) {
+      return { kind: "muted", label: "Freshness unavailable", title: "freshness.generated_at was missing." };
+    }
+    var mins = ageMinutes(fresh.generated_at);
+    var amber = toNum(fresh.amber_after_minutes);
+    var stale = toNum(fresh.stale_after_minutes);
+    var title = fresh.built_at_et ? ("Built " + formatEt(fresh.built_at_et)) : String(fresh.generated_at);
+    if (mins == null) return { kind: "muted", label: "Freshness unavailable", title: title };
+    var ago = ageLabel(mins);
+    if (stale != null && mins >= stale) return { kind: "bad", label: "Stale · " + ago, title: title };
+    if (amber != null && mins >= amber) return { kind: "warn", label: "Aging · " + ago, title: title };
+    return { kind: "good", label: "Fresh · " + ago, title: title };
+  }
+
+  function countdownParts(ms) {
+    if (ms < 0) ms = 0;
+    var s = Math.floor(ms / 1000);
+    var d = Math.floor(s / 86400); s %= 86400;
+    var h = Math.floor(s / 3600); s %= 3600;
+    var m = Math.floor(s / 60); s %= 60;
+    return { d: d, h: h, m: m, s: s };
+  }
+
+  function paintCockpit() {
+    var el = document.getElementById("cockpit");
+    if (!el || !state.root) return;
+    var fresh = state.root.freshness || {};
+    var sched = state.root.schedule || {};
+    var fs = freshnessState(fresh);
+    var trade = sched.next_expected_trade;
+    var win = sched.next_testing_window || {};
+    var now = Date.now();
+    var start = Date.parse(win.start_utc || win.start_iso || "");
+    var end = Date.parse(win.end_utc || win.end_iso || "");
+    var inWindow = win.in_window_now === true || (isFinite(start) && isFinite(end) && now >= start && now < end);
+    var tradeHtml;
+    if (!trade) {
+      tradeHtml = '<div class="cock-v">No scheduled paper event</div><div class="cock-s">' +
+        esc(sched.next_expected_trade_note || "schedule.next_expected_trade is null.") + "</div>";
+    } else {
+      var when = trade.scheduled_at || trade.scheduled_at_utc;
+      tradeHtml = '<div class="cock-v">' + esc(trade.strategy_id || emdash()) +
+        (trade.symbol ? " · " + esc(trade.symbol) : "") + "</div>" +
+        '<div class="cock-s">' + esc(when ? formatEt(when) : emdash()) +
+        (trade.condition ? "<br>" + esc(trade.condition) : "") + "</div>";
+    }
+    var winHtml;
+    if (!win.start_utc && !win.start_iso && !win.label) {
+      winHtml = '<div class="cock-v">' + emdash() + '</div><div class="cock-s">No testing window in this snapshot.</div>';
+    } else if (inWindow) {
+      winHtml = '<div class="active-badge"><span class="live-dot"></span> In window now</div>' +
+        '<div class="cock-s">' + esc(win.label || "Friday testing window") + "</div>";
+    } else if (isFinite(start) && now < start) {
+      var parts = countdownParts(start - now);
+      winHtml = '<div class="cd-row" data-countdown="1">' +
+        '<div class="cd-unit"><b data-cd="d">' + parts.d + "</b><span>Days</span></div>" +
+        '<div class="cd-unit"><b data-cd="h">' + String(parts.h).padStart(2, "0") + "</b><span>Hrs</span></div>" +
+        '<div class="cd-unit"><b data-cd="m">' + String(parts.m).padStart(2, "0") + "</b><span>Min</span></div>" +
+        '<div class="cd-unit"><b data-cd="s">' + String(parts.s).padStart(2, "0") + "</b><span>Sec</span></div></div>" +
+        '<div class="cock-s">' + esc(win.label || "Friday testing window") + "</div>";
+    } else {
+      winHtml = '<div class="cock-v">Window closed</div><div class="cock-s">' +
+        esc(win.label || "Testing window end has passed in this snapshot.") + "</div>";
+    }
+    el.hidden = false;
+    var countRoot = el.querySelector("[data-countdown]");
+    if (countRoot && isFinite(start) && now < start && !inWindow) {
+      var live = countdownParts(start - now);
+      var daysEl = countRoot.querySelector("[data-cd='d']");
+      var hrsEl = countRoot.querySelector("[data-cd='h']");
+      var minEl = countRoot.querySelector("[data-cd='m']");
+      var secEl = countRoot.querySelector("[data-cd='s']");
+      if (daysEl && hrsEl && minEl && secEl) {
+        daysEl.textContent = String(live.d);
+        hrsEl.textContent = String(live.h).padStart(2, "0");
+        minEl.textContent = String(live.m).padStart(2, "0");
+        secEl.textContent = String(live.s).padStart(2, "0");
+        var pill = el.querySelector(".fresh-pill");
+        if (pill) {
+          pill.className = "fresh-pill " + fs.kind;
+          pill.title = fs.title;
+          pill.innerHTML = '<span class="fresh-dot"></span>' + esc(fs.label);
+        }
+        return;
+      }
+    }
+    el.innerHTML =
+      '<article class="cock-card"><div class="cock-k">Live data freshness</div>' +
+      '<div class="fresh-pill ' + fs.kind + '" title="' + esc(fs.title) + '"><span class="fresh-dot"></span>' +
+      esc(fs.label) + "</div>" +
+      '<div class="cock-s">' + esc(fresh.built_at_et ? formatEt(fresh.built_at_et) : (fresh.generated_at || "")) + "</div></article>" +
+      '<article class="cock-card"><div class="cock-k">Next expected trade</div>' + tradeHtml + "</article>" +
+      '<article class="cock-card"><div class="cock-k">Friday testing window</div>' + winHtml + "</article>";
+  }
+
+  function startCockpitTimers() {
+    if (state.tickId) clearInterval(state.tickId);
+    if (state.freshId) clearInterval(state.freshId);
+    state.tickId = setInterval(paintCockpit, 1000);
+    state.freshId = setInterval(paintCockpit, 30000);
+  }
+
+  function windowedPoints(points, windowId) {
+    var rows = (points || []).filter(function (p) { return dayKey(p.date); });
+    if (!rows.length || windowId === "all") return rows;
+    var last = dayMs(rows[rows.length - 1].date);
+    if (last == null) return rows;
+    var days = windowId === "7d" ? 7 : 30;
+    var start = last - days * 86400000;
+    var sliced = rows.filter(function (p) {
+      var t = dayMs(p.date);
+      return t != null && t >= start;
+    });
+    return sliced.length ? sliced : rows.slice(-1);
+  }
+
+  function rebaseSeries(points, valueKey) {
+    var base = null;
+    return (points || []).map(function (p) {
+      var v = toNum(p[valueKey]);
+      if (base == null && v != null && v !== 0) base = v;
+      var ret = base != null && v != null ? ((v / base) - 1) * 100 : null;
+      return {
+        date: p.date,
+        raw: v,
+        ret: ret,
+        equity_usd: toNum(p.equity_usd),
+        close: toNum(p.close)
+      };
+    });
+  }
+
+  function seriesMap(points) {
+    var map = {};
+    (points || []).forEach(function (p) {
+      if (p && p.date) map[p.date] = p;
+    });
+    return map;
+  }
+
+  function buildChartModel(root) {
+    var b = (root && root.benchmarks) || {};
+    var curve = b.desk_equity_curve || {};
+    var deskPts = windowedPoints(curve.points || [], state.chartWindow);
+    var desk = rebaseSeries(deskPts, "equity_usd");
+    var spyMap = seriesMap(((b.series || {}).SPY || {}).points);
+    var btcMap = seriesMap(((b.series || {}).BTC || {}).points);
+    var spyRaw = deskPts.map(function (p) { return spyMap[p.date] || { date: p.date, close: null }; });
+    var btcRaw = deskPts.map(function (p) { return btcMap[p.date] || { date: p.date, close: null }; });
+    var spy = rebaseSeries(spyRaw, "close");
+    var btc = rebaseSeries(btcRaw, "close");
+    return { desk: desk, spy: spy, btc: btc, empty: !desk.length };
+  }
+
+  function pathFrom(series, xAt, yAt) {
+    var d = "";
+    var started = false;
+    series.forEach(function (p, i) {
+      if (p.ret == null) { started = false; return; }
+      d += (started ? " L " : "M ") + xAt(i).toFixed(2) + " " + yAt(p.ret).toFixed(2);
+      started = true;
+    });
+    return d;
+  }
+
+  function equityChartSection(root) {
+    var model = buildChartModel(root);
+    state.chartModel = model;
+    var toolbar =
+      '<div class="chart-toolbar">' +
+      '<button type="button" class="tf-btn' + (state.chartWindow === "7d" ? " active" : "") + '" data-chart-window="7d">7D</button>' +
+      '<button type="button" class="tf-btn' + (state.chartWindow === "30d" ? " active" : "") + '" data-chart-window="30d">30D</button>' +
+      '<button type="button" class="tf-btn' + (state.chartWindow === "all" ? " active" : "") + '" data-chart-window="all">All</button>' +
+      '<button type="button" class="ov-btn spy' + (state.chartSpy ? " active" : "") + '" data-chart-overlay="spy">SPY</button>' +
+      '<button type="button" class="ov-btn btc' + (state.chartBtc ? " active" : "") + '" data-chart-overlay="btc">BTC</button>' +
+      "</div>";
+    if (model.empty) {
+      return toolbar + empty("No desk equity curve", "benchmarks.desk_equity_curve.points was empty in this snapshot.");
+    }
+    var w = 720, h = 280, padL = 46, padR = 14, padT = 16, padB = 34;
+    var vals = [];
+    model.desk.forEach(function (p) { if (p.ret != null) vals.push(p.ret); });
+    if (state.chartSpy) model.spy.forEach(function (p) { if (p.ret != null) vals.push(p.ret); });
+    if (state.chartBtc) model.btc.forEach(function (p) { if (p.ret != null) vals.push(p.ret); });
+    if (!vals.length) vals = [0];
+    var min = Math.min.apply(null, vals.concat([0]));
+    var max = Math.max.apply(null, vals.concat([0]));
+    if (max === min) { max += 1; min -= 1; }
+    var pad = (max - min) * 0.12;
+    min -= pad; max += pad;
+    var n = model.desk.length;
+    function xAt(i) { return padL + (n === 1 ? (w - padL - padR) / 2 : (i / (n - 1)) * (w - padL - padR)); }
+    function yAt(v) { return padT + ((max - v) / (max - min)) * (h - padT - padB); }
+    var zeroY = yAt(0);
+    var grid = "";
+    [min, 0, max].forEach(function (v, idx) {
+      var y = yAt(v);
+      grid += '<line x1="' + padL + '" y1="' + y.toFixed(2) + '" x2="' + (w - padR) + '" y2="' + y.toFixed(2) +
+        '" stroke="rgba(255,255,255,0.08)"></line>' +
+        '<text x="' + (padL - 6) + '" y="' + (y + 4).toFixed(2) +
+        '" text-anchor="end" fill="#6E7A8C" font-size="10">' + v.toFixed(1) + "%</text>";
+    });
+    var labels = "";
+    [0, Math.floor((n - 1) / 2), n - 1].forEach(function (i, idx, arr) {
+      if (arr.indexOf(i) !== idx) return;
+      labels += '<text x="' + xAt(i).toFixed(2) + '" y="' + (h - 10) +
+        '" text-anchor="middle" fill="#6E7A8C" font-size="10">' + esc(model.desk[i].date) + "</text>";
+    });
+    var deskPath = pathFrom(model.desk, xAt, yAt);
+    var spyPath = state.chartSpy ? pathFrom(model.spy, xAt, yAt) : "";
+    var btcPath = state.chartBtc ? pathFrom(model.btc, xAt, yAt) : "";
+    var last = model.desk[model.desk.length - 1] || {};
+    var svg =
+      '<div class="eq-wrap" id="eq-wrap">' +
+      '<svg class="eq-chart" id="eq-chart" viewBox="0 0 ' + w + " " + h + '" role="img" aria-label="Desk equity return chart">' +
+      grid +
+      '<line x1="' + padL + '" y1="' + zeroY.toFixed(2) + '" x2="' + (w - padR) + '" y2="' + zeroY.toFixed(2) +
+      '" stroke="rgba(56,189,248,0.28)" stroke-dasharray="4 4"></line>' +
+      (btcPath ? '<path d="' + btcPath + '" fill="none" stroke="#FF4D6D" stroke-width="2"></path>' : "") +
+      (spyPath ? '<path d="' + spyPath + '" fill="none" stroke="#FBBF24" stroke-width="2"></path>' : "") +
+      (deskPath ? '<path d="' + deskPath + '" fill="none" stroke="#38BDF8" stroke-width="2.6"></path>' : "") +
+      labels +
+      '<line id="eq-cross" x1="0" y1="' + padT + '" x2="0" y2="' + (h - padB) +
+      '" stroke="rgba(244,247,251,0.35)" visibility="hidden"></line>' +
+      "</svg>" +
+      '<div class="eq-tip" id="eq-tip" hidden></div></div>';
+    var legend = '<div class="chart-legend"><span><i class="swatch" style="background:#38BDF8"></i>Desk</span>' +
+      (state.chartSpy ? '<span><i class="swatch" style="background:#FBBF24"></i>SPY</span>' : "") +
+      (state.chartBtc ? '<span><i class="swatch" style="background:#FF4D6D"></i>BTC</span>' : "") +
+      "<span>Return % from window start</span></div>";
+    var ends = '<div class="chart-end">' +
+      '<div class="stat"><div class="k">Window end equity</div><div class="v">' + money(last.equity_usd) + "</div></div>" +
+      '<div class="stat"><div class="k">Desk window return</div><div class="v">' + pctPoints(last.ret, 2) + "</div></div>" +
+      (state.chartSpy ? '<div class="stat"><div class="k">SPY window return</div><div class="v">' +
+        pctPoints((model.spy[model.spy.length - 1] || {}).ret, 2) + "</div></div>" : "") +
+      (state.chartBtc ? '<div class="stat"><div class="k">BTC window return</div><div class="v">' +
+        pctPoints((model.btc[model.btc.length - 1] || {}).ret, 2) + "</div></div>" : "") +
+      "</div>";
+    return '<div class="chart-panel">' + toolbar + svg + legend + ends + "</div>";
+  }
+
+  function bindEquityChart() {
+    var svg = document.getElementById("eq-chart");
+    var wrap = document.getElementById("eq-wrap");
+    var tip = document.getElementById("eq-tip");
+    var cross = document.getElementById("eq-cross");
+    var model = state.chartModel;
+    if (!svg || !wrap || !tip || !model || model.empty) return;
+    var w = 720, padL = 46, padR = 14;
+    var n = model.desk.length;
+    function idxFromEvent(ev) {
+      var rect = svg.getBoundingClientRect();
+      var x = ((ev.clientX - rect.left) / rect.width) * w;
+      if (n === 1) return 0;
+      var t = (x - padL) / (w - padL - padR);
+      return Math.max(0, Math.min(n - 1, Math.round(t * (n - 1))));
+    }
+    function showAt(ev) {
+      var i = idxFromEvent(ev);
+      var desk = model.desk[i] || {};
+      var spy = model.spy[i] || {};
+      var btc = model.btc[i] || {};
+      var x = padL + (n === 1 ? (w - padL - padR) / 2 : (i / (n - 1)) * (w - padL - padR));
+      if (cross) {
+        cross.setAttribute("x1", x.toFixed(2));
+        cross.setAttribute("x2", x.toFixed(2));
+        cross.setAttribute("visibility", "visible");
+      }
+      var html = '<div class="d">' + esc(desk.date || emdash()) + "</div>" +
+        '<div class="r"><span>Desk equity</span><b>' + money(desk.equity_usd) + "</b></div>" +
+        '<div class="r"><span>Desk return</span><b>' + pctPoints(desk.ret, 2) + "</b></div>";
+      if (state.chartSpy) html += '<div class="r"><span>SPY return</span><b>' + pctPoints(spy.ret, 2) + "</b></div>";
+      if (state.chartBtc) html += '<div class="r"><span>BTC return</span><b>' + pctPoints(btc.ret, 2) + "</b></div>";
+      tip.innerHTML = html;
+      tip.hidden = false;
+      var wrapRect = wrap.getBoundingClientRect();
+      var left = ev.clientX - wrapRect.left + 12;
+      var top = ev.clientY - wrapRect.top + 12;
+      if (left + 200 > wrapRect.width) left = Math.max(8, wrapRect.width - 208);
+      if (top + 120 > wrapRect.height) top = Math.max(8, ev.clientY - wrapRect.top - 120);
+      tip.style.left = left + "px";
+      tip.style.top = top + "px";
+    }
+    function hide() {
+      tip.hidden = true;
+      if (cross) cross.setAttribute("visibility", "hidden");
+    }
+    svg.addEventListener("pointermove", showAt);
+    svg.addEventListener("pointerdown", showAt);
+    svg.addEventListener("pointerleave", hide);
+  }
+
+  function healthTone(score) {
+    score = toNum(score);
+    if (score == null) return "";
+    if (score >= 70) return "green";
+    if (score >= 40) return "amber";
+    return "coral";
+  }
+
+  function healthKind(score) {
+    score = toNum(score);
+    if (score == null) return "muted";
+    if (score >= 70) return "good";
+    if (score >= 40) return "warn";
+    return "bad";
+  }
+
+  function riskPanel(root) {
+    var rx = (root && root.risk_exposure) || null;
+    if (!rx) return empty("Risk exposure unavailable", "data.risk_exposure was missing from this snapshot.");
+    var cashPct = toNum(rx.cash_pct);
+    var depPct = toNum(rx.deployed_pct);
+    var cashW = cashPct == null ? 0 : Math.max(0, Math.min(100, cashPct));
+    var depW = depPct == null ? 0 : Math.max(0, Math.min(100, depPct));
+    var th = rx.thresholds || {};
+    var openRisk = toNum(th.total_open_risk_usd);
+    var maxRisk = toNum(th.max_total_open_risk_usd);
+    var riskPct = openRisk != null && maxRisk ? Math.max(0, Math.min(100, (openRisk / maxRisk) * 100)) : 0;
+    var by = rx.by_asset_class || {};
+    function assetBlock(key, label) {
+      var a = by[key] || {};
+      var pct = toNum(a.pct_of_equity);
+      var mv = toNum(a.market_value_usd);
+      var symbols = a.symbols || [];
+      var emptyCrypto = key === "crypto" && (mv === 0 || mv == null) && !symbols.length;
+      return '<div class="asset-row"><div class="lab"><span>' + esc(label) + "</span><b>" +
+        (pct == null ? emdash() : pct.toFixed(2) + "% of equity") + "</b></div>" +
+        '<div class="track"><div class="fill ' + (key === "crypto" ? "amber" : "") + '" style="width:' +
+        (pct == null ? 0 : Math.max(0, Math.min(100, pct))) + '%"></div></div>' +
+        '<div class="dim" style="margin-top:6px">' + money(a.market_value_usd) + " market value · " +
+        intOrDash(a.open_positions) + " open legs · " +
+        (symbols.length ? esc(symbols.join(", ")) : (emptyCrypto ? "$0 crypto exposure" : "no symbols")) +
+        "</div></div>";
+    }
+    var html = '<div class="risk-grid">';
+    html += '<section class="card"><h2>Cash vs deployed</h2>' +
+      '<div class="split-bar"><span class="split-cash" style="width:' + cashW + '%"></span>' +
+      '<span class="split-dep" style="width:' + depW + '%"></span></div>' +
+      props([
+        ["Cash", money(rx.cash_usd) + (cashPct == null ? "" : " · " + cashPct.toFixed(2) + "%")],
+        ["Deployed", money(rx.deployed_usd) + (depPct == null ? "" : " · " + depPct.toFixed(2) + "%")],
+        ["Total equity", money(rx.total_equity_usd)],
+        ["Recorded equity", money(rx.recorded_equity_usd)],
+        ["Open uPnL", pnlHtml(rx.open_unrealized_pnl_usd)],
+        ["Closed realized", pnlHtml(rx.realized_closed_pnl_usd)]
+      ]) +
+      '<div style="margin-top:14px"><div class="meter-lab"><span>Open risk vs max</span><b>' +
+      money(openRisk, 0) + " / " + money(maxRisk, 0) + "</b></div>" +
+      '<div class="track"><div class="fill ' + (riskPct >= 80 ? "coral" : riskPct >= 50 ? "amber" : "green") +
+      '" style="width:' + riskPct + '%"></div></div></div></section>';
+    html += '<section class="card"><h2>Asset-class exposure</h2>' +
+      assetBlock("stocks_etf", "Stocks & ETFs") +
+      assetBlock("crypto", "Crypto") +
+      (rx.by_asset_class_basis ? '<p class="dim">' + esc(rx.by_asset_class_basis) + "</p>" : "") +
+      "</section></div>";
+
+    html += '<section class="panel" style="margin-top:14px"><h2>Per-strategy health / auto-pause distance</h2>';
+    if (th.applies_to_paper_approved_note) {
+      html += '<p class="lede">' + esc(th.applies_to_paper_approved_note) + "</p>";
+    }
+    var strats = rx.strategies || [];
+    if (!strats.length) {
+      html += empty("No strategy health rows", "risk_exposure.strategies was empty.");
+    } else {
+      html += '<div class="health-list">' + strats.map(function (s) {
+        var score = toNum(s.health_score);
+        var dist = toNum(s.distance_to_pause_pct);
+        var meterVal = dist != null ? dist : score;
+        var width = meterVal == null ? 0 : Math.max(0, Math.min(100, meterVal));
+        var awaiting = score == null;
+        return '<article class="health-card expandable" data-expand-strategy="' + esc(s.id) + '">' +
+          '<div class="health-top"><div><h3>' + esc(s.id) + '</h3><div class="dim">' +
+          esc(s.decision || "") + (s.asset_class ? " · " + esc(s.asset_class) : "") + "</div></div>" +
+          pill(awaiting ? "Awaiting first paper trade" : ("Health " + score.toFixed(2)), healthKind(score)) +
+          "</div>" +
+          (awaiting
+            ? '<div class="await-note">Awaiting first paper trade</div><p class="dim">' +
+              esc(s.health_note || "health_score is null.") + "</p>"
+            : '<div class="health-meter"><div class="meter-lab"><span>Distance to pause</span><b>' +
+              (dist == null ? emdash() : dist.toFixed(2) + "%") + "</b></div>" +
+              '<div class="track"><div class="fill ' + healthTone(score) + '" style="width:' + width + '%"></div></div></div>') +
+          '<div class="ready-stats">' +
+          '<div class="stat"><div class="k">Drawdown</div><div class="v">' +
+          (s.drawdown_pct == null ? emdash() : pctAlready(s.drawdown_pct, 2)) + "</div></div>" +
+          '<div class="stat"><div class="k">Max DD</div><div class="v">' +
+          (s.max_drawdown_pct == null ? emdash() : pctAlready(s.max_drawdown_pct, 2)) + "</div></div>" +
+          '<div class="stat"><div class="k">Closed / open</div><div class="v">' +
+          intOrDash(s.closed_trades) + " / " + intOrDash(s.open_trades) + "</div></div>" +
+          '<div class="stat"><div class="k">Realized</div><div class="v">' +
+          (s.realized_pnl_usd == null ? emdash() : pnlHtml(s.realized_pnl_usd)) + "</div></div>" +
+          "</div>" + strategyExpand(s.id) + "</article>";
+      }).join("") + "</div>";
+    }
+    var paused = rx.paused_strategies || [];
+    html += '<div style="margin-top:14px"><h2>Paused strategies</h2>';
+    if (!paused.length) html += empty("No paused strategies", "risk_exposure.paused_strategies was empty.");
+    else {
+      html += '<div class="pills">' + paused.map(function (p) {
+        return pill((p.id || "") + (p.decision ? " · " + p.decision : ""), "bad");
+      }).join("") + "</div>";
+    }
+    html += "</div></section>";
+    return html;
+  }
+
+  function drawdownSpark(detail) {
+    var series = (detail && detail.drawdown_series) || [];
+    if (!series.length) {
+      return empty("No drawdown path yet", (detail && detail.notes) || "drawdown_series is empty for this strategy.");
+    }
+    var w = 320, h = 64, pad = 6;
+    var vals = series.map(function (p) { return toNum(p.drawdown_pct); }).filter(function (v) { return v != null; });
+    if (!vals.length) return empty("Drawdown values missing", "drawdown_series had no numeric drawdown_pct.");
+    var min = Math.min.apply(null, vals.concat([0]));
+    var max = Math.max.apply(null, vals.concat([0]));
+    if (max === min) { min -= 1; max += 0.2; }
+    function xAt(i) { return pad + (series.length === 1 ? (w - pad * 2) / 2 : (i / (series.length - 1)) * (w - pad * 2)); }
+    function yAt(v) { return pad + ((max - v) / (max - min)) * (h - pad * 2); }
+    var d = "";
+    series.forEach(function (p, i) {
+      var v = toNum(p.drawdown_pct);
+      if (v == null) return;
+      d += (d ? " L " : "M ") + xAt(i).toFixed(2) + " " + yAt(v).toFixed(2);
+    });
+    var last = series[series.length - 1] || {};
+    return '<svg class="spark" viewBox="0 0 ' + w + " " + h + '" role="img" aria-label="Strategy drawdown sparkline">' +
+      '<line x1="' + pad + '" y1="' + yAt(0).toFixed(2) + '" x2="' + (w - pad) + '" y2="' + yAt(0).toFixed(2) +
+      '" stroke="rgba(255,255,255,0.12)"></line>' +
+      (d ? '<path d="' + d + '" fill="none" stroke="#FF4D6D" stroke-width="2"></path>' : "") +
+      "</svg><div class=\"dd-stats\">" +
+      '<div class="stat"><div class="k">Current DD</div><div class="v">' +
+      (detail.current_drawdown_pct == null ? emdash() : pctAlready(detail.current_drawdown_pct, 2)) + "</div></div>" +
+      '<div class="stat"><div class="k">Max DD</div><div class="v">' +
+      (detail.max_drawdown_pct == null ? emdash() : pctAlready(detail.max_drawdown_pct, 2)) + "</div></div></div>" +
+      '<p class="dim">Last point ' + esc(last.date || emdash()) + " · " +
+      (last.drawdown_pct == null ? emdash() : Number(last.drawdown_pct).toFixed(2) + "%") + "</p>";
+  }
+
+  function tradeLog(detail) {
+    var trades = (detail && detail.trades) || [];
+    if (!trades.length) {
+      var closed = detail ? toNum(detail.closed_trades) : null;
+      return empty("No paper trades recorded",
+        (closed === 0 ? "0 closed trades. " : "") + ((detail && detail.notes) || "strategy_details trades list is empty."));
+    }
+    return '<div class="trade-log">' + tableBlock(
+      "trades-" + (detail.id || "x"),
+      [
+        { key: "date", label: "Date" },
+        { key: "symbol", label: "Symbol" },
+        { key: "side", label: "Side", render: function (t) { return dashVal(t.side); } },
+        { key: "status", label: "Status", render: function (t) { return dashVal(t.status); } },
+        { key: "planned_price", label: "Planned", num: true, render: function (t) { return priceOrDash(t.planned_price); }, sortValue: function (t) { return toNum(t.planned_price); } },
+        { key: "fill_price", label: "Fill", num: true, render: function (t) { return priceOrDash(t.fill_price); }, sortValue: function (t) { return toNum(t.fill_price); } },
+        { key: "slippage_bps", label: "Slippage", num: true, render: function (t) { return bpsOrDash(t.slippage_bps); }, sortValue: function (t) { return toNum(t.slippage_bps); } },
+        { key: "pnl", label: "P&L", num: true, render: function (t) { return t.pnl == null ? emdash() : pnlHtml(t.pnl); }, sortValue: function (t) { return toNum(t.pnl); } }
+      ],
+      trades,
+      "No paper trades recorded",
+      "strategy_details trades list is empty."
+    ) + "</div>";
+  }
+
+  function strategyExpand(id) {
+    if (!id) return "";
+    var open = !!state.expanded[id];
+    var html = '<button type="button" class="expand-btn" data-expand-strategy="' + esc(id) + '">' +
+      (open ? "Hide trade log &amp; drawdown" : "Show trade log &amp; drawdown") + "</button>";
+    if (!open) return html;
+    var details = ((state.root && state.root.strategy_details) || {}).strategies || {};
+    var detail = details[id];
+    if (!detail) {
+      return html + '<div class="drill">' + empty("No strategy detail", "strategy_details.strategies." + id + " was missing.") + "</div>";
+    }
+    return html + '<div class="drill">' +
+      '<div class="dim">' + esc(detail.name || id) + " · closed " + intOrDash(detail.closed_trades) +
+      " · open " + intOrDash(detail.open_trades) + "</div>" +
+      drawdownSpark(detail) + tradeLog(detail) + "</div>";
+  }
+
+  function pipeCardQueued(row) {
+    return '<article class="pipe-card"><div class="pos-head"><div><h3>' + esc(row.id || emdash()) +
+      '</h3><div class="name">' + dashVal(row.family) + "</div></div></div>" +
+      '<div class="pills" style="margin:8px 0">' +
+      pill(row.asset_class || "", "info") +
+      pill(row.prescreen_check || "", row.prescreen_check === "PASS" ? "good" : "warn") +
+      (row.tag ? pill(row.tag, "paper") : "") +
+      "</div><div class=\"desc\">" + dashVal(row.description) + "</div>" +
+      '<div class="mrow"><div class="k">Tag</div><div class="v">' + dashVal(row.tag) + "</div></div></article>";
+  }
+
+  function pipeCardPaper(row) {
+    return '<article class="pipe-card expandable" data-expand-strategy="' + esc(row.id) + '">' +
+      '<div class="pos-head"><div><h3>' + esc(row.id || emdash()) +
+      '</h3><div class="name">' + dashVal(row.name) + "</div></div><div class=\"pills\">" +
+      pill(row.asset_class || "", "info") +
+      pill(row.live_eligible === true ? "live_eligible" : "not live_eligible", row.live_eligible ? "good" : "muted") +
+      "</div></div>" +
+      props([
+        ["Backtest score", row.backtest_score == null ? emdash() : esc(row.backtest_score)],
+        ["Asset class", dashVal(row.asset_class)],
+        ["live_eligible", row.live_eligible == null ? emdash() : String(row.live_eligible)]
+      ]) + strategyExpand(row.id) + "</article>";
+  }
+
+  function pipeCardPaused(row) {
+    return '<article class="pipe-card expandable" data-expand-strategy="' + esc(row.id) + '">' +
+      '<div class="pos-head"><div><h3>' + esc(row.id || emdash()) +
+      '</h3><div class="name">' + dashVal(row.name) + "</div></div>" + pill("PAUSED", "bad") + "</div>" +
+      '<div class="pause-reason">' + dashVal(row.reason) + "</div>" +
+      strategyExpand(row.id) + "</article>";
+  }
+
+  function prescreenCard(row) {
+    var reasons = row.reasons || [];
+    return '<article class="pipe-card"><div class="pos-head"><div><h3>' + esc(row.id || emdash()) +
+      '</h3><div class="name">' + dashVal(row.name) + "</div></div>" +
+      pill(row.status || "", row.status === "PASS" ? "good" : row.status === "FAIL" ? "bad" : "warn") +
+      "</div>" + props([
+        ["Asset class", dashVal(row.asset_class)],
+        ["Symbol", dashVal(row.symbol)],
+        ["OOS Sharpe", row.oos_sharpe == null ? emdash() : num(row.oos_sharpe, 3)],
+        ["OOS trades", row.oos_trades == null ? emdash() : num(row.oos_trades, 0)]
+      ]) +
+      (reasons.length ? '<ul class="reason-list">' + reasons.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul>"
+        : '<p class="dim">No reasons recorded.</p>') +
+      "</article>";
+  }
+
+  function renderPipeline(root) {
+    var p = (root && root.pipeline) || null;
+    if (!p) return empty("Pipeline unavailable", "data.pipeline was missing from this snapshot.");
+    var c = p.counts || {};
+    var funnelItems = [
+      ["queued_for_friday", "Queued Friday"],
+      ["prescreen_pass", "Prescreen pass"],
+      ["prescreen_fail", "Prescreen fail"],
+      ["prescreen_other", "Prescreen other"],
+      ["paper_incubation", "Incubation"],
+      ["paper_approved", "Paper approved"],
+      ["paused", "Paused"]
+    ];
+    var html = '<div class="funnel">' + funnelItems.map(function (item) {
+      var n = c[item[0]];
+      return '<article class="kpi"><div class="k">' + esc(item[1]) + '</div><div class="v">' +
+        (n == null ? emdash() : esc(n)) + "</div></article>";
+    }).join("") + "</div>";
+    if (p.prescreen_updated_at) {
+      html += '<p class="dim">Prescreen updated ' + esc(formatEt(p.prescreen_updated_at)) + "</p>";
+    }
+
+    html += section("Queued for Friday",
+      (p.queued_for_friday && p.queued_for_friday.length)
+        ? '<div class="pipe-grid">' + p.queued_for_friday.map(pipeCardQueued).join("") + "</div>"
+        : empty("Nothing queued for Friday", "pipeline.queued_for_friday is empty."));
+
+    html += '<div class="grid-2">';
+    html += '<section class="card"><h2>Paper incubation</h2>' +
+      ((p.paper_incubation && p.paper_incubation.length)
+        ? '<div class="pipe-grid">' + p.paper_incubation.map(pipeCardPaper).join("") + "</div>"
+        : empty("No strategies in paper incubation", "pipeline.paper_incubation is empty.")) +
+      "</section>";
+    html += '<section class="card"><h2>Paper approved</h2>' +
+      ((p.paper_approved && p.paper_approved.length)
+        ? '<div class="pipe-grid">' + p.paper_approved.map(pipeCardPaper).join("") + "</div>"
+        : empty("No paper-approved strategies", "pipeline.paper_approved is empty.")) +
+      "</section></div>";
+
+    html += section("Paused",
+      (p.paused && p.paused.length)
+        ? '<div class="pipe-grid">' + p.paused.map(pipeCardPaused).join("") + "</div>"
+        : empty("No paused strategies", "pipeline.paused is empty."));
+
+    var passN = (p.prescreen_pass || []).length;
+    var failN = (p.prescreen_fail || []).length;
+    var otherN = (p.prescreen_other || []).length;
+    html += '<section class="panel prescreen-box"><h2>Pre-screen results</h2>';
+    html += '<p class="lede">Pass ' + passN + " · Fail " + failN + " · Other " + otherN +
+      ". Failed specs stay collapsed until expanded.</p>";
+    html += '<button type="button" class="pill-btn' + (state.prescreenOpen ? " active" : "") +
+      '" data-prescreen-toggle="1">' + (state.prescreenOpen ? "Hide pre-screen results" : "Expand pre-screen results") + "</button>";
+    if (state.prescreenOpen) {
+      html += '<div class="toolbar" style="margin-top:12px">';
+      [["pass", "Pass · " + passN], ["fail", "Fail · " + failN], ["other", "Other · " + otherN]].forEach(function (f) {
+        html += '<button type="button" class="pill-btn' + (state.prescreenFilter === f[0] ? " active" : "") +
+          '" data-prescreen-filter="' + f[0] + '">' + esc(f[1]) + "</button>";
+      });
+      html += "</div>";
+      var list = state.prescreenFilter === "pass" ? (p.prescreen_pass || [])
+        : state.prescreenFilter === "other" ? (p.prescreen_other || [])
+        : (p.prescreen_fail || []);
+      html += list.length
+        ? '<div class="prescreen-list">' + list.map(prescreenCard).join("") + "</div>"
+        : empty("No rows in this pre-screen filter", "The selected prescreen list is empty.");
+    }
+    html += "</section>";
+    return html;
+  }
+
   var RENDER = {
     overview: renderOverview,
+    pipeline: renderPipeline,
     operations: renderOperations,
     strategies: renderStrategies,
     categories: renderCategories,
@@ -893,6 +1558,7 @@
     var fn = RENDER[id] || RENDER.overview;
     document.getElementById("app").innerHTML = '<div class="pane" id="pane-' + id + '">' + fn(state.root, state.dash) + "</div>";
     paintTabs(id);
+    if (id === "overview") bindEquityChart();
     if (changed && !keepScroll) window.scrollTo(0, 0);
     var search = document.getElementById("strategy-search");
     if (search) {
@@ -964,6 +1630,8 @@
       state.root = data;
       state.dash = data.dashboard || {};
       paintChrome();
+      paintCockpit();
+      startCockpitTimers();
       show(tabFromHash());
     } catch (err) {
       fail("Dashboard render failed: " + (err && err.message ? err.message : err));
@@ -991,6 +1659,44 @@
       show("strategies");
       return;
     }
+    var winBtn = e.target.closest("[data-chart-window]");
+    if (winBtn) {
+      state.chartWindow = winBtn.getAttribute("data-chart-window");
+      show("overview", true);
+      return;
+    }
+    var ovBtn = e.target.closest("[data-chart-overlay]");
+    if (ovBtn) {
+      var which = ovBtn.getAttribute("data-chart-overlay");
+      if (which === "spy") state.chartSpy = !state.chartSpy;
+      if (which === "btc") state.chartBtc = !state.chartBtc;
+      show("overview", true);
+      return;
+    }
+    var expandBtn = e.target.closest("[data-expand-strategy]");
+    if (expandBtn) {
+      if (e.target.closest("[data-table][data-key]")) {
+        /* sort inside an open drill-down */
+      } else {
+        var sid = expandBtn.getAttribute("data-expand-strategy");
+        state.expanded[sid] = !state.expanded[sid];
+        show(state.tab, true);
+        return;
+      }
+    }
+    var preToggle = e.target.closest("[data-prescreen-toggle]");
+    if (preToggle) {
+      state.prescreenOpen = !state.prescreenOpen;
+      show("pipeline", true);
+      return;
+    }
+    var preFilter = e.target.closest("[data-prescreen-filter]");
+    if (preFilter) {
+      state.prescreenFilter = preFilter.getAttribute("data-prescreen-filter");
+      state.prescreenOpen = true;
+      show("pipeline", true);
+      return;
+    }
     var sortBtn = e.target.closest("[data-table][data-key]");
     if (sortBtn) {
       var id = sortBtn.getAttribute("data-table");
@@ -998,7 +1704,7 @@
       var st = sortState(id);
       if (st.key === key) st.dir = -st.dir;
       else { st.key = key; st.dir = 1; }
-      show(state.tab);
+      show(state.tab, true);
     }
   });
 
