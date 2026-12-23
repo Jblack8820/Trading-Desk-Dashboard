@@ -545,8 +545,8 @@
     "sha256": "7574a8bfff2a71c1822b7842c661728814beb573fa9b148f36510181dd7bacd6",
     "status": "ok"
   },
-  "built_at": "2026-12-23T07:32:33.513409-05:00",
-  "content_hash": "fd2a881b58173723d44d34ee49e0be9634fa4c5d8afb001d550f8e4842fa48a2",
+  "built_at": "2026-12-23T08:05:06.015634-05:00",
+  "content_hash": "199eff4c023a9551c0fa65276795cd98d1d0d1aeb71b72e27f2846a7db3cdaf6",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7133,9 +7133,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-23T07:32:33.513409-05:00",
+    "built_at_et": "2026-12-23T08:05:06.015634-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-23T12:32:33Z",
+    "generated_at": "2026-12-23T13:05:06Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7229,9 +7229,9 @@
         "status": "ok"
       },
       {
-        "bytes": 38563,
+        "bytes": 42264,
         "path": "research/queue.md",
-        "sha256": "6acff5b1476c7f471299bdd7059d3eddf582e5a0d13944440a06815c158dd016",
+        "sha256": "0c4411c470b3588851f466890a5b301c54279d671e51c71260b7d0b76593142a",
         "status": "ok"
       },
       {
@@ -14685,7 +14685,7 @@
       "prescreen_fail": 20,
       "prescreen_other": 1,
       "prescreen_pass": 0,
-      "queued_for_friday": 5
+      "queued_for_friday": 9
     },
     "issues": [],
     "paper_approved": [
@@ -15149,6 +15149,58 @@
         "queued_at": "2026-12-22 07:56 ET",
         "source": "research/queue.md",
         "spec": "research/specs/SE74.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "crypto",
+        "description": "Family: Crypto_RiskManaged_TSMOM_Hysteresis (N=14). Crypto Majors Risk-Managed TSMOM with Volatility Scaling & Re-Entry Hysteresis (Howden & Andreev 2026, SSRN 7115459 & 7718839) on BTC-USD + ETH-USD…",
+        "family": "Crypto_RiskManaged_TSMOM_Hysteresis",
+        "id": "CX41",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-23 08:00 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/CX41.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "CRYPTO_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: VRP_Leveraged_Equity_ETF (N=12). VRP-Filtered Leveraged Equity ETF (Quantpedia Sep 2025 / Zarattini-Mele-Aziz 2025) holding 100% ex-burned SPXL when SMA60(^VIX) > RV20(VTI), else T-bills (SSO…",
+        "family": "VRP_Leveraged_Equity_ETF",
+        "id": "SE75",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-23 08:00 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE75.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: Volatility_Managed_Equity_MoreiraMuir (N=12). Volatility-Managed Broad Equity Portfolio (Moreira & Muir 2017 JF, SSRN 2773438) on 100% ex-burned VTI (w = min(1, 0.15^2 / RV21^2), 5% buffer, T…",
+        "family": "Volatility_Managed_Equity_MoreiraMuir",
+        "id": "SE76",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-23 08:00 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE76.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: FixedIncome_Carry_DualMomentum_ETF (N=12). Multi-Sector Fixed-Income Carry & Dual-Momentum Rotation (Koijen-Moskowitz-Pedersen-Vrugt 2018 JFE / Quantpedia) on 100% ex-burned HYG/LQD/EMB/IEF/T…",
+        "family": "FixedIncome_Carry_DualMomentum_ETF",
+        "id": "SE77",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-23 08:00 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE77.md",
         "status": "QUEUED",
         "tag": "RUN_LIGHT",
         "target": "STOCKS_ETF_TESTER"
