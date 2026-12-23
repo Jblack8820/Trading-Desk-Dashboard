@@ -8,6 +8,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>Trading Desk Dashboard</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='4' fill='%2307090E'/><path d='M3 11 L7 7 L10 9 L13 4' fill='none' stroke='%2338BDF8' stroke-width='1.6'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -31,6 +32,8 @@
       <p class="asof" id="asof"></p>
       <nav class="tabs" id="tabs" role="tablist" aria-label="Dashboard sections"></nav>
     </header>
+
+    <section class="cockpit" id="cockpit" aria-live="polite" hidden></section>
 
     <section class="hero-banner" id="acct" aria-live="polite">
       <div class="hero-main">
