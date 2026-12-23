@@ -10,14 +10,545 @@
     "RISK_MANAGER",
     "TRADE_MANAGER"
   ],
+  "benchmarks": {
+    "aligned_dates": [
+      "2026-10-30",
+      "2026-11-02",
+      "2026-11-06",
+      "2026-11-18",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "alignment": "For each desk equity-curve date, the last benchmark daily close on or before that date (bar_date shows the bar used; BTC trades on weekends/holidays).",
+    "as_of": "2026-12-22",
+    "cache_ttl_minutes": 45,
+    "desk_equity_curve": {
+      "method": "recorded account equity (risk_decisions.json) + realized P&L of closed production paper trades + each open production trade's latest recorded daily basket close on or before the date (paper_trades.json stop_checks / mark) minus its entry notional. Dates: production trade entry dates, recorded daily close dates, recorded close dates. TESTER_ONLY books excluded. The dashboard previously had no equity-curve series, so this is the reference curve the benchmarks align to.",
+      "points": [
+        {
+          "date": "2026-10-30",
+          "equity_usd": 200.0,
+          "index": 100.0,
+          "open_pnl_vs_entry_usd": 0.0,
+          "realized_pnl_usd": 0,
+          "return_pct": 0.0
+        },
+        {
+          "date": "2026-11-02",
+          "equity_usd": 200.35,
+          "index": 100.175,
+          "open_pnl_vs_entry_usd": 0.35,
+          "realized_pnl_usd": 0,
+          "return_pct": 0.175
+        },
+        {
+          "date": "2026-11-06",
+          "equity_usd": 200.1178,
+          "index": 100.0589,
+          "open_pnl_vs_entry_usd": 0.1178,
+          "realized_pnl_usd": 0,
+          "return_pct": 0.0589
+        },
+        {
+          "date": "2026-11-18",
+          "equity_usd": 199.6507,
+          "index": 99.8254,
+          "open_pnl_vs_entry_usd": 0.1178,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -0.1746
+        },
+        {
+          "date": "2026-11-30",
+          "equity_usd": 197.6681,
+          "index": 98.8341,
+          "open_pnl_vs_entry_usd": -1.8648,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.1659
+        },
+        {
+          "date": "2026-12-01",
+          "equity_usd": 197.0315,
+          "index": 98.5157,
+          "open_pnl_vs_entry_usd": -2.5014,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.4842
+        },
+        {
+          "date": "2026-12-02",
+          "equity_usd": 197.2388,
+          "index": 98.6194,
+          "open_pnl_vs_entry_usd": -2.2941,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.3806
+        },
+        {
+          "date": "2026-12-03",
+          "equity_usd": 197.67,
+          "index": 98.835,
+          "open_pnl_vs_entry_usd": -1.8629,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.165
+        },
+        {
+          "date": "2026-12-04",
+          "equity_usd": 197.8573,
+          "index": 98.9287,
+          "open_pnl_vs_entry_usd": -1.6756,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.0713
+        },
+        {
+          "date": "2026-12-07",
+          "equity_usd": 197.6791,
+          "index": 98.8396,
+          "open_pnl_vs_entry_usd": -1.8538,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.1605
+        },
+        {
+          "date": "2026-12-08",
+          "equity_usd": 197.5635,
+          "index": 98.7818,
+          "open_pnl_vs_entry_usd": -1.9694,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.2182
+        },
+        {
+          "date": "2026-12-09",
+          "equity_usd": 198.3285,
+          "index": 99.1642,
+          "open_pnl_vs_entry_usd": -1.2044,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -0.8358
+        },
+        {
+          "date": "2026-12-10",
+          "equity_usd": 197.158,
+          "index": 98.579,
+          "open_pnl_vs_entry_usd": -2.3749,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.421
+        },
+        {
+          "date": "2026-12-11",
+          "equity_usd": 197.46,
+          "index": 98.73,
+          "open_pnl_vs_entry_usd": -2.0729,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.27
+        },
+        {
+          "date": "2026-12-14",
+          "equity_usd": 197.2071,
+          "index": 98.6035,
+          "open_pnl_vs_entry_usd": -2.3258,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.3965
+        },
+        {
+          "date": "2026-12-15",
+          "equity_usd": 197.1349,
+          "index": 98.5674,
+          "open_pnl_vs_entry_usd": -2.398,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.4326
+        },
+        {
+          "date": "2026-12-16",
+          "equity_usd": 196.8211,
+          "index": 98.4106,
+          "open_pnl_vs_entry_usd": -2.7118,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.5895
+        },
+        {
+          "date": "2026-12-17",
+          "equity_usd": 197.2186,
+          "index": 98.6093,
+          "open_pnl_vs_entry_usd": -2.3143,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.3907
+        },
+        {
+          "date": "2026-12-18",
+          "equity_usd": 197.0785,
+          "index": 98.5392,
+          "open_pnl_vs_entry_usd": -2.4544,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.4607
+        },
+        {
+          "date": "2026-12-21",
+          "equity_usd": 196.8878,
+          "index": 98.4439,
+          "open_pnl_vs_entry_usd": -2.6451,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.5561
+        },
+        {
+          "date": "2026-12-22",
+          "equity_usd": 196.6726,
+          "index": 98.3363,
+          "open_pnl_vs_entry_usd": -2.8603,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -1.6637
+        }
+      ],
+      "start_equity_usd": 200.0
+    },
+    "end_date": "2026-12-22",
+    "issues": [],
+    "normalization": "return_pct = (close / close on first aligned date - 1) * 100; index = close / base close * 100. Raw close is included so the UI can re-baseline for 7D / 30D / All.",
+    "series": {
+      "BTC": {
+        "base_close": 77198.210938,
+        "carried_forward_points": 1,
+        "error": null,
+        "fetched_at": "2026-12-22T23:56:31.507268-05:00",
+        "missing_points": 0,
+        "points": [
+          {
+            "bar_date": "2026-10-30",
+            "close": 77198.210938,
+            "date": "2026-10-30",
+            "index": 100.0,
+            "return_pct": 0.0
+          },
+          {
+            "bar_date": "2026-11-02",
+            "close": 76677.296875,
+            "date": "2026-11-02",
+            "index": 99.3252,
+            "return_pct": -0.6748
+          },
+          {
+            "bar_date": "2026-11-06",
+            "close": 75746.929688,
+            "date": "2026-11-06",
+            "index": 98.1201,
+            "return_pct": -1.8799
+          },
+          {
+            "bar_date": "2026-11-18",
+            "close": 62987.265625,
+            "date": "2026-11-18",
+            "index": 81.5916,
+            "return_pct": -18.4084
+          },
+          {
+            "bar_date": "2026-11-30",
+            "close": 59535.660156,
+            "date": "2026-11-30",
+            "index": 77.1205,
+            "return_pct": -22.8795
+          },
+          {
+            "bar_date": "2026-12-01",
+            "close": 59621.582031,
+            "date": "2026-12-01",
+            "index": 77.2318,
+            "return_pct": -22.7682
+          },
+          {
+            "bar_date": "2026-12-02",
+            "close": 58867.992188,
+            "date": "2026-12-02",
+            "index": 76.2556,
+            "return_pct": -23.7444
+          },
+          {
+            "bar_date": "2026-12-03",
+            "close": 52760.890625,
+            "date": "2026-12-03",
+            "index": 68.3447,
+            "return_pct": -31.6553
+          },
+          {
+            "bar_date": "2026-12-04",
+            "close": 45358.289062,
+            "date": "2026-12-04",
+            "index": 58.7556,
+            "return_pct": -41.2444
+          },
+          {
+            "bar_date": "2026-12-07",
+            "close": 47403.433594,
+            "date": "2026-12-07",
+            "index": 61.4048,
+            "return_pct": -38.5952
+          },
+          {
+            "bar_date": "2026-12-08",
+            "close": 47297.519531,
+            "date": "2026-12-08",
+            "index": 61.2676,
+            "return_pct": -38.7324
+          },
+          {
+            "bar_date": "2026-12-09",
+            "close": 50420.128906,
+            "date": "2026-12-09",
+            "index": 65.3126,
+            "return_pct": -34.6874
+          },
+          {
+            "bar_date": "2026-12-10",
+            "close": 46876.628906,
+            "date": "2026-12-10",
+            "index": 60.7224,
+            "return_pct": -39.2776
+          },
+          {
+            "bar_date": "2026-12-11",
+            "close": 46930.445312,
+            "date": "2026-12-11",
+            "index": 60.7921,
+            "return_pct": -39.2079
+          },
+          {
+            "bar_date": "2026-12-14",
+            "close": 45696.640625,
+            "date": "2026-12-14",
+            "index": 59.1939,
+            "return_pct": -40.8061
+          },
+          {
+            "bar_date": "2026-12-15",
+            "close": 44234.394531,
+            "date": "2026-12-15",
+            "index": 57.2998,
+            "return_pct": -42.7002
+          },
+          {
+            "bar_date": "2026-12-16",
+            "close": 43988.539062,
+            "date": "2026-12-16",
+            "index": 56.9813,
+            "return_pct": -43.0187
+          },
+          {
+            "bar_date": "2026-12-17",
+            "close": 44772.535156,
+            "date": "2026-12-17",
+            "index": 57.9969,
+            "return_pct": -42.0031
+          },
+          {
+            "bar_date": "2026-12-18",
+            "close": 45702.828125,
+            "date": "2026-12-18",
+            "index": 59.2019,
+            "return_pct": -40.7981
+          },
+          {
+            "bar_date": "2026-12-21",
+            "close": 44984.320312,
+            "date": "2026-12-21",
+            "index": 58.2712,
+            "return_pct": -41.7288
+          },
+          {
+            "bar_date": "2026-12-21",
+            "close": 44984.320312,
+            "date": "2026-12-22",
+            "index": 58.2712,
+            "return_pct": -41.7288
+          }
+        ],
+        "status": "ok",
+        "symbol": "BTC-USD",
+        "validation_issues": [
+          "BTC-USD: dropped 1 bars with missing/non-finite/non-positive close or bad timestamp"
+        ]
+      },
+      "SPY": {
+        "base_close": 753.264099,
+        "carried_forward_points": 0,
+        "error": null,
+        "fetched_at": "2026-12-22T23:56:31.507268-05:00",
+        "missing_points": 0,
+        "points": [
+          {
+            "bar_date": "2026-10-30",
+            "close": 753.264099,
+            "date": "2026-10-30",
+            "index": 100.0,
+            "return_pct": 0.0
+          },
+          {
+            "bar_date": "2026-11-02",
+            "close": 749.655884,
+            "date": "2026-11-02",
+            "index": 99.521,
+            "return_pct": -0.479
+          },
+          {
+            "bar_date": "2026-11-06",
+            "close": 732.900513,
+            "date": "2026-11-06",
+            "index": 97.2966,
+            "return_pct": -2.7034
+          },
+          {
+            "bar_date": "2026-11-18",
+            "close": 727.827087,
+            "date": "2026-11-18",
+            "index": 96.6231,
+            "return_pct": -3.3769
+          },
+          {
+            "bar_date": "2026-11-30",
+            "close": 730.538208,
+            "date": "2026-11-30",
+            "index": 96.983,
+            "return_pct": -3.017
+          },
+          {
+            "bar_date": "2026-12-01",
+            "close": 736.648315,
+            "date": "2026-12-01",
+            "index": 97.7942,
+            "return_pct": -2.2058
+          },
+          {
+            "bar_date": "2026-12-02",
+            "close": 736.458923,
+            "date": "2026-12-02",
+            "index": 97.769,
+            "return_pct": -2.231
+          },
+          {
+            "bar_date": "2026-12-03",
+            "close": 736.777893,
+            "date": "2026-12-03",
+            "index": 97.8114,
+            "return_pct": -2.1886
+          },
+          {
+            "bar_date": "2026-12-04",
+            "close": 725.713989,
+            "date": "2026-12-04",
+            "index": 96.3426,
+            "return_pct": -3.6574
+          },
+          {
+            "bar_date": "2026-12-07",
+            "close": 718.796509,
+            "date": "2026-12-07",
+            "index": 95.4242,
+            "return_pct": -4.5758
+          },
+          {
+            "bar_date": "2026-12-08",
+            "close": 722.006042,
+            "date": "2026-12-08",
+            "index": 95.8503,
+            "return_pct": -4.1497
+          },
+          {
+            "bar_date": "2026-12-09",
+            "close": 722.394775,
+            "date": "2026-12-09",
+            "index": 95.9019,
+            "return_pct": -4.0981
+          },
+          {
+            "bar_date": "2026-12-10",
+            "close": 701.213806,
+            "date": "2026-12-10",
+            "index": 93.09,
+            "return_pct": -6.91
+          },
+          {
+            "bar_date": "2026-12-11",
+            "close": 702.997986,
+            "date": "2026-12-11",
+            "index": 93.3269,
+            "return_pct": -6.6731
+          },
+          {
+            "bar_date": "2026-12-14",
+            "close": 695.163574,
+            "date": "2026-12-14",
+            "index": 92.2868,
+            "return_pct": -7.7132
+          },
+          {
+            "bar_date": "2026-12-15",
+            "close": 686.332336,
+            "date": "2026-12-15",
+            "index": 91.1144,
+            "return_pct": -8.8856
+          },
+          {
+            "bar_date": "2026-12-16",
+            "close": 693.887756,
+            "date": "2026-12-16",
+            "index": 92.1175,
+            "return_pct": -7.8825
+          },
+          {
+            "bar_date": "2026-12-17",
+            "close": 716.80304,
+            "date": "2026-12-17",
+            "index": 95.1596,
+            "return_pct": -4.8404
+          },
+          {
+            "bar_date": "2026-12-18",
+            "close": 727.390015,
+            "date": "2026-12-18",
+            "index": 96.5651,
+            "return_pct": -3.4349
+          },
+          {
+            "bar_date": "2026-12-21",
+            "close": 731.47998,
+            "date": "2026-12-21",
+            "index": 97.108,
+            "return_pct": -2.892
+          },
+          {
+            "bar_date": "2026-12-22",
+            "close": 728.7,
+            "date": "2026-12-22",
+            "index": 96.739,
+            "return_pct": -3.261
+          }
+        ],
+        "status": "ok",
+        "symbol": "SPY",
+        "validation_issues": [
+          "SPY: 2026-12-22 close was null in daily bars; used meta.regularMarketPrice for that session"
+        ]
+      }
+    },
+    "source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com), daily bars, adjusted close when present; cached under routinize/cache/dashboard_benchmarks with a 45-minute TTL",
+    "start_date": "2026-10-30"
+  },
   "briefing_head": {
     "head": "# Daily Market Briefing — Tue Dec 22, 2026\n*Prepared ~8:25 AM ET by BRIEFING. Completed-bar closes (SPY/TLT/GLD/VIX/BTC) from validated prefetch cache (built 2026-12-22 08:10 ET, obs 2026-12-21); live/overnight ES, NQ, VIX, and premarket prints from Yahoo Finance 5m/15m charts (~8:06–8:21 AM ET).*\n\n## 1. ES/NQ Overnight Action, Bias & Key Levels\n- **Overnight action:** Risk-off tech pullback. **ES=F** `7373.75` (-0.56% vs Mon RTH close `7415.25`), **NQ=F** `27757.00` (-1.52% vs `28184.50`), **VIX** `18.08` (+6.35% vs Mon `17.00`), **10Y** `5.01%`, **WTI (CL=F)** `$84.94` (+3.66%). Congress passed tighter China semiconductor export controls (rebuked by Beijing), hammering semis premarket (AMD -6.0%, MU -5.5%, NVDA -5.4%, ASML -5.1%, INTC -4.3%), while UKMTO-confirmed tanker strikes near the Strait of Hormuz lifted crude.\n- **Bias:** **Cautious / bearish tilt below Monday RTH lows.** ES is below Mon RTH low (`7383.00`); holding `7366.75` ON low opens a mean-reversion bounce toward `7383` / ON mid `7399.00`, while a break below `7366.75` targets Friday's `7354.50` zone. NQ is heavy below Mon RTH low (`27972.50`); resistance `27972.50` / ON mid `27997`, support `27715.75` ON low.\n- **Key levels:**\n  - **ES=F:** Last `7373.75` | ON H/L `7431.25 / 7366.75` (mid `7399.00`) | Mon RTH H/L/C `7434.50 / 7383.00 / 7415.25`\n  - **NQ=F:** Last `27757.00` | ON H/L `28278.00 / 27715.75` (mid `27996.88`) | Mon RTH H/L/C `28332.50 / 27972.50 / 28184.50`\n\n## 2. Prior-Day Recap (Mon Dec 21, 2026)\n- Equities logged a fourth straight gain in holiday-thinned trade: **S&P 500** `7,349.16` (+0.66%), **Nasdaq** `25,017.28` (+0.52%), **Dow** `49,799.83` (+0.45%).\n- Completed-bar closes (prefetch cache, obs `2026-12-21`): **SPY** `$731.48` (+0.56%, 09:30 ET bar), **TLT** `$79.98` (-0.45%), **GLD** `$331.29` (-0.81%), **VIX** `17.00` (-2.24%, 03:00 ET bar), **BTC-USD** `$45,208.98` (+0.50%, 19:00 ET bar).\n\n## 3. Desk Activity & Strategy Recap\n- **Desk activity:** No new trades. **SB29** paper basket marked at **$77.35** at Mon Dec 21 official close (SPY 0.029914 sh @ $731.48, TLT 0.476505 sh @ $79.98, GLD 0.052409 sh @ $331.29; unrealized -$2.35, realized -$0.30, total **-$2.65 / -3.31%** vs $80; **$5.35 above $72.00 stop**). Next rebalance: Dec 31 close. Three additional research rejections logged Mon Dec 21 after yesterday's brief: **CX39, SE70, SE68** (total 151 rejected / 5 non-rejected).",
     "path": "desk/daily_briefing.md",
     "sha256": "7574a8bfff2a71c1822b7842c661728814beb573fa9b148f36510181dd7bacd6",
     "status": "ok"
   },
-  "built_at": "2026-12-22T16:45:04.092085-05:00",
-  "content_hash": "2c8acac07a3f4da589396d83df7479eec29b3c4360afc4659b104238e364855c",
+  "built_at": "2026-12-22T23:56:47.942295-05:00",
+  "content_hash": "a4d7988faa0215109268351c22347a9c882f79d5905486c460af5f71c4c378b5",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -6602,6 +7133,17 @@
     "Website Design Bot",
     "CEO"
   ],
+  "freshness": {
+    "amber_after_minutes": 40,
+    "built_at_et": "2026-12-22T23:56:47.942295-05:00",
+    "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
+    "generated_at": "2026-12-23T04:56:47Z",
+    "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
+    "marks_only_cadence_minutes": 30,
+    "publish_cadence_minutes": 5,
+    "scheduler_tick_minutes": 5,
+    "stale_after_minutes": 70
+  },
   "input_fingerprint": {
     "files": [
       {
@@ -6692,6 +7234,36 @@
         "bytes": 38563,
         "path": "research/queue.md",
         "sha256": "6acff5b1476c7f471299bdd7059d3eddf582e5a0d13944440a06815c158dd016",
+        "status": "ok"
+      },
+      {
+        "bytes": 89290,
+        "path": "research/prescreen_results.json",
+        "sha256": "6d2bc26bc93fb304375239266db26b18a66b5fe134f6554bf1250b0b32ca2c56",
+        "status": "ok"
+      },
+      {
+        "bytes": 10657,
+        "path": "setups_pending.json",
+        "sha256": "cefa49a65a0589b47916a035f05def70dbfc5bf6609b7175ad437238fba92ba2",
+        "status": "ok"
+      },
+      {
+        "bytes": 5617,
+        "path": "PAPER_INCUBATION.md",
+        "sha256": "bde095fdb0b1a085a9c9a581342b39e55d502a761a9b9a529793d8a519128761",
+        "status": "ok"
+      },
+      {
+        "bytes": 14998,
+        "path": "research/rechecks.md",
+        "sha256": "6e4d5e99eb2511e5256f3af7d5b1edb95e108dcf911220ea600cd6ce3febb3a6",
+        "status": "ok"
+      },
+      {
+        "bytes": 5896,
+        "path": "STRATEGY_PIPELINE.md",
+        "sha256": "10b355aa984eb85a821a0c551b2b24ad993abceb78ea08913db65dc1b7ad089b",
         "status": "ok"
       },
       {
@@ -14107,6 +14679,489 @@
       "tier_basis": "Fractional BTC; 25% stress -> $40 notional at the $10 unproven cap (full allocation exceeds the cap until proven)."
     }
   ],
+  "pipeline": {
+    "counts": {
+      "paper_approved": 4,
+      "paper_incubation": 0,
+      "paused": 1,
+      "prescreen_fail": 20,
+      "prescreen_other": 1,
+      "prescreen_pass": 0,
+      "queued_for_friday": 5
+    },
+    "issues": [],
+    "paper_approved": [
+      {
+        "asset_class": "crypto",
+        "backtest_score": 3.0,
+        "decided_at": "2026-10-30T14:40:00-04:00",
+        "decision": "PAPER_APPROVED",
+        "id": "SB26",
+        "live_eligible": false,
+        "name": "Benjamin Cowen BTC bull-market support band (YouTube)",
+        "source": "approved_strategies.json"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "backtest_score": 3.0,
+        "decided_at": "2026-10-30T14:40:00-04:00",
+        "decision": "PAPER_APPROVED",
+        "id": "SB29",
+        "live_eligible": false,
+        "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
+        "source": "approved_strategies.json"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "backtest_score": 5.0,
+        "decided_at": "2026-10-31T02:00:00-04:00",
+        "decision": "PAPER_APPROVED",
+        "id": "NC06",
+        "live_eligible": false,
+        "name": "Treasury end-of-month effect (TLT last 5 trading days, T-bills otherwise)",
+        "source": "approved_strategies.json"
+      },
+      {
+        "asset_class": "crypto",
+        "backtest_score": 5.0,
+        "decided_at": "2026-10-31T16:30:00-04:00",
+        "decision": "PAPER_APPROVED",
+        "id": "CX06B",
+        "live_eligible": false,
+        "name": "CX06 on BTC + ETH only (the two coins Robinhood has listed continuously since its 2018 crypto launch): Turtle-style breakout with stop-defined sizing",
+        "source": "approved_strategies.json"
+      }
+    ],
+    "paper_incubation": [],
+    "paused": [
+      {
+        "asset_class": "stocks_etf",
+        "backtest_score": 3.0,
+        "decided_at": "2026-12-01T09:00:00-05:00",
+        "decision": "PAUSED",
+        "id": "SB11",
+        "live_eligible": false,
+        "name": "TJR NY-open liquidity sweep + 5m BOS reversal with ES/NQ SMT gate",
+        "reason": "2026-12-01 monthly recheck (research/rechecks.md) tripped all four degradation thresholds on pinned OOS 2026-10-02..2026-11-30: Sharpe 3.61->0.39, MaxDD -0.09%->-2.75%, CAGR 17.7%->6.7%, win 50%->40% (10 trades). Unpinned 60% split gives OOS Sharpe -0.69, win…",
+        "reason_source": "approved_strategies.json reviews[] (2026-12-01T09:00:00-05:00)",
+        "source": "approved_strategies.json"
+      }
+    ],
+    "prescreen_excluded_examples": [
+      "EXAMPLE_SPY_PULLBACK"
+    ],
+    "prescreen_fail": [
+      {
+        "asset_class": "stocks_etf",
+        "id": "SE28",
+        "name": "QQQ RSI3<22 + EMA100 rising + close 1% below 10d rolling VWAP, exit RSI3>55",
+        "oos_sharpe": 0.505,
+        "oos_trades": 54.0,
+        "reasons": [
+          "C1 OOS Sharpe 0.505 vs buy-and-hold 0.998, OOS CAGR 0.0466: loses to buy-and-hold or not positive",
+          "C2 at 2x costs: CAGR 0.0617 / Sharpe 0.627 / MaxDD -0.1557 vs buy-and-hold 0.0942 / 0.462 / -0.8296",
+          "T1 only 54 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "QQQ"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "id": "SE29",
+        "name": "QQQ Cutler RSI(3) < 10, exit first up close",
+        "oos_sharpe": 0.52,
+        "oos_trades": 101.0,
+        "reasons": [
+          "C1 OOS Sharpe 0.52 vs buy-and-hold 0.998, OOS CAGR 0.0378: loses to buy-and-hold or not positive",
+          "C2 at 2x costs: CAGR 0.0511 / Sharpe 0.448 / MaxDD -0.2573 vs buy-and-hold 0.0942 / 0.462 / -0.8296",
+          "R1 worst trade $-14.89 at $200 notional (cap $10); shrink size or tighten the stop"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "QQQ"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "id": "SE49",
+        "name": "SE49 R3 SPY-only proxy (basket not modeled), dev window only",
+        "oos_sharpe": 0.312,
+        "oos_trades": 15.0,
+        "reasons": [
+          "C1 OOS Sharpe 0.312 vs buy-and-hold 0.55, OOS CAGR 0.0152: loses to buy-and-hold or not positive",
+          "C2 at 2x costs: CAGR 0.0182 / Sharpe 0.443 / MaxDD -0.1265 vs buy-and-hold 0.0862 / 0.515 / -0.5519",
+          "T1 only 15 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "SPY"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "id": "SE50",
+        "name": "SE50 RSI25/55 SPY-only proxy, no scale-in (basket not modeled), dev window only",
+        "oos_sharpe": 0.028,
+        "oos_trades": 29.0,
+        "reasons": [
+          "C1 OOS Sharpe 0.028 vs buy-and-hold 0.55, OOS CAGR -0.001: loses to buy-and-hold or not positive",
+          "C2 at 2x costs: CAGR 0.0351 / Sharpe 0.574 / MaxDD -0.1845 vs buy-and-hold 0.0862 / 0.515 / -0.5519",
+          "T1 only 29 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "SPY"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "id": "SE52",
+        "name": "SE52 BB(20,2) reversion SPY-only proxy (basket not modeled), dev window only",
+        "oos_sharpe": 0.012,
+        "oos_trades": 20.0,
+        "reasons": [
+          "C1 OOS Sharpe 0.012 vs buy-and-hold 0.565, OOS CAGR -0.0073: loses to buy-and-hold or not positive",
+          "C2 at 2x costs: CAGR -0.0011 / Sharpe 0.051 / MaxDD -0.4328 vs buy-and-hold 0.0873 / 0.52 / -0.5519",
+          "T1 only 20 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "SPY"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "id": "SE53",
+        "name": "SE53 GLD NR7 above SMA200, exit close > prior high (source rule), dev window only",
+        "oos_sharpe": 0.323,
+        "oos_trades": 99.0,
+        "reasons": [
+          "C1 OOS Sharpe 0.323 vs buy-and-hold 0.421, OOS CAGR 0.016: loses to buy-and-hold or not positive",
+          "C2 at 2x costs: CAGR 0.015 / Sharpe 0.244 / MaxDD -0.198 vs buy-and-hold 0.0725 / 0.481 / -0.4556",
+          "T1 only 99 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "GLD"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "id": "SE54",
+        "name": "SE54 MNA-only proxy, 5-day-low long, exit first non-low close, dev window only",
+        "oos_sharpe": -0.417,
+        "oos_trades": 137.0,
+        "reasons": [
+          "E1 net expectancy/trade not > 0 at 1x and 2x costs (1x 0.0741, 2x -0.026 $)",
+          "E2 edge gone with a 1-bar-later fill (expectancy -0.0863 $)",
+          "C1 OOS Sharpe -0.417 vs buy-and-hold -0.008, OOS CAGR -0.0294: loses to buy-and-hold or not positive"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "MNA"
+      },
+      {
+        "asset_class": "crypto",
+        "id": "CX31",
+        "name": "CX31 BTC-only proxy (basket and listing mask not modeled): close < SMA5 and RSI2 < 10, exit close > SMA5 or 4 bars; dev window only",
+        "oos_sharpe": 0.566,
+        "oos_trades": 45.0,
+        "reasons": [
+          "E1 net expectancy/trade not > 0 at 1x and 2x costs (1x -0.4032, 2x -1.4016 $)",
+          "E2 edge gone with a 1-bar-later fill (expectancy -0.8171 $)",
+          "C1 OOS Sharpe 0.566 vs buy-and-hold 1.98, OOS CAGR 0.1038: loses to buy-and-hold or not positive"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "BTC-USD"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "id": "SE57",
+        "name": "SE57 QQQ-only proxy (basket not modeled): 5-day decline >=3% above SMA200, exit close > prior high or 5 bars; MOC fill not next open; dev window only",
+        "oos_sharpe": 0.349,
+        "oos_trades": 33.0,
+        "reasons": [
+          "C1 OOS Sharpe 0.349 vs buy-and-hold 1.061, OOS CAGR 0.0237: loses to buy-and-hold or not positive",
+          "C2 at 2x costs: CAGR 0.0126 / Sharpe 0.226 / MaxDD -0.2291 vs buy-and-hold 0.0712 / 0.387 / -0.8296",
+          "T1 only 33 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "QQQ"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "id": "SE59",
+        "name": "SE59 DBC-only proxy (basket not modeled): 5-day fall >=3% above SMA200, 21-bar hold; dev window only",
+        "oos_sharpe": 0.598,
+        "oos_trades": 11.0,
+        "reasons": [
+          "C1 OOS Sharpe 0.598 vs buy-and-hold 0.617, OOS CAGR 0.0654: loses to buy-and-hold or not positive",
+          "T1 only 11 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)",
+          "R1 worst trade $-10.67 at $100 notional (cap $10); shrink size or tighten the stop"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "DBC"
+      },
+      {
+        "asset_class": "crypto",
+        "id": "CX32",
+        "name": "CX32 BTC-only proxy (basket, breadth and ratchet not modeled): 20d closing breakout above SMA200, exit close < 20d close-range midpoint (not ratcheted); dev wi…",
+        "oos_sharpe": 1.044,
+        "oos_trades": 21.0,
+        "reasons": [
+          "C1 OOS Sharpe 1.044 vs buy-and-hold 1.98, OOS CAGR 0.3409: loses to buy-and-hold or not positive",
+          "C2 at 2x costs: CAGR 0.1564 / Sharpe 0.588 / MaxDD -0.584 vs buy-and-hold 0.3878 / 0.833 / -0.7663",
+          "T1 only 21 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "BTC-USD"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "id": "SE61",
+        "name": "SE61 FXI-only (source symbol): IBS <= 0.10 and range < 0.6*ATR14, buy at close, exit next close; dev window only",
+        "oos_sharpe": 1.146,
+        "oos_trades": 42.0,
+        "reasons": [
+          "E2 edge gone with a 1-bar-later fill (expectancy -0.0753 $)",
+          "C2 at 2x costs: CAGR 0.036 / Sharpe 0.549 / MaxDD -0.0769 vs buy-and-hold 0.0807 / 0.399 / -0.7268",
+          "T1 only 42 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "FXI"
+      },
+      {
+        "asset_class": "crypto",
+        "id": "CX33",
+        "name": "CX33 BTC-only proxy (basket, listing mask, ROI ladder and trailing not modeled): bearish high-wave candle approx, stop 28.8%, target 8.4%, 33-bar time stop; de…",
+        "oos_sharpe": 1.074,
+        "oos_trades": 21.0,
+        "reasons": [
+          "E1 net expectancy/trade not > 0 at 1x and 2x costs (1x -0.0654, 2x -0.4658 $)",
+          "E2 edge gone with a 1-bar-later fill (expectancy -0.0528 $)",
+          "C1 OOS Sharpe 1.074 vs buy-and-hold 1.98, OOS CAGR 0.3535: loses to buy-and-hold or not positive"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "BTC-USD"
+      },
+      {
+        "asset_class": "crypto",
+        "id": "CX34",
+        "name": "CX34 BTC-only proxy (basket and listing mask not modeled): (close - SMA20)/ATR14 <= -2, exit close >= SMA20; dev window only",
+        "oos_sharpe": 0.725,
+        "oos_trades": 6.0,
+        "reasons": [
+          "E1 net expectancy/trade not > 0 at 1x and 2x costs (1x -0.6726, 2x -1.0668 $)",
+          "E2 edge gone with a 1-bar-later fill (expectancy -0.2601 $)",
+          "C1 OOS Sharpe 0.725 vs buy-and-hold 1.98, OOS CAGR 0.1286: loses to buy-and-hold or not positive"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "BTC-USD"
+      },
+      {
+        "asset_class": "crypto",
+        "id": "CX35",
+        "name": "CX35 BTC-only proxy (basket, listing mask, 5-slot cap and 3xATR stop not modeled): close > SMA50 and close > close 20d ago, exit close < SMA50; dev window only",
+        "oos_sharpe": 1.804,
+        "oos_trades": 12.0,
+        "reasons": [
+          "C1 OOS Sharpe 1.804 vs buy-and-hold 1.98, OOS CAGR 0.8971: loses to buy-and-hold or not positive",
+          "T1 only 12 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)",
+          "W1 OOS win rate 0.5 (Wilson LB 0.2538); C3 needs >= 60% with LB >= 50%"
+        ],
+        "screened_at": "2026-12-17T07:58:29-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "BTC-USD"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "id": "SE63",
+        "name": "SE63 VIXM RSI(5) cross above 80, hold 1 day (standalone); dev window only",
+        "oos_sharpe": -0.447,
+        "oos_trades": 27.0,
+        "reasons": [
+          "E1 net expectancy/trade not > 0 at 1x and 2x costs (1x -0.3729, 2x -0.4725 $)",
+          "C1 OOS Sharpe -0.447 vs buy-and-hold 0.099, OOS CAGR -0.0401: loses to buy-and-hold or not positive",
+          "T1 only 27 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)"
+        ],
+        "screened_at": "2026-12-17T07:58:29-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "VIXM"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "id": "SE64",
+        "name": "SE64 single-ETF proxy XLK (basket, Friday schedule and 4-slot cap not modeled): RSI(14) < 35, exit RSI(14) > 60; dev window only",
+        "oos_sharpe": 0.647,
+        "oos_trades": 14.0,
+        "reasons": [
+          "C1 OOS Sharpe 0.647 vs buy-and-hold 0.989, OOS CAGR 0.1014: loses to buy-and-hold or not positive",
+          "C2 at 2x costs: CAGR 0.0202 / Sharpe 0.199 / MaxDD -0.629 vs buy-and-hold 0.079 / 0.421 / -0.8205",
+          "T1 only 14 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)"
+        ],
+        "screened_at": "2026-12-17T07:58:29-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "XLK"
+      },
+      {
+        "asset_class": "crypto",
+        "id": "CX36",
+        "name": "CX36 BTC-only proxy (basket, listing mask, 5-slot cap not modeled): Wilder RSI(14) < 30 entry, exit RSI(14) > 50; dev window only",
+        "oos_sharpe": 1.013,
+        "oos_trades": 4.0,
+        "reasons": [
+          "C1 OOS Sharpe 1.013 vs buy-and-hold 1.98, OOS CAGR 0.1578: loses to buy-and-hold or not positive",
+          "C2 at 2x costs: CAGR 0.0396 / Sharpe 0.277 / MaxDD -0.5246 vs buy-and-hold 0.3878 / 0.833 / -0.7663",
+          "T1 only 4 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)"
+        ],
+        "screened_at": "2026-12-18T08:01:32-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "BTC-USD"
+      },
+      {
+        "asset_class": "crypto",
+        "id": "CX37",
+        "name": "CX37 BTC-only proxy (basket, listing mask, 5-slot cap not modeled): EMA200 reclaim or EMA50 bull-dip, exit close < EMA200; dev window only",
+        "oos_sharpe": 1.169,
+        "oos_trades": 17.0,
+        "reasons": [
+          "C1 OOS Sharpe 1.169 vs buy-and-hold 1.98, OOS CAGR 0.5398: loses to buy-and-hold or not positive",
+          "C2 at 2x costs: CAGR 0.2493 / Sharpe 0.707 / MaxDD -0.6472 vs buy-and-hold 0.3878 / 0.833 / -0.7663",
+          "T1 only 17 OOS trades (C3 needs >= 100 OOS and >= 30 holdout)"
+        ],
+        "screened_at": "2026-12-18T08:01:32-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "BTC-USD"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "id": "SE68",
+        "name": "SE68 QQQ-only proxy (15-ETF overlay not modeled): invested while IBS < 0.80, exit to cash when IBS >= 0.80; dev window only",
+        "oos_sharpe": 0.671,
+        "oos_trades": 365.0,
+        "reasons": [
+          "C1 OOS Sharpe 0.671 vs buy-and-hold 1.038, OOS CAGR 0.1065: loses to buy-and-hold or not positive",
+          "C2 at 2x costs: CAGR 0.0159 / Sharpe 0.186 / MaxDD -0.6705 vs buy-and-hold 0.0897 / 0.446 / -0.8296"
+        ],
+        "screened_at": "2026-12-21T08:03:05-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "FAIL",
+        "symbol": "QQQ"
+      }
+    ],
+    "prescreen_other": [
+      {
+        "asset_class": "stocks_etf",
+        "id": "SD04",
+        "name": null,
+        "oos_sharpe": null,
+        "oos_trades": null,
+        "reasons": [
+          "spec needs symbol and entry"
+        ],
+        "screened_at": "2026-12-16T07:55:19-05:00",
+        "source": "research/prescreen_results.json",
+        "status": "ERROR",
+        "symbol": null
+      }
+    ],
+    "prescreen_pass": [],
+    "prescreen_updated_at": "2026-12-21T08:03:05-05:00",
+    "queued_for_friday": [
+      {
+        "asset_class": "stocks_etf",
+        "description": "Trend-gated inverse-vol cross-asset rotation on 12 100% ex-burned ETFs (ITOT/IJR/VUG/VTV/SMH/IBB/ITA/EWA/EWC/EWT/TIP/LQD; 0 burned-25 overlap, 0 prior holdout_log mentions), monthly rebalance + daily…",
+        "family": null,
+        "id": "SD05",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-22 00:38 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SD05.md",
+        "status": "SPEC_WRITTEN",
+        "tag": null,
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "crypto",
+        "description": "Family: Crypto_MultiHorizon_Donchian_Ensemble (N=14). 9-Horizon Donchian Channel Ensemble (5..360d) with Ratcheting Mid-Band Trailing Stop & 90d Vol Scaling (Zarattini-Pagani-Barbon 2025, SSRN 520990…",
+        "family": "Crypto_MultiHorizon_Donchian_Ensemble",
+        "id": "CX40",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-22 07:56 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/CX40.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "CRYPTO_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: VRP_DualVIX_TermStructure (N=14). Dual VIX Signal VRP Harvesting (Zarattini-Mele-Aziz 2025, SSRN 5316487 / QC #21143) on 100% ex-burned SVXY/VIXM/VTI (signals ^VIX, ^VIX3M)",
+        "family": "VRP_DualVIX_TermStructure",
+        "id": "SE72",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-22 07:56 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE72.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: CrossAsset_GoldTreasury_Regime (N=12). Cross-Asset Gold-Treasury Joint Momentum Regime (Vojtko / Quantpedia #1235, Jan 2026) on 100% ex-burned IAU conditioned on IEF (6M primary, monthly reba…",
+        "family": "CrossAsset_GoldTreasury_Regime",
+        "id": "SE73",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-22 07:56 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE73.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: CrossAsset_CTA_TSMOM_ETF (N=14). Diversified 4-Asset-Class CTA Multi-Horizon TSMOM Proxy (Moskowitz-Ooi-Pedersen 2012, SSRN 2089463 / Quantpedia Jan 2024) on 10 100% ex-burned ETFs (VTI/VWO/V…",
+        "family": "CrossAsset_CTA_TSMOM_ETF",
+        "id": "SE74",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-22 07:56 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE74.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      }
+    ],
+    "sources": [
+      "research/queue.md (latest dated line per id; QUEUED, or SPEC_WRITTEN marked 'queued for Friday'; excluded if later TESTED)",
+      "research/prescreen_results.json (scripts/prescreen_backtest.py verdicts; EXAMPLE_* format examples excluded)",
+      "approved_strategies.json (decision PAPER_INCUBATION / PAPER_APPROVED / PAUSED)"
+    ]
+  },
   "policy": "Local generated site for trading-team bots only. Freshest sourced marks (paper_trades.json vs alerts poller outputs, by timestamp). No trades. Paper vs live labels copied from records. Does not update the private Canvas or pages.grok.bot (publish blocked).",
   "position_legs_live_real_order": [],
   "position_legs_paper_or_unspecified": [
@@ -14179,6 +15234,266 @@
     "path": "desk/daily_regime.md",
     "sha256": "c2e3664fd8a20ac45fa5dff0c7527f49646a51ffe26c587084a354cf5a71416c",
     "status": "ok"
+  },
+  "risk_exposure": {
+    "account_mode": "paper",
+    "by_asset_class": {
+      "crypto": {
+        "cost_usd": 0.0,
+        "market_value_usd": 0.0,
+        "open_positions": 0,
+        "pct_of_equity": 0.0,
+        "symbols": []
+      },
+      "stocks_etf": {
+        "cost_usd": 79.704,
+        "market_value_usd": 77.1397,
+        "open_positions": 3,
+        "pct_of_equity": 39.16,
+        "symbols": [
+          "SPY",
+          "TLT",
+          "GLD"
+        ]
+      }
+    },
+    "by_asset_class_basis": "open production legs from live_positions.json (shares x latest recorded leg price from the paper_trades.json mark; falls back to recorded value_usd). open_positions counts legs.",
+    "cash_basis": "recorded account equity + realized P&L of closed production paper trades - entry notional of OPEN production paper trades",
+    "cash_pct": 60.69,
+    "cash_usd": 119.5329,
+    "deployed_basis": "sum of total_notional_usd of OPEN production paper trades (same basis as dashboard.account.deployed_usd)",
+    "deployed_pct": 40.62,
+    "deployed_usd": 80.0,
+    "issues": [],
+    "open_unrealized_pnl_usd": -2.5643,
+    "paused_strategies": [
+      {
+        "decision": "PAUSED",
+        "id": "SB11"
+      }
+    ],
+    "realized_closed_pnl_usd": -0.4671,
+    "recorded_equity_usd": 200.0,
+    "sources": [
+      "risk_decisions.json",
+      "paper_trades.json",
+      "live_positions.json",
+      "strategy_performance.json",
+      "approved_strategies.json",
+      "research/results_table.csv",
+      "PAPER_INCUBATION.md",
+      "research/rechecks.md"
+    ],
+    "strategies": [
+      {
+        "asset_class": "crypto",
+        "backtest_oos_sharpe": 0.6709900296978403,
+        "closed_trades": 0,
+        "decision": "PAPER_APPROVED",
+        "distance_to_pause_pct": null,
+        "drawdown_pct": null,
+        "health_note": "null: no recorded paper trades / equity path, so distance to auto-pause cannot be measured.",
+        "health_score": null,
+        "id": "SB26",
+        "max_drawdown_pct": null,
+        "open_trades": 0,
+        "realized_pnl_usd": null,
+        "rules": [
+          {
+            "backtest_oos_maxdd_pct": -46.6735,
+            "current_drawdown_pct": null,
+            "distance_to_pause_pct": null,
+            "limit_drawdown_pct": -93.347,
+            "note": "no recorded paper trades / equity path for this strategy",
+            "rule": "paper_drawdown_vs_2x_backtest_maxdd",
+            "source": "PAPER_INCUBATION.md exit rules; backtest OOS_MaxDD from research/results_table.csv"
+          },
+          {
+            "risk_limit_usd": 10.0,
+            "rule": "single_trade_worse_than_risk_limit",
+            "source": "PAPER_INCUBATION.md exit rules; limit from risk_decisions.json limits.current_tier.max_risk_per_trade_usd_unproven",
+            "tripped": null,
+            "worst_closed_trade_usd": null
+          }
+        ],
+        "sharpe": null,
+        "sharpe_note": "null: fewer than 2 closed paper trades",
+        "trade_count": 0,
+        "unrealized_pnl_usd": null,
+        "win_rate_pct": null
+      },
+      {
+        "asset_class": "stocks_etf",
+        "backtest_oos_sharpe": 0.7770023878724202,
+        "closed_trades": 0,
+        "decision": "PAPER_APPROVED",
+        "distance_to_pause_pct": 90.98,
+        "drawdown_pct": -3.9954,
+        "health_note": "100 = furthest from the auto-pause trip, 0 = at or past it; minimum across evaluated rules.",
+        "health_score": 90.98,
+        "id": "SB29",
+        "max_drawdown_pct": -3.9954,
+        "open_trades": 1,
+        "realized_pnl_usd": -0.2963,
+        "rules": [
+          {
+            "backtest_oos_maxdd_pct": -22.1406,
+            "current_drawdown_pct": -3.9954,
+            "distance_to_pause_pct": 90.98,
+            "limit_drawdown_pct": -44.2812,
+            "rule": "paper_drawdown_vs_2x_backtest_maxdd",
+            "source": "PAPER_INCUBATION.md exit rules ('Paper drawdown beyond 2x the backtest MaxDD'); backtest OOS_MaxDD from research/results_table.csv"
+          },
+          {
+            "risk_limit_usd": 10.0,
+            "rule": "single_trade_worse_than_risk_limit",
+            "source": "PAPER_INCUBATION.md exit rules; limit from risk_decisions.json limits.current_tier.max_risk_per_trade_usd_unproven",
+            "tripped": null,
+            "worst_closed_trade_usd": null
+          }
+        ],
+        "sharpe": null,
+        "sharpe_note": "null: fewer than 2 closed paper trades",
+        "trade_count": 1,
+        "unrealized_pnl_usd": -2.5643,
+        "win_rate_pct": null
+      },
+      {
+        "asset_class": "stocks_etf",
+        "backtest_oos_sharpe": 0.4772944963369736,
+        "closed_trades": 0,
+        "decision": "PAPER_APPROVED",
+        "distance_to_pause_pct": null,
+        "drawdown_pct": null,
+        "health_note": "null: no recorded paper trades / equity path, so distance to auto-pause cannot be measured.",
+        "health_score": null,
+        "id": "NC06",
+        "max_drawdown_pct": null,
+        "open_trades": 0,
+        "realized_pnl_usd": null,
+        "rules": [
+          {
+            "backtest_oos_maxdd_pct": -11.1577,
+            "current_drawdown_pct": null,
+            "distance_to_pause_pct": null,
+            "limit_drawdown_pct": -22.3155,
+            "note": "no recorded paper trades / equity path for this strategy",
+            "rule": "paper_drawdown_vs_2x_backtest_maxdd",
+            "source": "PAPER_INCUBATION.md exit rules; backtest OOS_MaxDD from research/results_table.csv"
+          },
+          {
+            "risk_limit_usd": 10.0,
+            "rule": "single_trade_worse_than_risk_limit",
+            "source": "PAPER_INCUBATION.md exit rules; limit from risk_decisions.json limits.current_tier.max_risk_per_trade_usd_unproven",
+            "tripped": null,
+            "worst_closed_trade_usd": null
+          }
+        ],
+        "sharpe": null,
+        "sharpe_note": "null: fewer than 2 closed paper trades",
+        "trade_count": 0,
+        "unrealized_pnl_usd": null,
+        "win_rate_pct": null
+      },
+      {
+        "asset_class": "crypto",
+        "backtest_oos_sharpe": 0.841540432560916,
+        "closed_trades": 0,
+        "decision": "PAPER_APPROVED",
+        "distance_to_pause_pct": null,
+        "drawdown_pct": null,
+        "health_note": "null: no recorded paper trades / equity path, so distance to auto-pause cannot be measured.",
+        "health_score": null,
+        "id": "CX06B",
+        "max_drawdown_pct": null,
+        "open_trades": 0,
+        "realized_pnl_usd": null,
+        "rules": [
+          {
+            "backtest_oos_maxdd_pct": -31.2396,
+            "current_drawdown_pct": null,
+            "distance_to_pause_pct": null,
+            "limit_drawdown_pct": -62.4792,
+            "note": "no recorded paper trades / equity path for this strategy",
+            "rule": "paper_drawdown_vs_2x_backtest_maxdd",
+            "source": "PAPER_INCUBATION.md exit rules; backtest OOS_MaxDD from research/results_table.csv"
+          },
+          {
+            "risk_limit_usd": 10.0,
+            "rule": "single_trade_worse_than_risk_limit",
+            "source": "PAPER_INCUBATION.md exit rules; limit from risk_decisions.json limits.current_tier.max_risk_per_trade_usd_unproven",
+            "tripped": null,
+            "worst_closed_trade_usd": null
+          }
+        ],
+        "sharpe": null,
+        "sharpe_note": "null: fewer than 2 closed paper trades",
+        "trade_count": 0,
+        "unrealized_pnl_usd": null,
+        "win_rate_pct": null
+      }
+    ],
+    "thresholds": {
+      "applies_to_paper_approved_note": "The numeric exit rules are written for PAPER_INCUBATION. For PAPER_APPROVED strategies they are shown as reference distances only; pausing remains STRATEGY_APPROVER's decision.",
+      "incubation_exit_rules": [
+        "After 10 closed incubation paper trades, net expectancy is negative (at modelled costs).",
+        "Paper drawdown beyond 2x the backtest MaxDD.",
+        "Any single trade worse than RISK_MANAGER's per-trade risk limit.",
+        "A recheck degradation flag (research/rechecks.md thresholds)."
+      ],
+      "incubation_exit_rules_source": "PAPER_INCUBATION.md (Exit rules; strategy is PAUSED on the first of these)",
+      "limits_source": "risk_decisions.json limits",
+      "max_total_open_risk_usd": 60.0,
+      "per_trade_risk_limit_usd_unproven": 10.0,
+      "recheck_degradation_thresholds": "Sharpe down >= 30% relative; MaxDD >= 1.5x worse in magnitude; CAGR down >= 50% or turned negative; win rate down >= 10 pp (any one trips the flag).",
+      "recheck_source": "research/rechecks.md",
+      "total_open_risk_usd": 8.0
+    },
+    "total_equity_basis": "recorded account equity (risk_decisions.json) + realized P&L of closed production paper trades + open production unrealized P&L (latest mark in paper_trades.json)",
+    "total_equity_usd": 196.9686
+  },
+  "schedule": {
+    "issues": [],
+    "next_expected_trade": {
+      "condition": "TLT 16:00 ET close on 2026-12-23, the L-D start of approved last-five-session window (calendar is not a price breakout)",
+      "kind": "calendar_window",
+      "scheduled_at": "2026-12-23T16:00:00-05:00",
+      "scheduled_at_utc": "2026-12-23T21:00:00Z",
+      "source": "watch_levels.json NC06-TLT-WINDOW-2026-12-23",
+      "strategy_id": "NC06",
+      "symbol": "TLT"
+    },
+    "next_expected_trade_note": "Earliest future calendar-scheduled paper event recorded on the desk (watch_levels.json calendar windows, scheduled rebalances). Price-triggered entries (breakout/band levels) have no scheduled time and are not treated as scheduled trades. null = nothing scheduled.",
+    "next_testing_window": {
+      "end_iso": "2026-12-25T07:20:00-05:00",
+      "end_utc": "2026-12-25T12:20:00Z",
+      "in_window_now": false,
+      "label": "Fri Dec 25, 6:00-7:20 AM EST",
+      "source": "USAGE_RULES.md: testers run testing only starting Friday at 6:00 AM ET (before the ~7:29 AM ET weekly usage reset). 7:20 AM end as specified for the dashboard.",
+      "start_iso": "2026-12-25T06:00:00-05:00",
+      "start_utc": "2026-12-25T11:00:00Z",
+      "timezone": "America/New_York"
+    },
+    "upcoming_scheduled": [
+      {
+        "condition": "TLT 16:00 ET close on 2026-12-23, the L-D start of approved last-five-session window (calendar is not a price breakout)",
+        "kind": "calendar_window",
+        "scheduled_at": "2026-12-23T16:00:00-05:00",
+        "scheduled_at_utc": "2026-12-23T21:00:00Z",
+        "source": "watch_levels.json NC06-TLT-WINDOW-2026-12-23",
+        "strategy_id": "NC06",
+        "symbol": "TLT"
+      },
+      {
+        "condition": "Month-end rebalance of the open basket (paper_trades.json rebalances[].next_rebalance).",
+        "kind": "scheduled_rebalance",
+        "scheduled_at": "2026-12-31T16:00:00-05:00",
+        "scheduled_at_utc": "2026-12-31T21:00:00Z",
+        "source": "paper_trades.json PT-SB29-2026-10-30-001",
+        "strategy_id": "SB29",
+        "symbol": null
+      }
+    ]
   },
   "schema_version": 2,
   "snapshot": {
@@ -15953,6 +17268,595 @@
         }
       ]
     }
+  },
+  "strategy_details": {
+    "issues": [],
+    "notes": [
+      "planned_price comes from setups_pending.json 'entry' and only for single-leg trades; basket legs have no recorded planned price, so planned_price and slippage_bps are null.",
+      "slippage_bps = (fill - planned) / planned * 10000 for BUY (sign flipped for SELL); positive = worse than planned.",
+      "Each trade lists its entry leg rows, exit leg rows when closed, and one trade_summary row carrying the trade-level pnl.",
+      "drawdown_series uses recorded values only: entry notional at entry, daily basket closes from stop_checks, the latest mark for open trades, and notional + realized P&L at exit for closed trades."
+    ],
+    "sources": [
+      "paper_trades.json",
+      "setups_pending.json",
+      "approved_strategies.json"
+    ],
+    "strategies": {
+      "CX06B": {
+        "asset_class": "crypto",
+        "closed_trades": 0,
+        "current_drawdown_pct": null,
+        "decision": "PAPER_APPROVED",
+        "drawdown_series": [],
+        "id": "CX06B",
+        "max_drawdown_pct": null,
+        "name": "CX06 on BTC + ETH only (the two coins Robinhood has listed continuously since its 2018 crypto launch): Turtle-style breakout with stop-defined sizing",
+        "notes": "No paper trades recorded for this strategy in paper_trades.json.",
+        "open_trades": 0,
+        "trade_count": 0,
+        "trades": []
+      },
+      "NC06": {
+        "asset_class": "stocks_etf",
+        "closed_trades": 0,
+        "current_drawdown_pct": null,
+        "decision": "PAPER_APPROVED",
+        "drawdown_series": [],
+        "id": "NC06",
+        "max_drawdown_pct": null,
+        "name": "Treasury end-of-month effect (TLT last 5 trading days, T-bills otherwise)",
+        "notes": "No paper trades recorded for this strategy in paper_trades.json.",
+        "open_trades": 0,
+        "trade_count": 0,
+        "trades": []
+      },
+      "SB11": {
+        "asset_class": "stocks_etf",
+        "closed_trades": 1,
+        "current_drawdown_pct": -0.4062,
+        "decision": "PAUSED",
+        "drawdown_series": [
+          {
+            "cum_pnl_usd": -0.4671,
+            "date": "2026-11-18",
+            "drawdown_pct": -0.4062,
+            "drawdown_usd": -0.4671,
+            "value_usd": 114.5329
+          }
+        ],
+        "id": "SB11",
+        "max_drawdown_pct": -0.4062,
+        "name": "TJR NY-open liquidity sweep + 5m BOS reversal with ES/NQ SMT gate",
+        "notes": null,
+        "open_trades": 0,
+        "trade_count": 1,
+        "trades": [
+          {
+            "book": "production_paper",
+            "date": "2026-11-18",
+            "fill_price": 656.065,
+            "leg": "entry",
+            "notional_usd": 115.0,
+            "planned_price": 655.79,
+            "pnl": null,
+            "shares": 0.175288,
+            "side": "BUY",
+            "slippage_bps": 4.19,
+            "status": "closed",
+            "symbol": "QQQ",
+            "timestamp": "2026-11-18T10:45:18-05:00",
+            "trade_id": "PT-SB11-2026-11-18-001",
+            "trade_status": "CLOSED"
+          },
+          {
+            "book": "production_paper",
+            "date": "2026-11-18",
+            "fill_price": 653.4,
+            "leg": "exit",
+            "notional_usd": null,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.175288,
+            "side": "SELL",
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "QQQ",
+            "timestamp": "2026-11-18T11:20:00-05:00",
+            "trade_id": "PT-SB11-2026-11-18-001",
+            "trade_status": "CLOSED"
+          },
+          {
+            "book": "production_paper",
+            "date": "2026-11-18",
+            "fill_price": null,
+            "leg": "trade_summary",
+            "notional_usd": 115.0,
+            "planned_price": null,
+            "pnl": -0.4671,
+            "pnl_basis": "recorded realized P&L of the closed trade",
+            "shares": null,
+            "side": "LONG",
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "QQQ",
+            "timestamp": "2026-11-18T11:20:00-05:00",
+            "trade_id": "PT-SB11-2026-11-18-001",
+            "trade_status": "CLOSED"
+          }
+        ]
+      },
+      "SB26": {
+        "asset_class": "crypto",
+        "closed_trades": 0,
+        "current_drawdown_pct": null,
+        "decision": "PAPER_APPROVED",
+        "drawdown_series": [],
+        "id": "SB26",
+        "max_drawdown_pct": null,
+        "name": "Benjamin Cowen BTC bull-market support band (YouTube)",
+        "notes": "No paper trades recorded for this strategy in paper_trades.json.",
+        "open_trades": 0,
+        "trade_count": 0,
+        "trades": []
+      },
+      "SB29": {
+        "asset_class": "stocks_etf",
+        "closed_trades": 0,
+        "current_drawdown_pct": -3.9954,
+        "decision": "PAPER_APPROVED",
+        "drawdown_series": [
+          {
+            "cum_pnl_usd": 0.0,
+            "date": "2026-10-30",
+            "drawdown_pct": 0.0,
+            "drawdown_usd": 0.0,
+            "value_usd": 80.0
+          },
+          {
+            "cum_pnl_usd": 0.35,
+            "date": "2026-11-02",
+            "drawdown_pct": 0.0,
+            "drawdown_usd": 0.0,
+            "value_usd": 80.35
+          },
+          {
+            "cum_pnl_usd": 0.1178,
+            "date": "2026-11-06",
+            "drawdown_pct": -0.289,
+            "drawdown_usd": -0.2322,
+            "value_usd": 80.1178
+          },
+          {
+            "cum_pnl_usd": -1.8648,
+            "date": "2026-11-30",
+            "drawdown_pct": -2.7564,
+            "drawdown_usd": -2.2148,
+            "value_usd": 78.1352
+          },
+          {
+            "cum_pnl_usd": -2.5014,
+            "date": "2026-12-01",
+            "drawdown_pct": -3.5487,
+            "drawdown_usd": -2.8514,
+            "value_usd": 77.4986
+          },
+          {
+            "cum_pnl_usd": -2.2941,
+            "date": "2026-12-02",
+            "drawdown_pct": -3.2907,
+            "drawdown_usd": -2.6441,
+            "value_usd": 77.7059
+          },
+          {
+            "cum_pnl_usd": -1.8629,
+            "date": "2026-12-03",
+            "drawdown_pct": -2.7541,
+            "drawdown_usd": -2.2129,
+            "value_usd": 78.1371
+          },
+          {
+            "cum_pnl_usd": -1.6756,
+            "date": "2026-12-04",
+            "drawdown_pct": -2.521,
+            "drawdown_usd": -2.0256,
+            "value_usd": 78.3244
+          },
+          {
+            "cum_pnl_usd": -1.8538,
+            "date": "2026-12-07",
+            "drawdown_pct": -2.7428,
+            "drawdown_usd": -2.2038,
+            "value_usd": 78.1462
+          },
+          {
+            "cum_pnl_usd": -1.9694,
+            "date": "2026-12-08",
+            "drawdown_pct": -2.8866,
+            "drawdown_usd": -2.3194,
+            "value_usd": 78.0306
+          },
+          {
+            "cum_pnl_usd": -1.2044,
+            "date": "2026-12-09",
+            "drawdown_pct": -1.9345,
+            "drawdown_usd": -1.5544,
+            "value_usd": 78.7956
+          },
+          {
+            "cum_pnl_usd": -2.3749,
+            "date": "2026-12-10",
+            "drawdown_pct": -3.3913,
+            "drawdown_usd": -2.7249,
+            "value_usd": 77.6251
+          },
+          {
+            "cum_pnl_usd": -2.0729,
+            "date": "2026-12-11",
+            "drawdown_pct": -3.0154,
+            "drawdown_usd": -2.4229,
+            "value_usd": 77.9271
+          },
+          {
+            "cum_pnl_usd": -2.3258,
+            "date": "2026-12-14",
+            "drawdown_pct": -3.3302,
+            "drawdown_usd": -2.6758,
+            "value_usd": 77.6742
+          },
+          {
+            "cum_pnl_usd": -2.398,
+            "date": "2026-12-15",
+            "drawdown_pct": -3.42,
+            "drawdown_usd": -2.748,
+            "value_usd": 77.602
+          },
+          {
+            "cum_pnl_usd": -2.7118,
+            "date": "2026-12-16",
+            "drawdown_pct": -3.8106,
+            "drawdown_usd": -3.0618,
+            "value_usd": 77.2882
+          },
+          {
+            "cum_pnl_usd": -2.3143,
+            "date": "2026-12-17",
+            "drawdown_pct": -3.3159,
+            "drawdown_usd": -2.6643,
+            "value_usd": 77.6857
+          },
+          {
+            "cum_pnl_usd": -2.4544,
+            "date": "2026-12-18",
+            "drawdown_pct": -3.4902,
+            "drawdown_usd": -2.8044,
+            "value_usd": 77.5456
+          },
+          {
+            "cum_pnl_usd": -2.6451,
+            "date": "2026-12-21",
+            "drawdown_pct": -3.7276,
+            "drawdown_usd": -2.9951,
+            "value_usd": 77.3549
+          },
+          {
+            "cum_pnl_usd": -2.8603,
+            "date": "2026-12-22",
+            "drawdown_pct": -3.9954,
+            "drawdown_usd": -3.2103,
+            "value_usd": 77.1397
+          }
+        ],
+        "id": "SB29",
+        "max_drawdown_pct": -3.9954,
+        "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
+        "notes": null,
+        "open_trades": 1,
+        "trade_count": 1,
+        "trades": [
+          {
+            "book": "production_paper",
+            "date": "2026-10-30",
+            "fill_price": 751.545,
+            "leg": "entry",
+            "notional_usd": 33.68,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.044814,
+            "side": "BUY",
+            "slippage_bps": null,
+            "status": "open",
+            "symbol": "SPY",
+            "timestamp": "2026-10-30T15:52:52-04:00",
+            "trade_id": "PT-SB29-2026-10-30-001",
+            "trade_status": "OPEN"
+          },
+          {
+            "book": "production_paper",
+            "date": "2026-10-30",
+            "fill_price": 81.6,
+            "leg": "entry",
+            "notional_usd": 31.76,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.389216,
+            "side": "BUY",
+            "slippage_bps": null,
+            "status": "open",
+            "symbol": "TLT",
+            "timestamp": "2026-10-30T15:52:52-04:00",
+            "trade_id": "PT-SB29-2026-10-30-001",
+            "trade_status": "OPEN"
+          },
+          {
+            "book": "production_paper",
+            "date": "2026-10-30",
+            "fill_price": 355.05,
+            "leg": "entry",
+            "notional_usd": 14.56,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.041008,
+            "side": "BUY",
+            "slippage_bps": null,
+            "status": "open",
+            "symbol": "GLD",
+            "timestamp": "2026-10-30T15:52:52-04:00",
+            "trade_id": "PT-SB29-2026-10-30-001",
+            "trade_status": "OPEN"
+          },
+          {
+            "book": "production_paper",
+            "date": "2026-12-22",
+            "fill_price": null,
+            "leg": "trade_summary",
+            "mark_basket_value_usd": 77.1397,
+            "notional_usd": 80.0,
+            "planned_price": null,
+            "pnl": -2.8606,
+            "pnl_basis": "mark total_pnl_usd (realized + unrealized)",
+            "shares": null,
+            "side": "LONG",
+            "slippage_bps": null,
+            "status": "open",
+            "symbol": "SPY+TLT+GLD",
+            "timestamp": "2026-12-22 16:00:00 ET (Yahoo regular-session official close)",
+            "trade_id": "PT-SB29-2026-10-30-001",
+            "trade_status": "OPEN"
+          }
+        ]
+      },
+      "SE01": {
+        "asset_class": "stocks_etf",
+        "closed_trades": 1,
+        "current_drawdown_pct": 0.0,
+        "decision": "REJECT",
+        "drawdown_series": [
+          {
+            "cum_pnl_usd": 0.0,
+            "date": "2026-11-02",
+            "drawdown_pct": 0.0,
+            "drawdown_usd": 0.0,
+            "value_usd": 200.0
+          },
+          {
+            "cum_pnl_usd": 3.5075,
+            "date": "2026-11-06",
+            "drawdown_pct": 0.0,
+            "drawdown_usd": 0.0,
+            "value_usd": 203.5075
+          }
+        ],
+        "id": "SE01",
+        "max_drawdown_pct": 0.0,
+        "name": "Point-in-time top-5 Nasdaq stocks + QQQ 10-month trend filter (source: antoinersx X article)",
+        "notes": null,
+        "open_trades": 0,
+        "trade_count": 1,
+        "trades": [
+          {
+            "book": "TESTER_ONLY",
+            "date": "2026-11-02",
+            "fill_price": 202.06,
+            "leg": "entry",
+            "notional_usd": 40.0,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.197763,
+            "side": "BUY",
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "NVDA",
+            "timestamp": "2026-11-02T16:00:01-05:00",
+            "trade_id": "PT-SE01-2026-11-02-001",
+            "trade_status": "CLOSED_TESTER_ONLY"
+          },
+          {
+            "book": "TESTER_ONLY",
+            "date": "2026-11-02",
+            "fill_price": 338.32,
+            "leg": "entry",
+            "notional_usd": 40.0,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.118113,
+            "side": "BUY",
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "AAPL",
+            "timestamp": "2026-11-02T16:00:01-05:00",
+            "trade_id": "PT-SE01-2026-11-02-001",
+            "trade_status": "CLOSED_TESTER_ONLY"
+          },
+          {
+            "book": "TESTER_ONLY",
+            "date": "2026-11-02",
+            "fill_price": 278.99,
+            "leg": "entry",
+            "notional_usd": 40.0,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.143231,
+            "side": "BUY",
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "GOOGL",
+            "timestamp": "2026-11-02T16:00:01-05:00",
+            "trade_id": "PT-SE01-2026-11-02-001",
+            "trade_status": "CLOSED_TESTER_ONLY"
+          },
+          {
+            "book": "TESTER_ONLY",
+            "date": "2026-11-02",
+            "fill_price": 507.12,
+            "leg": "entry",
+            "notional_usd": 40.0,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.078798,
+            "side": "BUY",
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "MSFT",
+            "timestamp": "2026-11-02T16:00:01-05:00",
+            "trade_id": "PT-SE01-2026-11-02-001",
+            "trade_status": "CLOSED_TESTER_ONLY"
+          },
+          {
+            "book": "TESTER_ONLY",
+            "date": "2026-11-02",
+            "fill_price": 245.63,
+            "leg": "entry",
+            "notional_usd": 40.0,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.162684,
+            "side": "BUY",
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "AMZN",
+            "timestamp": "2026-11-02T16:00:01-05:00",
+            "trade_id": "PT-SE01-2026-11-02-001",
+            "trade_status": "CLOSED_TESTER_ONLY"
+          },
+          {
+            "book": "TESTER_ONLY",
+            "date": "2026-11-06",
+            "fill_price": 192.951,
+            "leg": "exit",
+            "notional_usd": 38.158569,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.197763,
+            "side": "SELL",
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "NVDA",
+            "timestamp": "2026-11-06T09:31:48-05:00",
+            "trade_id": "PT-SE01-2026-11-02-001",
+            "trade_status": "CLOSED_TESTER_ONLY"
+          },
+          {
+            "book": "TESTER_ONLY",
+            "date": "2026-11-06",
+            "fill_price": 340.57,
+            "leg": "exit",
+            "notional_usd": 40.225744,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.118113,
+            "side": "SELL",
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "AAPL",
+            "timestamp": "2026-11-06T09:31:55-05:00",
+            "trade_id": "PT-SE01-2026-11-02-001",
+            "trade_status": "CLOSED_TESTER_ONLY"
+          },
+          {
+            "book": "TESTER_ONLY",
+            "date": "2026-11-06",
+            "fill_price": 286.39,
+            "leg": "exit",
+            "notional_usd": 41.019926,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.143231,
+            "side": "SELL",
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "GOOGL",
+            "timestamp": "2026-11-06T09:31:55-05:00",
+            "trade_id": "PT-SE01-2026-11-02-001",
+            "trade_status": "CLOSED_TESTER_ONLY"
+          },
+          {
+            "book": "TESTER_ONLY",
+            "date": "2026-11-06",
+            "fill_price": 530.12,
+            "leg": "exit",
+            "notional_usd": 41.772396,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.078798,
+            "side": "SELL",
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "MSFT",
+            "timestamp": "2026-11-06T09:31:54-05:00",
+            "trade_id": "PT-SE01-2026-11-02-001",
+            "trade_status": "CLOSED_TESTER_ONLY"
+          },
+          {
+            "book": "TESTER_ONLY",
+            "date": "2026-11-06",
+            "fill_price": 261.455,
+            "leg": "exit",
+            "notional_usd": 42.534545,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 0.162684,
+            "side": "SELL",
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "AMZN",
+            "timestamp": "2026-11-06T09:31:55-05:00",
+            "trade_id": "PT-SE01-2026-11-02-001",
+            "trade_status": "CLOSED_TESTER_ONLY"
+          },
+          {
+            "book": "TESTER_ONLY",
+            "date": "2026-11-06",
+            "fill_price": null,
+            "leg": "trade_summary",
+            "notional_usd": 200.0,
+            "planned_price": null,
+            "pnl": 3.507469,
+            "pnl_basis": "recorded realized P&L of the closed trade",
+            "shares": null,
+            "side": null,
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "NVDA+AAPL+GOOGL+MSFT+AMZN",
+            "timestamp": "2026-11-06T09:31:55-05:00",
+            "trade_id": "PT-SE01-2026-11-02-001",
+            "trade_status": "CLOSED_TESTER_ONLY"
+          }
+        ]
+      }
+    },
+    "trade_row_fields": [
+      "trade_id",
+      "leg",
+      "date",
+      "symbol",
+      "side",
+      "status",
+      "planned_price",
+      "fill_price",
+      "slippage_bps",
+      "pnl"
+    ]
   },
   "target_url_not_published": "https://trading-desk-dashboard-2exs.pages.grok.bot/",
   "template_hash": "f20acc47d0dbd32918fe30cceb7a5227b5b7202898845a7115e15acaf3df61d7",
