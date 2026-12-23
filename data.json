@@ -228,7 +228,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-23T17:23:11.168925-05:00",
+        "fetched_at": "2026-12-23T18:31:06.136809-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -380,10 +380,10 @@
           },
           {
             "bar_date": "2026-12-23",
-            "close": 47066.921875,
+            "close": 47020.949219,
             "date": "2026-12-23",
-            "index": 60.9689,
-            "return_pct": -39.0311
+            "index": 60.9094,
+            "return_pct": -39.0906
           }
         ],
         "status": "ok",
@@ -394,7 +394,7 @@
         "base_close": 753.264099,
         "carried_forward_points": 1,
         "error": null,
-        "fetched_at": "2026-12-23T16:32:24.256640-05:00",
+        "fetched_at": "2026-12-23T18:31:06.136809-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -568,8 +568,8 @@
     "sha256": "dbf86a6c93c1c7e280ac34cc9996939ff28d4d246f427690e82d319de3ab276e",
     "status": "ok"
   },
-  "built_at": "2026-12-23T17:23:11.168925-05:00",
-  "content_hash": "c71827c293f5d0432450fb1ec4133b664ff75205a6a4982003c4cfcc6ab27e79",
+  "built_at": "2026-12-23T18:31:06.136809-05:00",
+  "content_hash": "e89b553bdc4d6419a0532405c597ec2c020edbf0aa02cdd65e9fb35b8d789984",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7195,9 +7195,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-23T17:23:11.168925-05:00",
+    "built_at_et": "2026-12-23T18:31:06.136809-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-23T22:23:11Z",
+    "generated_at": "2026-12-23T23:31:06Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
