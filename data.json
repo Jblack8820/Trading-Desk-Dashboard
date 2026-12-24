@@ -228,7 +228,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 1,
         "error": null,
-        "fetched_at": "2026-12-23T21:31:30.515850-05:00",
+        "fetched_at": "2026-12-23T22:33:37.271166-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -396,7 +396,7 @@
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-23T21:31:30.515850-05:00",
+        "fetched_at": "2026-12-23T22:33:37.271166-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -548,7 +548,7 @@
           },
           {
             "bar_date": "2026-12-23",
-            "close": 734.44,
+            "close": 734.440002,
             "date": "2026-12-23",
             "index": 97.501,
             "return_pct": -2.499
@@ -556,9 +556,7 @@
         ],
         "status": "ok",
         "symbol": "SPY",
-        "validation_issues": [
-          "SPY: 2026-12-23 close was null in daily bars; used meta.regularMarketPrice for that session"
-        ]
+        "validation_issues": []
       }
     },
     "source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com), daily bars, adjusted close when present; cached under routinize/cache/dashboard_benchmarks with a 45-minute TTL",
@@ -570,8 +568,8 @@
     "sha256": "dbf86a6c93c1c7e280ac34cc9996939ff28d4d246f427690e82d319de3ab276e",
     "status": "ok"
   },
-  "built_at": "2026-12-23T21:31:30.515850-05:00",
-  "content_hash": "8682dc4ef57a4d7e41bfda0a83797193ad220603d5bdc00c1a740ee57bc31bda",
+  "built_at": "2026-12-23T22:33:37.271166-05:00",
+  "content_hash": "58eb50e5631caa9458092e29117dc7663eac9d48460dfb6c3e3671f1ee124034",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7197,9 +7195,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-23T21:31:30.515850-05:00",
+    "built_at_et": "2026-12-23T22:33:37.271166-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-24T02:31:30Z",
+    "generated_at": "2026-12-24T03:33:37Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
