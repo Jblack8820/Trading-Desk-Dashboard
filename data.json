@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24 10:35:52 ET",
+  "as_of": "2026-12-24 13:00:00 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -228,7 +228,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-24T15:28:36.996711-05:00",
+        "fetched_at": "2026-12-24T16:31:01.083215-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -566,8 +566,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-24T15:28:36.996711-05:00",
-  "content_hash": "70d735598f90f7c795ea5370f0af4cb1fb0c088c769a5709cd60ea5da326200e",
+  "built_at": "2026-12-24T16:31:01.083215-05:00",
+  "content_hash": "59ba07c805cffe9777606c7888a578eb395f1a90a1ea0b1f5c8cd9b1a6396e7b",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -2044,8 +2044,8 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-24 10:35:52 ET",
-    "as_of_source": "watch_levels.json generated_at",
+    "as_of": "2026-12-24 13:00:00 ET",
+    "as_of_source": "mark PT-AUTO-NC06-2026-12-23-001",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
@@ -2129,6 +2129,7 @@
       }
     ],
     "issues": [
+      "mark_stale · PT-SB29-2026-10-30-001 · source paper_trades.json",
       "mark_stale · PT-SE01-2026-11-02-001 · source paper_trades.json",
       "mark_missing · PT-SB11-2026-11-18-001 · source paper_trades.json"
     ],
@@ -2241,7 +2242,7 @@
           "losses": 0,
           "name": "Treasury end-of-month effect (TLT last 5 trading days, T-bills otherwise)",
           "open_trades": 1,
-          "open_unrealized_pnl_usd": -0.05,
+          "open_unrealized_pnl_usd": -0.3252,
           "reachable_by_trade_50": true,
           "realized_pnl_usd": 0,
           "score": 5,
@@ -2355,7 +2356,7 @@
         "mark": {
           "as_of": "2026-12-23 16:00:00 ET (Yahoo regular-session official close)",
           "basket_value_usd": 77.4016,
-          "freshness": "recent",
+          "freshness": "stale",
           "mark_source": "paper_trades.json",
           "realized_pnl_net_fees_usd": null,
           "unrealized_pnl_usd": -2.3024
@@ -7014,12 +7015,12 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-23T16:00:00-05:00",
+          "as_of": "2026-12-24T13:00:00-05:00",
           "basket_value_usd": null,
           "freshness": "recent",
           "mark_source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com)",
           "realized_pnl_net_fees_usd": null,
-          "unrealized_pnl_usd": -0.05
+          "unrealized_pnl_usd": -0.3252
         },
         "mode": "paper",
         "name": null,
@@ -7193,9 +7194,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-24T15:28:36.996711-05:00",
+    "built_at_et": "2026-12-24T16:31:01.083215-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-24T20:28:36Z",
+    "generated_at": "2026-12-24T21:31:01Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7205,9 +7206,9 @@
   "input_fingerprint": {
     "files": [
       {
-        "bytes": 22240,
+        "bytes": 22244,
         "path": "paper_trades.json",
-        "sha256": "4a8f1839087b7ee49d2ad60297a082655d4fd787378de2a757b46871cc7ba8e1",
+        "sha256": "f00c4b3301593fa9de4daa0981dfec511797984b6ea1abed41f7334a8439eabb",
         "status": "ok"
       },
       {
@@ -7229,9 +7230,9 @@
         "status": "ok"
       },
       {
-        "bytes": 3141,
+        "bytes": 3143,
         "path": "strategy_performance.json",
-        "sha256": "bf284432d9a5587cf4df53753bf738c9d14194d88671761a52b890f49dcdf950",
+        "sha256": "ee6926f2bab9dbdc6146745929e64c91e1c00ca34464ba942b8e1166e373507e",
         "status": "ok"
       },
       {
@@ -7420,7 +7421,7 @@
       "mark_freshness": {
         "et": "2026-12-23T16:00:00-05:00",
         "source": "2026-12-23 16:00:00 ET (Yahoo regular-session official close)",
-        "status": "recent"
+        "status": "stale"
       },
       "mode": "paper",
       "owner": null,
@@ -16942,6 +16943,11 @@
       {
         "issue": "mark_stale",
         "source": "paper_trades.json",
+        "trade_id": "PT-SB29-2026-10-30-001"
+      },
+      {
+        "issue": "mark_stale",
+        "source": "paper_trades.json",
         "trade_id": "PT-SE01-2026-11-02-001"
       },
       {
@@ -17003,7 +17009,7 @@
         "mark_freshness": {
           "et": "2026-12-23T16:00:00-05:00",
           "source": "2026-12-23 16:00:00 ET (Yahoo regular-session official close)",
-          "status": "recent"
+          "status": "stale"
         },
         "mode": "paper",
         "owner": null,
@@ -17138,15 +17144,15 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-23T16:00:00-05:00",
-          "price": 79.89,
+          "as_of": "2026-12-24T13:00:00-05:00",
+          "price": 79.67,
           "price_source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com)",
-          "unrealized_pnl_usd": -0.05,
-          "value_usd": 99.95
+          "unrealized_pnl_usd": -0.3252,
+          "value_usd": 99.6748
         },
         "mark_freshness": {
-          "et": "2026-12-23T16:00:00-05:00",
-          "source": "2026-12-23T16:00:00-05:00",
+          "et": "2026-12-24T13:00:00-05:00",
+          "source": "2026-12-24T13:00:00-05:00",
           "status": "recent"
         },
         "mode": "paper",
@@ -17165,7 +17171,7 @@
         "book": "AUTO_LOGGER",
         "closed_trades": 0,
         "initialized_at": "2026-12-23T16:32:23-05:00",
-        "last_marked_at": "2026-12-23T16:32:23-05:00",
+        "last_marked_at": "2026-12-24T16:31:00-05:00",
         "losses": 0,
         "mode": "paper",
         "notes": "Mechanical paper record by scripts/auto_paper_logger.py (production=false, no RISK_MANAGER per-setup PASS). Separate from TRADE_MANAGER's production rows.",
@@ -17179,7 +17185,7 @@
         "strategy_id": "NC06",
         "sum_R": 0,
         "trades": 1,
-        "unrealized_pnl_usd": -0.05,
+        "unrealized_pnl_usd": -0.3252,
         "wins": 0
       },
       "SB11": {
@@ -17574,20 +17580,20 @@
           },
           {
             "book": "TESTER_ONLY",
-            "date": "2026-12-23",
+            "date": "2026-12-24",
             "fill_price": null,
             "leg": "trade_summary",
             "mark_basket_value_usd": null,
             "notional_usd": 100.0,
             "planned_price": null,
-            "pnl": -0.05,
+            "pnl": -0.3252,
             "pnl_basis": "mark unrealized_pnl_usd",
             "shares": null,
             "side": "LONG",
             "slippage_bps": null,
             "status": "open",
             "symbol": "TLT",
-            "timestamp": "2026-12-23T16:00:00-05:00",
+            "timestamp": "2026-12-24T13:00:00-05:00",
             "trade_id": "PT-AUTO-NC06-2026-12-23-001",
             "trade_status": "OPEN"
           }
@@ -18245,15 +18251,15 @@
         }
       ],
       "mark": {
-        "as_of": "2026-12-23T16:00:00-05:00",
-        "price": 79.89,
+        "as_of": "2026-12-24T13:00:00-05:00",
+        "price": 79.67,
         "price_source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com)",
-        "unrealized_pnl_usd": -0.05,
-        "value_usd": 99.95
+        "unrealized_pnl_usd": -0.3252,
+        "value_usd": 99.6748
       },
       "mark_freshness": {
-        "et": "2026-12-23T16:00:00-05:00",
-        "source": "2026-12-23T16:00:00-05:00",
+        "et": "2026-12-24T13:00:00-05:00",
+        "source": "2026-12-24T13:00:00-05:00",
         "status": "recent"
       },
       "mode": "paper",
