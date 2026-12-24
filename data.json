@@ -566,8 +566,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-24T08:58:24.656120-05:00",
-  "content_hash": "b12df4b556c43688210f5590b8cb914800b8ecfbe101958294d62a548f76972e",
+  "built_at": "2026-12-24T09:30:03.725416-05:00",
+  "content_hash": "5fdc3299feeaaf16d7d517972036a39bbf3577bf51d059c739376734e9c101ce",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7193,9 +7193,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-24T08:58:24.656120-05:00",
+    "built_at_et": "2026-12-24T09:30:03.725416-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-24T13:58:24Z",
+    "generated_at": "2026-12-24T14:30:03Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7289,9 +7289,9 @@
         "status": "ok"
       },
       {
-        "bytes": 46816,
+        "bytes": 47602,
         "path": "research/queue.md",
-        "sha256": "91050e8c40de04bcccf49d925e4ab40e668f08d42e45997e5063ade017ef39b2",
+        "sha256": "dabbcfc98ff0903178eea3571d74b481ff80d6dddfb1d76b469426fc49bab254",
         "status": "ok"
       },
       {
@@ -14745,7 +14745,7 @@
       "prescreen_fail": 20,
       "prescreen_other": 1,
       "prescreen_pass": 0,
-      "queued_for_friday": 14
+      "queued_for_friday": 15
     },
     "issues": [],
     "paper_approved": [
@@ -15329,6 +15329,19 @@
         "status": "QUEUED",
         "tag": "RUN_LIGHT",
         "target": "OPTIONS_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: MultiAsset_TSMOM_RiskParity_ETF (N=11). Multi-Asset Time-Series Momentum & Volatility-Targeted Risk Parity (SB29 + SB26/CX06B lineage) on 10 100% ex-burned orthogonal ETFs (IVV IJH VEA VDE VP…",
+        "family": "MultiAsset_TSMOM_RiskParity_ETF",
+        "id": "SD07",
+        "prescreen_check": null,
+        "queued_at": "2026-12-24 09:28 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SD07.md",
+        "status": "QUEUED",
+        "tag": null,
+        "target": "STOCKS_ETF_TESTER"
       }
     ],
     "sources": [
