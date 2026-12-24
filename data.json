@@ -228,7 +228,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 1,
         "error": null,
-        "fetched_at": "2026-12-23T19:31:31.251552-05:00",
+        "fetched_at": "2026-12-23T20:30:03.228390-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -394,9 +394,9 @@
       },
       "SPY": {
         "base_close": 753.264099,
-        "carried_forward_points": 1,
+        "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-23T19:31:31.251552-05:00",
+        "fetched_at": "2026-12-23T20:30:03.228390-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -540,15 +540,15 @@
             "return_pct": -2.892
           },
           {
-            "bar_date": "2026-12-21",
-            "close": 731.47998,
+            "bar_date": "2026-12-22",
+            "close": 728.700012,
             "date": "2026-12-22",
-            "index": 97.108,
-            "return_pct": -2.892
+            "index": 96.739,
+            "return_pct": -3.261
           },
           {
             "bar_date": "2026-12-23",
-            "close": 734.440002,
+            "close": 734.44,
             "date": "2026-12-23",
             "index": 97.501,
             "return_pct": -2.499
@@ -557,7 +557,7 @@
         "status": "ok",
         "symbol": "SPY",
         "validation_issues": [
-          "SPY: dropped 1 bars with missing/non-finite/non-positive close or bad timestamp"
+          "SPY: 2026-12-23 close was null in daily bars; used meta.regularMarketPrice for that session"
         ]
       }
     },
@@ -570,8 +570,8 @@
     "sha256": "dbf86a6c93c1c7e280ac34cc9996939ff28d4d246f427690e82d319de3ab276e",
     "status": "ok"
   },
-  "built_at": "2026-12-23T19:31:31.251552-05:00",
-  "content_hash": "1440e3e3588ed649c890e37bc303925d3428fae8f6e0a654612cf22ef030cf04",
+  "built_at": "2026-12-23T20:30:03.228390-05:00",
+  "content_hash": "82ebd54a82caec026dfccb0b96b8a8ec1ca9099d38e9ccbcf901543e2286fe46",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7197,9 +7197,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-23T19:31:31.251552-05:00",
+    "built_at_et": "2026-12-23T20:30:03.228390-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-24T00:31:31Z",
+    "generated_at": "2026-12-24T01:30:03Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
