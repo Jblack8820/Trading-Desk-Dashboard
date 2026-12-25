@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-24T18:35:05.018727-05:00",
-  "content_hash": "d63725866c3c106cedd9bda653aa4e4a7ff1d720a531adc6107cf363634ae865",
+  "built_at": "2026-12-24T19:15:02.146474-05:00",
+  "content_hash": "4e50f7db62496d018c94b810a09e54c1cfae1658d8a26443297ef46e1309f252",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7216,9 +7216,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-24T18:35:05.018727-05:00",
+    "built_at_et": "2026-12-24T19:15:02.146474-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-24T23:35:05Z",
+    "generated_at": "2026-12-25T00:15:02Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7312,9 +7312,9 @@
         "status": "ok"
       },
       {
-        "bytes": 47602,
+        "bytes": 49066,
         "path": "research/queue.md",
-        "sha256": "dabbcfc98ff0903178eea3571d74b481ff80d6dddfb1d76b469426fc49bab254",
+        "sha256": "ac77be4a0ce4554042338ec19271c4942c3df6b7a3c464a0a149eda253d8303b",
         "status": "ok"
       },
       {
@@ -14768,7 +14768,7 @@
       "prescreen_fail": 20,
       "prescreen_other": 1,
       "prescreen_pass": 0,
-      "queued_for_friday": 15
+      "queued_for_friday": 17
     },
     "issues": [],
     "paper_approved": [
@@ -15365,6 +15365,32 @@
         "status": "QUEUED",
         "tag": null,
         "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "options",
+        "description": "Family: Options_SCHD_UpsideSpikeReversal_LongPut (N>=30). Bearish single-leg long put on SCHD after a 20-session upside spike (>2.0x RV60-scaled), 30-75 DTE ~0.50d put, exit after 20 sessions or at 1…",
+        "family": "Options_SCHD_UpsideSpikeReversal_LongPut",
+        "id": "SD08",
+        "prescreen_check": null,
+        "queued_at": "2026-12-24 19:12 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SD08.md",
+        "status": "QUEUED",
+        "tag": null,
+        "target": "OPTIONS_TESTER"
+      },
+      {
+        "asset_class": "options",
+        "description": "Family: Options_SCHD_Trend_LongDatedCall (N>=60). Long-dated single-leg long call on SCHD, enter when close > SMA200, 90-180 DTE (target 120) ~0.50d call, exit on close < SMA200 or 45 DTE, exactly 1…",
+        "family": "Options_SCHD_Trend_LongDatedCall",
+        "id": "SD09",
+        "prescreen_check": null,
+        "queued_at": "2026-12-24 19:12 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SD09.md",
+        "status": "QUEUED",
+        "tag": null,
+        "target": "OPTIONS_TESTER"
       }
     ],
     "sources": [
