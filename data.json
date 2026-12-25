@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24 13:00:00 ET",
+  "as_of": "2026-12-25 06:35:03 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-25T06:30:05.721443-05:00",
-  "content_hash": "b694aeaafd7906bf2a5c40148cce61dee5f98f3aa32cd01c8bf035b358186587",
+  "built_at": "2026-12-25T06:40:05.414012-05:00",
+  "content_hash": "ff3b5d4181d8ed8f7ebd7842b0c035937499db7292f144f1d72b963780f222ed",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -608,8 +608,9 @@
     },
     "approval_counts": {
       "PAPER_APPROVED": 4,
+      "PAPER_INCUBATION": 1,
       "PAUSED": 1,
-      "REJECT": 153
+      "REJECT": 161
     },
     "approval_status": [
       {
@@ -2083,10 +2084,91 @@
         "live_eligible": false,
         "name": "Risk-managed TSMOM with hysteresis on BTC/ETH (vol-scaled sleeves; light-mode harness approx + vol-scaled supplement)",
         "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-25T06:33:40-05:00",
+        "decision": "PAPER_INCUBATION",
+        "id": "SD05",
+        "live_eligible": false,
+        "name": "Trend-Gated Inverse-Vol Cross-Asset Rotation (12 ex-burned ETFs: ITOT, IJR, VUG, VTV, SMH, IBB, ITA, EWA, EWC, EWT, TIP, LQD)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SE72",
+        "live_eligible": false,
+        "name": "Dual VIX Signal VRP Harvesting (SVXY / VIXM / VTI)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SE73",
+        "live_eligible": false,
+        "name": "Cross-Asset Gold-Treasury Joint Momentum Regime (IAU conditioned on IEF, 6M)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SE74",
+        "live_eligible": false,
+        "name": "Diversified 4-Asset-Class CTA Multi-Horizon TSMOM (10 Ex-Burned ETFs)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SE75",
+        "live_eligible": false,
+        "name": "VRP-Filtered Leveraged Equity ETF (SPXL conditioned on SMA60(^VIX) > RV20(VTI))",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SE76",
+        "live_eligible": false,
+        "name": "Moreira-Muir (2017) Volatility-Managed Equity Portfolio (VTI)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SE77",
+        "live_eligible": false,
+        "name": "Multi-Sector Fixed-Income Carry & Dual-Momentum (HYG/LQD/EMB/IEF/TIP + SHY)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SD06",
+        "live_eligible": false,
+        "name": "Canary-Gated Dual-Regime Inverse-Vol ETF Allocation (12 Ex-Burned ETFs)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SD07",
+        "live_eligible": false,
+        "name": "Multi-Asset TSMOM & Volatility-Targeted Risk Parity (10 Ex-Burned ETFs)",
+        "score": 1
       }
     ],
-    "as_of": "2026-12-24 13:00:00 ET",
-    "as_of_source": "mark PT-SB29-2026-10-30-001",
+    "as_of": "2026-12-25 06:35:03 ET",
+    "as_of_source": "watch_levels.json generated_at",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
@@ -2122,7 +2204,7 @@
         "source": "risk_decisions.json"
       },
       {
-        "as_of": "2026-12-24T10:35:52.626738-05:00",
+        "as_of": "2026-12-25T06:35:03.878141-05:00",
         "label": "Watch levels",
         "source": "watch_levels.json"
       },
@@ -2149,7 +2231,7 @@
         "source": "research/results_table.csv"
       },
       {
-        "count": 158,
+        "count": 167,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -2207,7 +2289,7 @@
       },
       {
         "format": "int",
-        "hint": "153 rejected in approved_strategies.json",
+        "hint": "161 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -7127,15 +7209,15 @@
     "usage_source": "USAGE_RULES.md",
     "watcher": {
       "freshness": "recent",
-      "generated_at": "2026-12-24T10:35:52.626738-05:00",
-      "level_count": 8,
+      "generated_at": "2026-12-25T06:35:03.878141-05:00",
+      "level_count": 9,
       "levels": [
         {
           "bar": "daily_close",
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-BTC-USD-ENTRY-20261223",
+          "id": "CX06B-BTC-USD-ENTRY-20261224",
           "kind": "entry",
           "level": 80405.289,
           "strategy_id": "CX06B",
@@ -7147,7 +7229,7 @@
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-ETH-USD-ENTRY-20261223",
+          "id": "CX06B-ETH-USD-ENTRY-20261224",
           "kind": "entry",
           "level": 2422.312,
           "strategy_id": "CX06B",
@@ -7192,10 +7274,10 @@
         },
         {
           "bar": "scheduled_close",
-          "condition": "Nov 30 2026 16:00 ET close; rebalance smallest monthly strategy envelope if qualified for this leg. Not a new entry or trade instruction.",
+          "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
           "direction": "allocation_weight",
           "enabled": true,
-          "id": "SB29-SPY-REBALANCE-20261130",
+          "id": "SB29-SPY-REBALANCE-20261231",
           "kind": "monthly_rebalance_window",
           "level": 734.440002,
           "strategy_id": "SB29",
@@ -7204,10 +7286,10 @@
         },
         {
           "bar": "scheduled_close",
-          "condition": "Nov 30 2026 16:00 ET close; rebalance smallest monthly strategy envelope if qualified for this leg. Not a new entry or trade instruction.",
+          "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
           "direction": "allocation_weight",
           "enabled": true,
-          "id": "SB29-TLT-REBALANCE-20261130",
+          "id": "SB29-TLT-REBALANCE-20261231",
           "kind": "monthly_rebalance_window",
           "level": 79.889999,
           "strategy_id": "SB29",
@@ -7216,14 +7298,26 @@
         },
         {
           "bar": "scheduled_close",
-          "condition": "Nov 30 2026 16:00 ET close; rebalance smallest monthly strategy envelope if qualified for this leg. Not a new entry or trade instruction.",
+          "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
           "direction": "allocation_weight",
           "enabled": true,
-          "id": "SB29-GLD-REBALANCE-20261130",
+          "id": "SB29-GLD-REBALANCE-20261231",
           "kind": "monthly_rebalance_window",
           "level": 331.309998,
           "strategy_id": "SB29",
           "ticker": "GLD",
+          "trigger": "calendar"
+        },
+        {
+          "bar": "scheduled_close",
+          "condition": "2026-12-31 16:00 ET close; PAPER_INCUBATION monthly trend-gated inverse-vol rotation across 12 ex-burned ETFs (top 3/4: LQD, IBB, ITA); fills at next trading day Open (t+1).",
+          "direction": "LONG",
+          "enabled": true,
+          "id": "SD05-REBALANCE-20261231",
+          "kind": "monthly_rebalance_window",
+          "level": 0.75,
+          "strategy_id": "SD05",
+          "ticker": "LQD,IBB,ITA",
           "trigger": "calendar"
         }
       ],
@@ -7255,6 +7349,13 @@
           "id": "CX06B",
           "market": "crypto",
           "status": "PAPER_APPROVED"
+        },
+        {
+          "coverage": "fully supported watch levels",
+          "enabled": true,
+          "id": "SD05",
+          "market": "ETF",
+          "status": "PAPER_INCUBATION"
         }
       ]
     }
@@ -7274,9 +7375,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-25T06:30:05.721443-05:00",
+    "built_at_et": "2026-12-25T06:40:05.414012-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-25T11:30:05Z",
+    "generated_at": "2026-12-25T11:40:05Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7298,15 +7399,15 @@
         "status": "ok"
       },
       {
-        "bytes": 135166,
+        "bytes": 143969,
         "path": "approved_strategies.json",
-        "sha256": "11554c5d14aa6707ddeab3dfd99e903e3f440f067a38a59043a247cfb5687cc5",
+        "sha256": "e6258522ba8dda48cc86dbebdf948f3f3ba69ae28b456a5b19bcbf93a7e963ed",
         "status": "ok"
       },
       {
-        "bytes": 9949,
+        "bytes": 15631,
         "path": "watch_levels.json",
-        "sha256": "011a97b81b66a7a9ee42cfed9dc6731c1c2215f5528b50c95bde255c4983e6ef",
+        "sha256": "9c05255591870f787d28c708dd24e2e67e4acbbe7bf0919974c67bc6309ea1b3",
         "status": "ok"
       },
       {
@@ -14821,7 +14922,7 @@
   "pipeline": {
     "counts": {
       "paper_approved": 4,
-      "paper_incubation": 0,
+      "paper_incubation": 1,
       "paused": 1,
       "prescreen_fail": 20,
       "prescreen_other": 1,
@@ -14871,7 +14972,19 @@
         "source": "approved_strategies.json"
       }
     ],
-    "paper_incubation": [],
+    "paper_incubation": [
+      {
+        "asset_class": "stocks_etf",
+        "backtest_score": 1.0,
+        "decided_at": "2026-12-25T06:33:40-05:00",
+        "decision": "PAPER_INCUBATION",
+        "id": "SD05",
+        "live_eligible": false,
+        "name": "Trend-Gated Inverse-Vol Cross-Asset Rotation (12 ex-burned ETFs: ITOT, IJR, VUG, VTV, SMH, IBB, ITA, EWA, EWC, EWT, TIP, LQD)",
+        "reason": "Enters PAPER_INCUBATION under 2026-12-22 entry bar (fails full PAPER_APPROVED: score 1/5, C1-C4, PBO 0.735, DSR). Passes all 5 incubation criteria: (1) positive net expectancy at 1x (+194.1bp/trade, $200->$293.94 @5bp vs T-bills $241.46; +…",
+        "source": "approved_strategies.json"
+      }
+    ],
     "paused": [
       {
         "asset_class": "stocks_etf",
@@ -15608,6 +15721,52 @@
         "trade_count": 0,
         "unrealized_pnl_usd": null,
         "win_rate_pct": null
+      },
+      {
+        "asset_class": "stocks_etf",
+        "backtest_oos_sharpe": 0.39416759964868003,
+        "closed_trades": 0,
+        "decision": "PAPER_INCUBATION",
+        "distance_to_pause_pct": null,
+        "drawdown_pct": null,
+        "health_note": "null: no recorded paper trades / equity path, so distance to auto-pause cannot be measured.",
+        "health_score": null,
+        "id": "SD05",
+        "max_drawdown_pct": null,
+        "open_trades": 0,
+        "realized_pnl_usd": null,
+        "rules": [
+          {
+            "backtest_oos_maxdd_pct": -14.321,
+            "current_drawdown_pct": null,
+            "distance_to_pause_pct": null,
+            "limit_drawdown_pct": -28.6419,
+            "note": "no recorded paper trades / equity path for this strategy",
+            "rule": "paper_drawdown_vs_2x_backtest_maxdd",
+            "source": "PAPER_INCUBATION.md exit rules; backtest OOS_MaxDD from research/results_table.csv"
+          },
+          {
+            "closed_trades": 0,
+            "distance_to_pause_pct": null,
+            "min_closed_trades": 10,
+            "net_expectancy_usd": null,
+            "note": "not yet evaluated: fewer than 10 closed incubation trades",
+            "rule": "incubation_expectancy_after_10_closed",
+            "source": "PAPER_INCUBATION.md exit rules"
+          },
+          {
+            "risk_limit_usd": 10.0,
+            "rule": "single_trade_worse_than_risk_limit",
+            "source": "PAPER_INCUBATION.md exit rules; limit from risk_decisions.json limits.current_tier.max_risk_per_trade_usd_unproven",
+            "tripped": null,
+            "worst_closed_trade_usd": null
+          }
+        ],
+        "sharpe": null,
+        "sharpe_note": "null: fewer than 2 closed paper trades",
+        "trade_count": 0,
+        "unrealized_pnl_usd": null,
+        "win_rate_pct": null
       }
     ],
     "thresholds": {
@@ -15632,13 +15791,13 @@
   "schedule": {
     "issues": [],
     "next_expected_trade": {
-      "condition": "Month-end rebalance of the open basket (paper_trades.json rebalances[].next_rebalance).",
-      "kind": "scheduled_rebalance",
+      "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
+      "kind": "monthly_rebalance_window",
       "scheduled_at": "2026-12-31T16:00:00-05:00",
       "scheduled_at_utc": "2026-12-31T21:00:00Z",
-      "source": "paper_trades.json PT-SB29-2026-10-30-001",
+      "source": "watch_levels.json SB29-SPY-REBALANCE-20261231",
       "strategy_id": "SB29",
-      "symbol": null
+      "symbol": "SPY"
     },
     "next_expected_trade_note": "Earliest future calendar-scheduled paper event recorded on the desk (watch_levels.json calendar windows, scheduled rebalances). Price-triggered entries (breakout/band levels) have no scheduled time and are not treated as scheduled trades. null = nothing scheduled.",
     "next_testing_window": {
@@ -15653,13 +15812,40 @@
     },
     "upcoming_scheduled": [
       {
-        "condition": "Month-end rebalance of the open basket (paper_trades.json rebalances[].next_rebalance).",
-        "kind": "scheduled_rebalance",
+        "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
+        "kind": "monthly_rebalance_window",
         "scheduled_at": "2026-12-31T16:00:00-05:00",
         "scheduled_at_utc": "2026-12-31T21:00:00Z",
-        "source": "paper_trades.json PT-SB29-2026-10-30-001",
+        "source": "watch_levels.json SB29-SPY-REBALANCE-20261231",
         "strategy_id": "SB29",
-        "symbol": null
+        "symbol": "SPY"
+      },
+      {
+        "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
+        "kind": "monthly_rebalance_window",
+        "scheduled_at": "2026-12-31T16:00:00-05:00",
+        "scheduled_at_utc": "2026-12-31T21:00:00Z",
+        "source": "watch_levels.json SB29-TLT-REBALANCE-20261231",
+        "strategy_id": "SB29",
+        "symbol": "TLT"
+      },
+      {
+        "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
+        "kind": "monthly_rebalance_window",
+        "scheduled_at": "2026-12-31T16:00:00-05:00",
+        "scheduled_at_utc": "2026-12-31T21:00:00Z",
+        "source": "watch_levels.json SB29-GLD-REBALANCE-20261231",
+        "strategy_id": "SB29",
+        "symbol": "GLD"
+      },
+      {
+        "condition": "2026-12-31 16:00 ET close; PAPER_INCUBATION monthly trend-gated inverse-vol rotation across 12 ex-burned ETFs (top 3/4: LQD, IBB, ITA); fills at next trading day Open (t+1).",
+        "kind": "monthly_rebalance_window",
+        "scheduled_at": "2026-12-31T16:00:00-05:00",
+        "scheduled_at_utc": "2026-12-31T21:00:00Z",
+        "source": "watch_levels.json SD05-REBALANCE-20261231",
+        "strategy_id": "SD05",
+        "symbol": "LQD,IBB,ITA"
       }
     ]
   },
@@ -15667,8 +15853,9 @@
   "snapshot": {
     "approval_counts": {
       "PAPER_APPROVED": 4,
+      "PAPER_INCUBATION": 1,
       "PAUSED": 1,
-      "REJECT": 153
+      "REJECT": 161
     },
     "approvals": [
       {
@@ -16934,6 +17121,78 @@
         "id": "CX41",
         "live_eligible": false,
         "name": "Risk-managed TSMOM with hysteresis on BTC/ETH (vol-scaled sleeves; light-mode harness approx + vol-scaled supplement)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:33:40-05:00",
+        "decision": "PAPER_INCUBATION",
+        "id": "SD05",
+        "live_eligible": false,
+        "name": "Trend-Gated Inverse-Vol Cross-Asset Rotation (12 ex-burned ETFs: ITOT, IJR, VUG, VTV, SMH, IBB, ITA, EWA, EWC, EWT, TIP, LQD)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SE72",
+        "live_eligible": false,
+        "name": "Dual VIX Signal VRP Harvesting (SVXY / VIXM / VTI)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SE73",
+        "live_eligible": false,
+        "name": "Cross-Asset Gold-Treasury Joint Momentum Regime (IAU conditioned on IEF, 6M)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SE74",
+        "live_eligible": false,
+        "name": "Diversified 4-Asset-Class CTA Multi-Horizon TSMOM (10 Ex-Burned ETFs)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SE75",
+        "live_eligible": false,
+        "name": "VRP-Filtered Leveraged Equity ETF (SPXL conditioned on SMA60(^VIX) > RV20(VTI))"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SE76",
+        "live_eligible": false,
+        "name": "Moreira-Muir (2017) Volatility-Managed Equity Portfolio (VTI)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SE77",
+        "live_eligible": false,
+        "name": "Multi-Sector Fixed-Income Carry & Dual-Momentum (HYG/LQD/EMB/IEF/TIP + SHY)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SD06",
+        "live_eligible": false,
+        "name": "Canary-Gated Dual-Regime Inverse-Vol ETF Allocation (12 Ex-Burned ETFs)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:34:42-05:00",
+        "decision": "REJECT",
+        "id": "SD07",
+        "live_eligible": false,
+        "name": "Multi-Asset TSMOM & Volatility-Targeted Risk Parity (10 Ex-Burned ETFs)"
       }
     ],
     "calculation_notes": [
@@ -17323,52 +17582,52 @@
     "watch": {
       "coverage_complete": null,
       "freshness": {
-        "et": "2026-12-24T10:35:52.626738-05:00",
-        "source": "2026-12-24T10:35:52.626738-05:00",
+        "et": "2026-12-25T06:35:03.878141-05:00",
+        "source": "2026-12-25T06:35:03.878141-05:00",
         "status": "recent"
       },
       "gaps": null,
-      "generated_at": "2026-12-24T10:35:52.626738-05:00",
+      "generated_at": "2026-12-25T06:35:03.878141-05:00",
       "levels": [
         {
           "bar": "daily_close",
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-BTC-USD-ENTRY-20261223",
+          "id": "CX06B-BTC-USD-ENTRY-20261224",
           "invalidation_rule": "After a genuine entry, daily close below entry close - 2*N (N = 20-day mean absolute daily change), or below prior-20-day close low",
           "kind": "entry",
-          "last_full_close_utc": "2026-12-23T00:00:00+00:00",
+          "last_full_close_utc": "2026-12-24T00:00:00+00:00",
           "level": 80405.289,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1717.169,
+          "reference_atr": 1456.475,
           "strategy_id": "CX06B",
           "target_rule": "None; exit uses closing stop or channel exit. 25% per coin cap.",
           "ticker": "BTC-USD",
           "trigger": "cross_above",
-          "valid_from_utc": "2026-12-23T00:00:00+00:00"
+          "valid_from_utc": "2026-12-24T00:00:00+00:00"
         },
         {
           "bar": "daily_close",
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-ETH-USD-ENTRY-20261223",
+          "id": "CX06B-ETH-USD-ENTRY-20261224",
           "invalidation_rule": "After a genuine entry, daily close below entry close - 2*N (N = 20-day mean absolute daily change), or below prior-20-day close low",
           "kind": "entry",
-          "last_full_close_utc": "2026-12-23T00:00:00+00:00",
+          "last_full_close_utc": "2026-12-24T00:00:00+00:00",
           "level": 2422.312,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 52.373,
+          "reference_atr": 44.237,
           "strategy_id": "CX06B",
           "target_rule": "None; exit uses closing stop or channel exit. 25% per coin cap.",
           "ticker": "ETH-USD",
           "trigger": "cross_above",
-          "valid_from_utc": "2026-12-23T00:00:00+00:00"
+          "valid_from_utc": "2026-12-24T00:00:00+00:00"
         },
         {
           "bar": "weekly_close",
@@ -17382,7 +17641,7 @@
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1717.169,
+          "reference_atr": 1456.475,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_above"
@@ -17399,7 +17658,7 @@
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1717.169,
+          "reference_atr": 1456.475,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_below"
@@ -17423,59 +17682,76 @@
         },
         {
           "bar": "scheduled_close",
-          "condition": "Nov 30 2026 16:00 ET close; rebalance smallest monthly strategy envelope if qualified for this leg. Not a new entry or trade instruction.",
+          "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
           "direction": "allocation_weight",
           "enabled": true,
-          "end": "2026-11-30T16:05:00-05:00",
-          "id": "SB29-SPY-REBALANCE-20261130",
-          "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
+          "end": "2026-12-31T16:05:00-05:00",
+          "id": "SB29-SPY-REBALANCE-20261231",
+          "invalidation_rule": "Existing allocation weight check; $72 daily-close basket stop.",
           "kind": "monthly_rebalance_window",
           "level": 734.440002,
-          "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
+          "level_note": "Reference last price; inverse 60d vol monthly rebalance. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
           "reference_leg_prices_soft": "SPY=734.44; TLT=79.89; GLD=331.31",
-          "start": "2026-11-30T16:00:00-05:00",
+          "start": "2026-12-31T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "SPY",
           "trigger": "calendar"
         },
         {
           "bar": "scheduled_close",
-          "condition": "Nov 30 2026 16:00 ET close; rebalance smallest monthly strategy envelope if qualified for this leg. Not a new entry or trade instruction.",
+          "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
           "direction": "allocation_weight",
           "enabled": true,
-          "end": "2026-11-30T16:05:00-05:00",
-          "id": "SB29-TLT-REBALANCE-20261130",
-          "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
+          "end": "2026-12-31T16:05:00-05:00",
+          "id": "SB29-TLT-REBALANCE-20261231",
+          "invalidation_rule": "Existing allocation weight check; $72 daily-close basket stop.",
           "kind": "monthly_rebalance_window",
           "level": 79.889999,
-          "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
+          "level_note": "Reference last price; inverse 60d vol monthly rebalance. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
           "reference_leg_prices_soft": "SPY=734.44; TLT=79.89; GLD=331.31",
-          "start": "2026-11-30T16:00:00-05:00",
+          "start": "2026-12-31T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "TLT",
           "trigger": "calendar"
         },
         {
           "bar": "scheduled_close",
-          "condition": "Nov 30 2026 16:00 ET close; rebalance smallest monthly strategy envelope if qualified for this leg. Not a new entry or trade instruction.",
+          "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
           "direction": "allocation_weight",
           "enabled": true,
-          "end": "2026-11-30T16:05:00-05:00",
-          "id": "SB29-GLD-REBALANCE-20261130",
-          "invalidation_rule": "Existing allocation weight check; no new price stop or sizing added by watcher.",
+          "end": "2026-12-31T16:05:00-05:00",
+          "id": "SB29-GLD-REBALANCE-20261231",
+          "invalidation_rule": "Existing allocation weight check; $72 daily-close basket stop.",
           "kind": "monthly_rebalance_window",
           "level": 331.309998,
-          "level_note": "Reference last price; below-200 session SMA filter only. No basket sum or price entry trigger.",
+          "level_note": "Reference last price; inverse 60d vol monthly rebalance. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
           "reference_leg_prices_soft": "SPY=734.44; TLT=79.89; GLD=331.31",
-          "start": "2026-11-30T16:00:00-05:00",
+          "start": "2026-12-31T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "GLD",
+          "trigger": "calendar"
+        },
+        {
+          "bar": "scheduled_close",
+          "condition": "2026-12-31 16:00 ET close; PAPER_INCUBATION monthly trend-gated inverse-vol rotation across 12 ex-burned ETFs (top 3/4: LQD, IBB, ITA); fills at next trading day Open (t+1).",
+          "direction": "LONG",
+          "enabled": true,
+          "end": "2026-12-31T16:05:00-05:00",
+          "id": "SD05-REBALANCE-20261231",
+          "invalidation_rule": "Daily close stop at Entry_Price - 2.5*ATR_20 (exit next open); RISK_MANAGER sets incubation sizing and per-trade risk limit.",
+          "kind": "monthly_rebalance_window",
+          "level": 0.75,
+          "near_pct": 0,
+          "price_source": "Yahoo",
+          "start": "2026-12-31T16:00:00-05:00",
+          "strategy_id": "SD05",
+          "ticker": "LQD,IBB,ITA",
           "trigger": "calendar"
         }
       ],
@@ -17508,6 +17784,13 @@
           "id": "CX06B",
           "market": "crypto",
           "status": "PAPER_APPROVED"
+        },
+        {
+          "coverage": "fully supported watch levels",
+          "enabled": true,
+          "id": "SD05",
+          "market": "ETF",
+          "status": "PAPER_INCUBATION"
         }
       ]
     }
@@ -17927,6 +18210,20 @@
             "trade_status": "OPEN"
           }
         ]
+      },
+      "SD05": {
+        "asset_class": "stocks_etf",
+        "closed_trades": 0,
+        "current_drawdown_pct": null,
+        "decision": "PAPER_INCUBATION",
+        "drawdown_series": [],
+        "id": "SD05",
+        "max_drawdown_pct": null,
+        "name": "Trend-Gated Inverse-Vol Cross-Asset Rotation (12 ex-burned ETFs: ITOT, IJR, VUG, VTV, SMH, IBB, ITA, EWA, EWC, EWT, TIP, LQD)",
+        "notes": "No paper trades recorded for this strategy in paper_trades.json.",
+        "open_trades": 0,
+        "trade_count": 0,
+        "trades": []
       },
       "SE01": {
         "asset_class": "stocks_etf",
