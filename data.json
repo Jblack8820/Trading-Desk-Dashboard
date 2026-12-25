@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-25T06:20:04.020987-05:00",
-  "content_hash": "c9be3c76b9dc5460236761d0754d201beb10b5005488d38a96770c68f8ebb78f",
+  "built_at": "2026-12-25T06:25:04.439804-05:00",
+  "content_hash": "4f03eff591f9679ee2a94b474eedd6211e2566b09d60f31f5f212d4104552a65",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -2105,9 +2105,9 @@
       "tested": {
         "Crypto": 102,
         "Options": 27,
-        "Stocks & ETFs": 244
+        "Stocks & ETFs": 247
       },
-      "tested_total": 373
+      "tested_total": 376
     },
     "deterioration": {
       "flagged": [],
@@ -2144,7 +2144,7 @@
     ],
     "funnel": [
       {
-        "count": 373,
+        "count": 376,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
@@ -2318,7 +2318,7 @@
     },
     "min_account": [
       {
-        "count": 306,
+        "count": 309,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -6944,11 +6944,23 @@
       {
         "batch": "2026-12-25_SE73",
         "count": 1
+      },
+      {
+        "batch": "2026-12-25_SE77",
+        "count": 1
+      },
+      {
+        "batch": "2026-12-25_SE76",
+        "count": 1
+      },
+      {
+        "batch": "2026-12-25_SE75",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 183,
-      "2": 158,
+      "1": 185,
+      "2": 159,
       "3": 22,
       "4": 5,
       "5": 5
@@ -7254,9 +7266,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-25T06:20:04.020987-05:00",
+    "built_at_et": "2026-12-25T06:25:04.439804-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-25T11:20:04Z",
+    "generated_at": "2026-12-25T11:25:04Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7344,15 +7356,15 @@
         "status": "ok"
       },
       {
-        "bytes": 258976,
+        "bytes": 261024,
         "path": "research/results_table.csv",
-        "sha256": "a5be9f1c9f7504fa36900ca961fb4886bbc0127609d645e4f45590508a231f54",
+        "sha256": "4b11489ad09c5bc657deb1ed064608f5a1f1216bd7a0d3832b08bdfdcdbfdd53",
         "status": "ok"
       },
       {
-        "bytes": 51994,
+        "bytes": 53657,
         "path": "research/queue.md",
-        "sha256": "8fd81c20b934c9afd76aee3a223bb98ca1546d622d2a42667da8d94365d9dc3e",
+        "sha256": "ce03a43467781191d1009f1bdfaba6bc69ce2efbdd9fbff137f3ca30d4723b21",
         "status": "ok"
       },
       {
@@ -14806,7 +14818,7 @@
       "prescreen_fail": 20,
       "prescreen_other": 1,
       "prescreen_pass": 0,
-      "queued_for_friday": 13
+      "queued_for_friday": 10
     },
     "issues": [],
     "paper_approved": [
@@ -15234,45 +15246,6 @@
         "status": "QUEUED",
         "tag": "RUN_LIGHT",
         "target": "CRYPTO_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: VRP_Leveraged_Equity_ETF (N=12). VRP-Filtered Leveraged Equity ETF (Quantpedia Sep 2025 / Zarattini-Mele-Aziz 2025) holding 100% ex-burned SPXL when SMA60(^VIX) > RV20(VTI), else T-bills (SSO…",
-        "family": "VRP_Leveraged_Equity_ETF",
-        "id": "SE75",
-        "prescreen_check": "PASS",
-        "queued_at": "2026-12-23 08:00 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE75.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: Volatility_Managed_Equity_MoreiraMuir (N=12). Volatility-Managed Broad Equity Portfolio (Moreira & Muir 2017 JF, SSRN 2773438) on 100% ex-burned VTI (w = min(1, 0.15^2 / RV21^2), 5% buffer, T…",
-        "family": "Volatility_Managed_Equity_MoreiraMuir",
-        "id": "SE76",
-        "prescreen_check": "PASS",
-        "queued_at": "2026-12-23 08:00 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE76.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: FixedIncome_Carry_DualMomentum_ETF (N=12). Multi-Sector Fixed-Income Carry & Dual-Momentum Rotation (Koijen-Moskowitz-Pedersen-Vrugt 2018 JFE / Quantpedia) on 100% ex-burned HYG/LQD/EMB/IEF/T…",
-        "family": "FixedIncome_Carry_DualMomentum_ETF",
-        "id": "SE77",
-        "prescreen_check": "PASS",
-        "queued_at": "2026-12-23 08:00 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE77.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
       },
       {
         "asset_class": "stocks_etf",
