@@ -237,7 +237,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-25T05:24:57.918454-05:00",
+        "fetched_at": "2026-12-25T06:10:03.404766-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -410,7 +410,7 @@
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-25T05:24:57.918454-05:00",
+        "fetched_at": "2026-12-25T06:10:03.404766-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-25T06:01:44.445673-05:00",
-  "content_hash": "93bbef599122990835f4fdd97885daa88f4bca10688f39d744037882aaf58137",
+  "built_at": "2026-12-25T06:15:03.040319-05:00",
+  "content_hash": "ba56ed8d06665d1022a52acfe8976c3909a8a27aacf6d369152d2f5004583b7e",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -609,7 +609,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 151
+      "REJECT": 153
     },
     "approval_status": [
       {
@@ -2065,6 +2065,24 @@
         "live_eligible": false,
         "name": "Quantpedia IBS skip-the-euphoria overlay on 15 global equity ETFs (long unless IBS>=0.80, then cash; same-close fills)",
         "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-25T06:13:42-05:00",
+        "decision": "REJECT",
+        "id": "CX40",
+        "live_eligible": false,
+        "name": "Multi-horizon Donchian ensemble on BTC/ETH (vol-scaled sleeves; light-mode harness approx + vol-scaled supplement)",
+        "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2026-12-25T06:13:42-05:00",
+        "decision": "REJECT",
+        "id": "CX41",
+        "live_eligible": false,
+        "name": "Risk-managed TSMOM with hysteresis on BTC/ETH (vol-scaled sleeves; light-mode harness approx + vol-scaled supplement)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-24 13:00:00 ET",
@@ -2085,11 +2103,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 100,
+        "Crypto": 102,
         "Options": 27,
-        "Stocks & ETFs": 240
+        "Stocks & ETFs": 241
       },
-      "tested_total": 367
+      "tested_total": 370
     },
     "deterioration": {
       "flagged": [],
@@ -2126,12 +2144,12 @@
     ],
     "funnel": [
       {
-        "count": 367,
+        "count": 370,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 156,
+        "count": 158,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -2189,7 +2207,7 @@
       },
       {
         "format": "int",
-        "hint": "151 rejected in approved_strategies.json",
+        "hint": "153 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -2300,7 +2318,7 @@
     },
     "min_account": [
       {
-        "count": 300,
+        "count": 303,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -6676,6 +6694,10 @@
         "count": 2
       },
       {
+        "batch": "2026-12-25_light",
+        "count": 2
+      },
+      {
         "batch": "2026-10-31e",
         "count": 1
       },
@@ -6906,12 +6928,16 @@
       {
         "batch": "2026-12-21_CX39_CRYPTO_TESTER",
         "count": 1
+      },
+      {
+        "batch": "2026-12-25_SD05",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 180,
-      "2": 156,
-      "3": 21,
+      "1": 181,
+      "2": 157,
+      "3": 22,
       "4": 5,
       "5": 5
     },
@@ -7216,9 +7242,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-25T06:01:44.445673-05:00",
+    "built_at_et": "2026-12-25T06:15:03.040319-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-25T11:01:44Z",
+    "generated_at": "2026-12-25T11:15:03Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7240,9 +7266,9 @@
         "status": "ok"
       },
       {
-        "bytes": 132814,
+        "bytes": 135166,
         "path": "approved_strategies.json",
-        "sha256": "a61434ec2eee95017349e1c1a5afd1379448c0db38b84318e02d277a21da5871",
+        "sha256": "11554c5d14aa6707ddeab3dfd99e903e3f440f067a38a59043a247cfb5687cc5",
         "status": "ok"
       },
       {
@@ -7306,15 +7332,15 @@
         "status": "ok"
       },
       {
-        "bytes": 255500,
+        "bytes": 256969,
         "path": "research/results_table.csv",
-        "sha256": "b927d29471f233aebe287f16ad50fe660cdc50b5626d4380fe9ec3a22b520f2a",
+        "sha256": "e6e49d2cacfffddad5e1edc0717a1a2af1891c2ae4711aff6ea1701ebe611662",
         "status": "ok"
       },
       {
-        "bytes": 49066,
+        "bytes": 50363,
         "path": "research/queue.md",
-        "sha256": "ac77be4a0ce4554042338ec19271c4942c3df6b7a3c464a0a149eda253d8303b",
+        "sha256": "ac37d1c3f56265acb84cd9effe291fc51c78957ec09781351e5b390b3d6993cf",
         "status": "ok"
       },
       {
@@ -14768,7 +14794,7 @@
       "prescreen_fail": 20,
       "prescreen_other": 1,
       "prescreen_pass": 0,
-      "queued_for_friday": 17
+      "queued_for_friday": 16
     },
     "issues": [],
     "paper_approved": [
@@ -15171,19 +15197,6 @@
     "prescreen_pass": [],
     "prescreen_updated_at": "2026-12-21T08:03:05-05:00",
     "queued_for_friday": [
-      {
-        "asset_class": "stocks_etf",
-        "description": "Trend-gated inverse-vol cross-asset rotation on 12 100% ex-burned ETFs (ITOT/IJR/VUG/VTV/SMH/IBB/ITA/EWA/EWC/EWT/TIP/LQD; 0 burned-25 overlap, 0 prior holdout_log mentions), monthly rebalance + daily…",
-        "family": null,
-        "id": "SD05",
-        "prescreen_check": "PASS",
-        "queued_at": "2026-12-22 00:38 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SD05.md",
-        "status": "SPEC_WRITTEN",
-        "tag": null,
-        "target": "STOCKS_ETF_TESTER"
-      },
       {
         "asset_class": "crypto",
         "description": "Family: Crypto_MultiHorizon_Donchian_Ensemble (N=14). 9-Horizon Donchian Channel Ensemble (5..360d) with Ratcheting Mid-Band Trailing Stop & 90d Vol Scaling (Zarattini-Pagani-Barbon 2025, SSRN 520990…",
@@ -15727,7 +15740,7 @@
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAUSED": 1,
-      "REJECT": 151
+      "REJECT": 153
     },
     "approvals": [
       {
@@ -16977,6 +16990,22 @@
         "id": "SE68",
         "live_eligible": false,
         "name": "Quantpedia IBS skip-the-euphoria overlay on 15 global equity ETFs (long unless IBS>=0.80, then cash; same-close fills)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:13:42-05:00",
+        "decision": "REJECT",
+        "id": "CX40",
+        "live_eligible": false,
+        "name": "Multi-horizon Donchian ensemble on BTC/ETH (vol-scaled sleeves; light-mode harness approx + vol-scaled supplement)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:13:42-05:00",
+        "decision": "REJECT",
+        "id": "CX41",
+        "live_eligible": false,
+        "name": "Risk-managed TSMOM with hysteresis on BTC/ETH (vol-scaled sleeves; light-mode harness approx + vol-scaled supplement)"
       }
     ],
     "calculation_notes": [
