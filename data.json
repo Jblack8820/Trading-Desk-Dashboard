@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-25T06:55:04.444277-05:00",
-  "content_hash": "c8814f67d392fa9aa9a64b8ea0e1b74b8b8337afaedefe12ca788690980db2be",
+  "built_at": "2026-12-25T07:29:00.896727-05:00",
+  "content_hash": "29cde0a66e11bdf1ea2199ed7568af694ad32e23589631d0d63d3983a66901a5",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7449,9 +7449,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-25T06:55:04.444277-05:00",
+    "built_at_et": "2026-12-25T07:29:00.896727-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-25T11:55:04Z",
+    "generated_at": "2026-12-25T12:29:00Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -15797,13 +15797,13 @@
     },
     "next_expected_trade_note": "Earliest future calendar-scheduled paper event recorded on the desk (watch_levels.json calendar windows, scheduled rebalances). Price-triggered entries (breakout/band levels) have no scheduled time and are not treated as scheduled trades. null = nothing scheduled.",
     "next_testing_window": {
-      "end_iso": "2026-12-25T07:20:00-05:00",
-      "end_utc": "2026-12-25T12:20:00Z",
-      "in_window_now": true,
-      "label": "Fri Dec 25, 6:00-7:20 AM EST",
+      "end_iso": "2027-01-01T07:20:00-05:00",
+      "end_utc": "2027-01-01T12:20:00Z",
+      "in_window_now": false,
+      "label": "Fri Jan 1, 6:00-7:20 AM EST",
       "source": "USAGE_RULES.md: testers run testing only starting Friday at 6:00 AM ET (before the ~7:29 AM ET weekly usage reset). 7:20 AM end as specified for the dashboard.",
-      "start_iso": "2026-12-25T06:00:00-05:00",
-      "start_utc": "2026-12-25T11:00:00Z",
+      "start_iso": "2027-01-01T06:00:00-05:00",
+      "start_utc": "2027-01-01T11:00:00Z",
       "timezone": "America/New_York"
     },
     "upcoming_scheduled": [
