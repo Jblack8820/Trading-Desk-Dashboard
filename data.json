@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25 06:35:03 ET",
+  "as_of": "2026-12-25 08:33:26 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-25T08:05:06.118242-05:00",
-  "content_hash": "2b963b24943f8b8a9bdc2f85d7596b79d12a2d38d0ae061c2cf71a245b5c4666",
+  "built_at": "2026-12-25T08:35:01.865867-05:00",
+  "content_hash": "438fd0cc8f1dabd3779b7613df75d0644b74b41c40f0122cd204cc13cef8bd7e",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -2221,7 +2221,7 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-25 06:35:03 ET",
+    "as_of": "2026-12-25 08:33:26 ET",
     "as_of_source": "watch_levels.json generated_at",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
@@ -2258,7 +2258,7 @@
         "source": "risk_decisions.json"
       },
       {
-        "as_of": "2026-12-25T06:35:03.878141-05:00",
+        "as_of": "2026-12-25T08:33:26.706299-05:00",
         "label": "Watch levels",
         "source": "watch_levels.json"
       },
@@ -7283,7 +7283,7 @@
     "usage_source": "USAGE_RULES.md",
     "watcher": {
       "freshness": "recent",
-      "generated_at": "2026-12-25T06:35:03.878141-05:00",
+      "generated_at": "2026-12-25T08:33:26.706299-05:00",
       "level_count": 9,
       "levels": [
         {
@@ -7449,9 +7449,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-25T08:05:06.118242-05:00",
+    "built_at_et": "2026-12-25T08:35:01.865867-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-25T13:05:06Z",
+    "generated_at": "2026-12-25T13:35:01Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7481,7 +7481,7 @@
       {
         "bytes": 15631,
         "path": "watch_levels.json",
-        "sha256": "9c05255591870f787d28c708dd24e2e67e4acbbe7bf0919974c67bc6309ea1b3",
+        "sha256": "46cd17026c82a67267cff861d2933d32dba03a58222a41872b92b1f7a03da386",
         "status": "ok"
       },
       {
@@ -17678,12 +17678,12 @@
     "watch": {
       "coverage_complete": null,
       "freshness": {
-        "et": "2026-12-25T06:35:03.878141-05:00",
-        "source": "2026-12-25T06:35:03.878141-05:00",
+        "et": "2026-12-25T08:33:26.706299-05:00",
+        "source": "2026-12-25T08:33:26.706299-05:00",
         "status": "recent"
       },
       "gaps": null,
-      "generated_at": "2026-12-25T06:35:03.878141-05:00",
+      "generated_at": "2026-12-25T08:33:26.706299-05:00",
       "levels": [
         {
           "bar": "daily_close",
