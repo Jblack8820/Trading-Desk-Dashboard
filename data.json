@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-25T07:56:38.619939-05:00",
-  "content_hash": "8fee2d16487c3182c7218560ae902d8f500acb1ebc0a47a2880d8c68c4abf65c",
+  "built_at": "2026-12-25T08:05:06.118242-05:00",
+  "content_hash": "2b963b24943f8b8a9bdc2f85d7596b79d12a2d38d0ae061c2cf71a245b5c4666",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7449,9 +7449,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-25T07:56:38.619939-05:00",
+    "built_at_et": "2026-12-25T08:05:06.118242-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-25T12:56:38Z",
+    "generated_at": "2026-12-25T13:05:06Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7545,9 +7545,9 @@
         "status": "ok"
       },
       {
-        "bytes": 56214,
+        "bytes": 59770,
         "path": "research/queue.md",
-        "sha256": "53afbe0b746fbaf4470b9aa0d6d6038aa093acc65324535f15571d654ff5e6a6",
+        "sha256": "1c79366cce93e2b039acfb8745cae8c938ca2200ee7042002827e5284f8622c0",
         "status": "ok"
       },
       {
@@ -15001,7 +15001,7 @@
       "prescreen_fail": 20,
       "prescreen_other": 1,
       "prescreen_pass": 0,
-      "queued_for_friday": 2
+      "queued_for_friday": 6
     },
     "issues": [],
     "paper_approved": [
@@ -15441,6 +15441,58 @@
         "status": "QUEUED",
         "tag": "RUN_LIGHT",
         "target": "CRYPTO_TESTER"
+      },
+      {
+        "asset_class": "crypto",
+        "description": "Family: Crypto_VolatilityAdaptive_KAMA_Trend (N=14). Volatility-Adaptive KAMA(20,2,30) Trend with 1% Hysteresis & 30d Vol Sizing (Karassavidis 2025, SSRN 5821842; Habeli et al. 2025, SSRN 5090097) on…",
+        "family": "Crypto_VolatilityAdaptive_KAMA_Trend",
+        "id": "CX42",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-25 08:03 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/CX42.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "CRYPTO_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: RiskParity_TrendFiltered_Core3_ETF (N=12). Trend-Filtered Inverse-Vol Risk Parity (Asness-Frazzini-Pedersen 2012 FAJ, SSRN 1986646 + Faber 2007 200d SMA) on 100% ex-burned VTI/IEF/IAU, monthl…",
+        "family": "RiskParity_TrendFiltered_Core3_ETF",
+        "id": "SE78",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-25 08:03 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE78.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: Equity_FactorMomentum_SmartBeta_ETF (N=12). Smart-Beta Equity Factor Momentum Rotation (Gupta-Kelly 2019 JPM / AQR; Ehsani-Linnainmaa 2022 JF) on 100% ex-burned MTUM/QUAL/VLUE/USMV/SIZE/SCHD,…",
+        "family": "Equity_FactorMomentum_SmartBeta_ETF",
+        "id": "SE79",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-25 08:03 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE79.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: Calendar_TurnOfMonth_Flow_ETF (N=11). Turn-of-the-Month Institutional Payday Flow Effect (Lakonishok-Smidt 1988 RFS; McConnell-Xu 2008 FAJ; Quantpedia) on 100% ex-burned VTI, long close T-2 t…",
+        "family": "Calendar_TurnOfMonth_Flow_ETF",
+        "id": "SE80",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-25 08:03 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE80.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
       }
     ],
     "sources": [
