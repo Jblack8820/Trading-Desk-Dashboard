@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-25T06:15:03.040319-05:00",
-  "content_hash": "ba56ed8d06665d1022a52acfe8976c3909a8a27aacf6d369152d2f5004583b7e",
+  "built_at": "2026-12-25T06:20:04.020987-05:00",
+  "content_hash": "c9be3c76b9dc5460236761d0754d201beb10b5005488d38a96770c68f8ebb78f",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -2105,9 +2105,9 @@
       "tested": {
         "Crypto": 102,
         "Options": 27,
-        "Stocks & ETFs": 241
+        "Stocks & ETFs": 244
       },
-      "tested_total": 370
+      "tested_total": 373
     },
     "deterioration": {
       "flagged": [],
@@ -2144,7 +2144,7 @@
     ],
     "funnel": [
       {
-        "count": 370,
+        "count": 373,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
@@ -2318,7 +2318,7 @@
     },
     "min_account": [
       {
-        "count": 303,
+        "count": 306,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -6932,11 +6932,23 @@
       {
         "batch": "2026-12-25_SD05",
         "count": 1
+      },
+      {
+        "batch": "2026-12-25_SE72",
+        "count": 1
+      },
+      {
+        "batch": "2026-12-25_SE74",
+        "count": 1
+      },
+      {
+        "batch": "2026-12-25_SE73",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 181,
-      "2": 157,
+      "1": 183,
+      "2": 158,
       "3": 22,
       "4": 5,
       "5": 5
@@ -7242,9 +7254,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-25T06:15:03.040319-05:00",
+    "built_at_et": "2026-12-25T06:20:04.020987-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-25T11:15:03Z",
+    "generated_at": "2026-12-25T11:20:04Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7332,15 +7344,15 @@
         "status": "ok"
       },
       {
-        "bytes": 256969,
+        "bytes": 258976,
         "path": "research/results_table.csv",
-        "sha256": "e6e49d2cacfffddad5e1edc0717a1a2af1891c2ae4711aff6ea1701ebe611662",
+        "sha256": "a5be9f1c9f7504fa36900ca961fb4886bbc0127609d645e4f45590508a231f54",
         "status": "ok"
       },
       {
-        "bytes": 50363,
+        "bytes": 51994,
         "path": "research/queue.md",
-        "sha256": "ac37d1c3f56265acb84cd9effe291fc51c78957ec09781351e5b390b3d6993cf",
+        "sha256": "8fd81c20b934c9afd76aee3a223bb98ca1546d622d2a42667da8d94365d9dc3e",
         "status": "ok"
       },
       {
@@ -14794,7 +14806,7 @@
       "prescreen_fail": 20,
       "prescreen_other": 1,
       "prescreen_pass": 0,
-      "queued_for_friday": 16
+      "queued_for_friday": 13
     },
     "issues": [],
     "paper_approved": [
@@ -15209,45 +15221,6 @@
         "status": "QUEUED",
         "tag": "RUN_LIGHT",
         "target": "CRYPTO_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: VRP_DualVIX_TermStructure (N=14). Dual VIX Signal VRP Harvesting (Zarattini-Mele-Aziz 2025, SSRN 5316487 / QC #21143) on 100% ex-burned SVXY/VIXM/VTI (signals ^VIX, ^VIX3M)",
-        "family": "VRP_DualVIX_TermStructure",
-        "id": "SE72",
-        "prescreen_check": "PASS",
-        "queued_at": "2026-12-22 07:56 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE72.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: CrossAsset_GoldTreasury_Regime (N=12). Cross-Asset Gold-Treasury Joint Momentum Regime (Vojtko / Quantpedia #1235, Jan 2026) on 100% ex-burned IAU conditioned on IEF (6M primary, monthly reba…",
-        "family": "CrossAsset_GoldTreasury_Regime",
-        "id": "SE73",
-        "prescreen_check": "PASS",
-        "queued_at": "2026-12-22 07:56 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE73.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: CrossAsset_CTA_TSMOM_ETF (N=14). Diversified 4-Asset-Class CTA Multi-Horizon TSMOM Proxy (Moskowitz-Ooi-Pedersen 2012, SSRN 2089463 / Quantpedia Jan 2024) on 10 100% ex-burned ETFs (VTI/VWO/V…",
-        "family": "CrossAsset_CTA_TSMOM_ETF",
-        "id": "SE74",
-        "prescreen_check": "PASS",
-        "queued_at": "2026-12-22 07:56 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE74.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
       },
       {
         "asset_class": "crypto",
