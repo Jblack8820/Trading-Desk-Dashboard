@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-25T06:40:05.414012-05:00",
-  "content_hash": "ff3b5d4181d8ed8f7ebd7842b0c035937499db7292f144f1d72b963780f222ed",
+  "built_at": "2026-12-25T06:50:04.280160-05:00",
+  "content_hash": "7f6c0a97f33f885e8ced6d27d15993526c6cecdf6d839488f73e381bf03e9bc1",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -2186,10 +2186,10 @@
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
         "Crypto": 102,
-        "Options": 27,
-        "Stocks & ETFs": 249
+        "Options": 31,
+        "Stocks & ETFs": 251
       },
-      "tested_total": 378
+      "tested_total": 384
     },
     "deterioration": {
       "flagged": [],
@@ -2226,7 +2226,7 @@
     ],
     "funnel": [
       {
-        "count": 378,
+        "count": 384,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
@@ -2400,7 +2400,7 @@
     },
     "min_account": [
       {
-        "count": 311,
+        "count": 317,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -6780,6 +6780,10 @@
         "count": 2
       },
       {
+        "batch": "2026-12-25_OPT_prescreen",
+        "count": 2
+      },
+      {
         "batch": "2026-10-31e",
         "count": 1
       },
@@ -7046,10 +7050,26 @@
       {
         "batch": "2026-12-25_SD07",
         "count": 1
+      },
+      {
+        "batch": "2026-12-25_SD09",
+        "count": 1
+      },
+      {
+        "batch": "2026-12-25_SD08",
+        "count": 1
+      },
+      {
+        "batch": "2026-12-25_OPT04",
+        "count": 1
+      },
+      {
+        "batch": "2026-12-25_OPT03",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 187,
+      "1": 189,
       "2": 159,
       "3": 22,
       "4": 5,
@@ -7375,9 +7395,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-25T06:40:05.414012-05:00",
+    "built_at_et": "2026-12-25T06:50:04.280160-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-25T11:40:05Z",
+    "generated_at": "2026-12-25T11:50:04Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7465,15 +7485,15 @@
         "status": "ok"
       },
       {
-        "bytes": 262431,
+        "bytes": 265102,
         "path": "research/results_table.csv",
-        "sha256": "19787d39fdaf6d9d12ddf70f4750c1813915c8850036e43958e46aea3c377e0d",
+        "sha256": "bf9d4673d479842a507471a639178a5b5a574e53ee9d89f619e207b9f9546c10",
         "status": "ok"
       },
       {
-        "bytes": 54765,
+        "bytes": 56214,
         "path": "research/queue.md",
-        "sha256": "3518901508a7af570183f4d7d3db4e3a48e824a6db804490650ee3867ed672a6",
+        "sha256": "53afbe0b746fbaf4470b9aa0d6d6038aa093acc65324535f15571d654ff5e6a6",
         "status": "ok"
       },
       {
@@ -14927,7 +14947,7 @@
       "prescreen_fail": 20,
       "prescreen_other": 1,
       "prescreen_pass": 0,
-      "queued_for_friday": 8
+      "queued_for_friday": 2
     },
     "issues": [],
     "paper_approved": [
@@ -15367,84 +15387,6 @@
         "status": "QUEUED",
         "tag": "RUN_LIGHT",
         "target": "CRYPTO_TESTER"
-      },
-      {
-        "asset_class": "options",
-        "description": "Family: Options_IV_RV_TermStructure_LongCall (N=12). IV-RV Spread & Vol Term-Structure Single-Leg Long Call (Goyal & Saretto 2009 JFE / Vasquez 2017 JFQA SSRN 1944298) on 8 100% ex-burned affordable…",
-        "family": "Options_IV_RV_TermStructure_LongCall",
-        "id": "OPT01",
-        "prescreen_check": null,
-        "queued_at": "2026-12-24 08:03 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/OPT01.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "OPTIONS_TESTER"
-      },
-      {
-        "asset_class": "options",
-        "description": "Family: Options_OpEx_Gamma_LongCall (N=12). Option-Expiration Week (OpEx) Gamma-Unwind Single-Leg Long Call (Stivers & Sun 2013 JFM / Quantpedia / Elms 2025 SSRN 6564078) on ex-burned VTI ($1000+ tie…",
-        "family": "Options_OpEx_Gamma_LongCall",
-        "id": "OPT02",
-        "prescreen_check": null,
-        "queued_at": "2026-12-24 08:03 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/OPT02.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "OPTIONS_TESTER"
-      },
-      {
-        "asset_class": "options",
-        "description": "Family: Options_VolRegime_CrisisAlpha_LongPut (N=12). Volatility-Regime Conditional Crisis-Alpha Single-Leg Long Put (Guo & Loeper 2020 SSRN 3688843 / Harvey et al. 2019 JPM) on ex-burned VTI ($500-1…",
-        "family": "Options_VolRegime_CrisisAlpha_LongPut",
-        "id": "OPT03",
-        "prescreen_check": null,
-        "queued_at": "2026-12-24 08:03 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/OPT03.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "OPTIONS_TESTER"
-      },
-      {
-        "asset_class": "options",
-        "description": "Family: Options_PreEarnings_Drift_LongCall (N=12). Pre-Earnings IV Expansion & Drift Single-Leg Long Call (Gao, Xing & Zhang 2018 JFQA SSRN 2204549 / Frazzini & Lamont 2007) on 12 liquid affordable S…",
-        "family": "Options_PreEarnings_Drift_LongCall",
-        "id": "OPT04",
-        "prescreen_check": null,
-        "queued_at": "2026-12-24 08:03 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/OPT04.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "OPTIONS_TESTER"
-      },
-      {
-        "asset_class": "options",
-        "description": "Family: Options_SCHD_UpsideSpikeReversal_LongPut (N>=30). Bearish single-leg long put on SCHD after a 20-session upside spike (>2.0x RV60-scaled), 30-75 DTE ~0.50d put, exit after 20 sessions or at 1…",
-        "family": "Options_SCHD_UpsideSpikeReversal_LongPut",
-        "id": "SD08",
-        "prescreen_check": null,
-        "queued_at": "2026-12-24 19:12 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SD08.md",
-        "status": "QUEUED",
-        "tag": null,
-        "target": "OPTIONS_TESTER"
-      },
-      {
-        "asset_class": "options",
-        "description": "Family: Options_SCHD_Trend_LongDatedCall (N>=60). Long-dated single-leg long call on SCHD, enter when close > SMA200, 90-180 DTE (target 120) ~0.50d call, exit on close < SMA200 or 45 DTE, exactly 1…",
-        "family": "Options_SCHD_Trend_LongDatedCall",
-        "id": "SD09",
-        "prescreen_check": null,
-        "queued_at": "2026-12-24 19:12 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SD09.md",
-        "status": "QUEUED",
-        "tag": null,
-        "target": "OPTIONS_TESTER"
       }
     ],
     "sources": [
