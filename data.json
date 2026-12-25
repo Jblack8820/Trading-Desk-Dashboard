@@ -235,9 +235,9 @@
     "series": {
       "BTC": {
         "base_close": 77198.210938,
-        "carried_forward_points": 0,
+        "carried_forward_points": 1,
         "error": null,
-        "fetched_at": "2026-12-24T18:35:05.018727-05:00",
+        "fetched_at": "2026-12-24T20:31:12.007163-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -395,22 +395,24 @@
             "return_pct": -39.1193
           },
           {
-            "bar_date": "2026-12-24",
-            "close": 49224.410156,
+            "bar_date": "2026-12-23",
+            "close": 46998.785156,
             "date": "2026-12-24",
-            "index": 63.7637,
-            "return_pct": -36.2363
+            "index": 60.8807,
+            "return_pct": -39.1193
           }
         ],
         "status": "ok",
         "symbol": "BTC-USD",
-        "validation_issues": []
+        "validation_issues": [
+          "BTC-USD: dropped 1 bars with missing/non-finite/non-positive close or bad timestamp"
+        ]
       },
       "SPY": {
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-24T18:35:05.018727-05:00",
+        "fetched_at": "2026-12-24T20:31:12.007163-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -569,15 +571,17 @@
           },
           {
             "bar_date": "2026-12-24",
-            "close": 740.22998,
+            "close": 740.23,
             "date": "2026-12-24",
-            "index": 98.2696,
-            "return_pct": -1.7304
+            "index": 98.2697,
+            "return_pct": -1.7303
           }
         ],
         "status": "ok",
         "symbol": "SPY",
-        "validation_issues": []
+        "validation_issues": [
+          "SPY: 2026-12-24 close was null in daily bars; used meta.regularMarketPrice for that session"
+        ]
       }
     },
     "source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com), daily bars, adjusted close when present; cached under routinize/cache/dashboard_benchmarks with a 45-minute TTL",
@@ -589,8 +593,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-24T19:15:02.146474-05:00",
-  "content_hash": "4e50f7db62496d018c94b810a09e54c1cfae1658d8a26443297ef46e1309f252",
+  "built_at": "2026-12-24T20:31:12.007163-05:00",
+  "content_hash": "fcaedb99f2cfe4e18e17acc1b4c9f44a74abc83133022b2ab986681e4e3f323a",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7216,9 +7220,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-24T19:15:02.146474-05:00",
+    "built_at_et": "2026-12-24T20:31:12.007163-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-25T00:15:02Z",
+    "generated_at": "2026-12-25T01:31:12Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
