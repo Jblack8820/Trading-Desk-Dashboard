@@ -237,7 +237,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-25T06:10:03.404766-05:00",
+        "fetched_at": "2026-12-25T06:55:04.444277-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -410,7 +410,7 @@
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-25T06:10:03.404766-05:00",
+        "fetched_at": "2026-12-25T06:55:04.444277-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-25T06:50:04.280160-05:00",
-  "content_hash": "7f6c0a97f33f885e8ced6d27d15993526c6cecdf6d839488f73e381bf03e9bc1",
+  "built_at": "2026-12-25T06:55:04.444277-05:00",
+  "content_hash": "c8814f67d392fa9aa9a64b8ea0e1b74b8b8337afaedefe12ca788690980db2be",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -610,7 +610,7 @@
       "PAPER_APPROVED": 4,
       "PAPER_INCUBATION": 1,
       "PAUSED": 1,
-      "REJECT": 161
+      "REJECT": 167
     },
     "approval_status": [
       {
@@ -2165,6 +2165,60 @@
         "live_eligible": false,
         "name": "Multi-Asset TSMOM & Volatility-Targeted Risk Parity (10 Ex-Burned ETFs)",
         "score": 1
+      },
+      {
+        "category": "Options",
+        "decided_at": "2026-12-25T06:51:14-05:00",
+        "decision": "REJECT",
+        "id": "SD09",
+        "live_eligible": false,
+        "name": "SCHD trend-gated 90-180 DTE long call (single-leg options)",
+        "score": 1
+      },
+      {
+        "category": "Options",
+        "decided_at": "2026-12-25T06:51:14-05:00",
+        "decision": "REJECT",
+        "id": "SD08",
+        "live_eligible": false,
+        "name": "SCHD upside-spike reversal 30-75 DTE long put (single-leg options)",
+        "score": 1
+      },
+      {
+        "category": "Options",
+        "decided_at": "2026-12-25T06:51:14-05:00",
+        "decision": "REJECT",
+        "id": "OPT01",
+        "live_eligible": false,
+        "name": "IV-RV & term-structure long call, 8 ETFs (single-leg options)",
+        "score": 1
+      },
+      {
+        "category": "Options",
+        "decided_at": "2026-12-25T06:51:14-05:00",
+        "decision": "REJECT",
+        "id": "OPT02",
+        "live_eligible": false,
+        "name": "OpEx-week gamma-unwind long call, VTI + sleeve (single-leg options)",
+        "score": 1
+      },
+      {
+        "category": "Options",
+        "decided_at": "2026-12-25T06:51:14-05:00",
+        "decision": "REJECT",
+        "id": "OPT03",
+        "live_eligible": false,
+        "name": "Vol-regime crisis-alpha long put, VTI + TQQQ/KRE/HYG (single-leg options)",
+        "score": 1
+      },
+      {
+        "category": "Options",
+        "decided_at": "2026-12-25T06:51:14-05:00",
+        "decision": "REJECT",
+        "id": "OPT04",
+        "live_eligible": false,
+        "name": "Pre-earnings drift long call, 12 S&P 500 equities (single-leg options)",
+        "score": 1
       }
     ],
     "as_of": "2026-12-25 06:35:03 ET",
@@ -2231,7 +2285,7 @@
         "source": "research/results_table.csv"
       },
       {
-        "count": 167,
+        "count": 173,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -2289,7 +2343,7 @@
       },
       {
         "format": "int",
-        "hint": "161 rejected in approved_strategies.json",
+        "hint": "167 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -7395,9 +7449,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-25T06:50:04.280160-05:00",
+    "built_at_et": "2026-12-25T06:55:04.444277-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-25T11:50:04Z",
+    "generated_at": "2026-12-25T11:55:04Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7419,9 +7473,9 @@
         "status": "ok"
       },
       {
-        "bytes": 143969,
+        "bytes": 148501,
         "path": "approved_strategies.json",
-        "sha256": "e6258522ba8dda48cc86dbebdf948f3f3ba69ae28b456a5b19bcbf93a7e963ed",
+        "sha256": "89f239fe43df633515308e9242efdd471a1353e0a65486ce50acf8674eb7f931",
         "status": "ok"
       },
       {
@@ -15797,7 +15851,7 @@
       "PAPER_APPROVED": 4,
       "PAPER_INCUBATION": 1,
       "PAUSED": 1,
-      "REJECT": 161
+      "REJECT": 167
     },
     "approvals": [
       {
@@ -17135,6 +17189,54 @@
         "id": "SD07",
         "live_eligible": false,
         "name": "Multi-Asset TSMOM & Volatility-Targeted Risk Parity (10 Ex-Burned ETFs)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:51:14-05:00",
+        "decision": "REJECT",
+        "id": "SD09",
+        "live_eligible": false,
+        "name": "SCHD trend-gated 90-180 DTE long call (single-leg options)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:51:14-05:00",
+        "decision": "REJECT",
+        "id": "SD08",
+        "live_eligible": false,
+        "name": "SCHD upside-spike reversal 30-75 DTE long put (single-leg options)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:51:14-05:00",
+        "decision": "REJECT",
+        "id": "OPT01",
+        "live_eligible": false,
+        "name": "IV-RV & term-structure long call, 8 ETFs (single-leg options)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:51:14-05:00",
+        "decision": "REJECT",
+        "id": "OPT02",
+        "live_eligible": false,
+        "name": "OpEx-week gamma-unwind long call, VTI + sleeve (single-leg options)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:51:14-05:00",
+        "decision": "REJECT",
+        "id": "OPT03",
+        "live_eligible": false,
+        "name": "Vol-regime crisis-alpha long put, VTI + TQQQ/KRE/HYG (single-leg options)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2026-12-25T06:51:14-05:00",
+        "decision": "REJECT",
+        "id": "OPT04",
+        "live_eligible": false,
+        "name": "Pre-earnings drift long call, 12 S&P 500 equities (single-leg options)"
       }
     ],
     "calculation_notes": [
