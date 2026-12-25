@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25 13:25:00 ET",
+  "as_of": "2026-12-25 14:25:55 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-25T14:01:08.211842-05:00",
-  "content_hash": "3753feea3f148bff3644a71244bc2fb22ab96d0d263a3d0a4d7761114c9b1fd0",
+  "built_at": "2026-12-25T14:25:55.297932-05:00",
+  "content_hash": "8a23dd5e3e419c912e0b68029ef2dac3e92dc6cd0961caf03453e12c70b0cd74",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -2221,7 +2221,7 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-25 13:25:00 ET",
+    "as_of": "2026-12-25 14:25:55 ET",
     "as_of_source": "mark PT-SB29-2026-10-30-001",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
@@ -2398,7 +2398,7 @@
           "id": "SB29",
           "losses": 0,
           "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
-          "open_mark_as_of": "2026-12-25 13:25:00 ET",
+          "open_mark_as_of": "2026-12-25 14:25:55 ET",
           "open_trades": 1,
           "open_unrealized_pnl_usd": -2.4708,
           "reachable_by_trade_50": true,
@@ -2532,7 +2532,7 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-25 13:25:00 ET",
+          "as_of": "2026-12-25 14:25:55 ET",
           "basket_value_usd": 77.5292,
           "freshness": "recent",
           "mark_source": "alerts/poll.log",
@@ -7451,9 +7451,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-25T14:01:08.211842-05:00",
+    "built_at_et": "2026-12-25T14:25:55.297932-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-25T19:01:08Z",
+    "generated_at": "2026-12-25T19:25:55Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7659,14 +7659,14 @@
         }
       ],
       "mark": {
-        "as_of": "2026-12-25 13:25:00 ET",
+        "as_of": "2026-12-25 14:25:55 ET",
         "basket_value_usd": 77.5292,
         "leg_prices": {
           "GLD": 332.44,
           "SPY": 740.23,
           "TLT": 79.67
         },
-        "mark_as_of": "2026-12-25 13:25:00 ET",
+        "mark_as_of": "2026-12-25 14:25:55 ET",
         "mark_source": "alerts/poll.log",
         "price_kind": "official_close",
         "price_source": "alerts poller output",
@@ -7676,8 +7676,8 @@
         "unrealized_pnl_usd": -2.4708
       },
       "mark_freshness": {
-        "et": "2026-12-25T13:25:00-05:00",
-        "source": "2026-12-25 13:25:00 ET",
+        "et": "2026-12-25T14:25:55-05:00",
+        "source": "2026-12-25 14:25:55 ET",
         "status": "recent"
       },
       "mode": "paper",
@@ -17357,14 +17357,14 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-25 13:25:00 ET",
+          "as_of": "2026-12-25 14:25:55 ET",
           "basket_value_usd": 77.5292,
           "leg_prices": {
             "GLD": 332.44,
             "SPY": 740.23,
             "TLT": 79.67
           },
-          "mark_as_of": "2026-12-25 13:25:00 ET",
+          "mark_as_of": "2026-12-25 14:25:55 ET",
           "mark_source": "alerts/poll.log",
           "price_kind": "official_close",
           "price_source": "alerts poller output",
@@ -17374,8 +17374,8 @@
           "unrealized_pnl_usd": -2.4708
         },
         "mark_freshness": {
-          "et": "2026-12-25T13:25:00-05:00",
-          "source": "2026-12-25 13:25:00 ET",
+          "et": "2026-12-25T14:25:55-05:00",
+          "source": "2026-12-25 14:25:55 ET",
           "status": "recent"
         },
         "mode": "paper",
