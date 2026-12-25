@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-25T06:25:04.439804-05:00",
-  "content_hash": "4f03eff591f9679ee2a94b474eedd6211e2566b09d60f31f5f212d4104552a65",
+  "built_at": "2026-12-25T06:30:05.721443-05:00",
+  "content_hash": "b694aeaafd7906bf2a5c40148cce61dee5f98f3aa32cd01c8bf035b358186587",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -2105,9 +2105,9 @@
       "tested": {
         "Crypto": 102,
         "Options": 27,
-        "Stocks & ETFs": 247
+        "Stocks & ETFs": 249
       },
-      "tested_total": 376
+      "tested_total": 378
     },
     "deterioration": {
       "flagged": [],
@@ -2144,7 +2144,7 @@
     ],
     "funnel": [
       {
-        "count": 376,
+        "count": 378,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
@@ -2318,7 +2318,7 @@
     },
     "min_account": [
       {
-        "count": 309,
+        "count": 311,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -6956,10 +6956,18 @@
       {
         "batch": "2026-12-25_SE75",
         "count": 1
+      },
+      {
+        "batch": "2026-12-25_SD06",
+        "count": 1
+      },
+      {
+        "batch": "2026-12-25_SD07",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 185,
+      "1": 187,
       "2": 159,
       "3": 22,
       "4": 5,
@@ -7266,9 +7274,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-25T06:25:04.439804-05:00",
+    "built_at_et": "2026-12-25T06:30:05.721443-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-25T11:25:04Z",
+    "generated_at": "2026-12-25T11:30:05Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7356,15 +7364,15 @@
         "status": "ok"
       },
       {
-        "bytes": 261024,
+        "bytes": 262431,
         "path": "research/results_table.csv",
-        "sha256": "4b11489ad09c5bc657deb1ed064608f5a1f1216bd7a0d3832b08bdfdcdbfdd53",
+        "sha256": "19787d39fdaf6d9d12ddf70f4750c1813915c8850036e43958e46aea3c377e0d",
         "status": "ok"
       },
       {
-        "bytes": 53657,
+        "bytes": 54765,
         "path": "research/queue.md",
-        "sha256": "ce03a43467781191d1009f1bdfaba6bc69ce2efbdd9fbff137f3ca30d4723b21",
+        "sha256": "3518901508a7af570183f4d7d3db4e3a48e824a6db804490650ee3867ed672a6",
         "status": "ok"
       },
       {
@@ -14818,7 +14826,7 @@
       "prescreen_fail": 20,
       "prescreen_other": 1,
       "prescreen_pass": 0,
-      "queued_for_friday": 10
+      "queued_for_friday": 8
     },
     "issues": [],
     "paper_approved": [
@@ -15248,19 +15256,6 @@
         "target": "CRYPTO_TESTER"
       },
       {
-        "asset_class": "stocks_etf",
-        "description": "Family: Canary_DualRegime_InvVol_ETF (N=9). Canary-gated dual-regime inverse-vol allocation (VAA/SB29 lineage) on 12 100% ex-burned, 0-mention ETFs (SPTM VO VB VGT VHT VIG offensive, TLH IEI BSV defe…",
-        "family": "Canary_DualRegime_InvVol_ETF",
-        "id": "SD06",
-        "prescreen_check": null,
-        "queued_at": "2026-12-23 09:29 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SD06.md",
-        "status": "QUEUED",
-        "tag": null,
-        "target": "STOCKS_ETF_TESTER"
-      },
-      {
         "asset_class": "options",
         "description": "Family: Options_IV_RV_TermStructure_LongCall (N=12). IV-RV Spread & Vol Term-Structure Single-Leg Long Call (Goyal & Saretto 2009 JFE / Vasquez 2017 JFQA SSRN 1944298) on 8 100% ex-burned affordable…",
         "family": "Options_IV_RV_TermStructure_LongCall",
@@ -15311,19 +15306,6 @@
         "status": "QUEUED",
         "tag": "RUN_LIGHT",
         "target": "OPTIONS_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: MultiAsset_TSMOM_RiskParity_ETF (N=11). Multi-Asset Time-Series Momentum & Volatility-Targeted Risk Parity (SB29 + SB26/CX06B lineage) on 10 100% ex-burned orthogonal ETFs (IVV IJH VEA VDE VP…",
-        "family": "MultiAsset_TSMOM_RiskParity_ETF",
-        "id": "SD07",
-        "prescreen_check": null,
-        "queued_at": "2026-12-24 09:28 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SD07.md",
-        "status": "QUEUED",
-        "tag": null,
-        "target": "STOCKS_ETF_TESTER"
       },
       {
         "asset_class": "options",
