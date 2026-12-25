@@ -237,7 +237,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-25T16:31:25.542734-05:00",
+        "fetched_at": "2026-12-25T17:27:41.021648-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -410,7 +410,7 @@
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-25T16:31:25.542734-05:00",
+        "fetched_at": "2026-12-25T17:27:41.021648-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-25T16:31:25.542734-05:00",
-  "content_hash": "cc3776137a95e93d4f9ed37628774d6d76adc6ca1d46e16f0ea65859da1559c9",
+  "built_at": "2026-12-25T17:27:41.021648-05:00",
+  "content_hash": "b6f32d95ec5ffed0ea71761aee58088a73fb5d69e271a4579e1a83cf4b12f6ee",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7451,9 +7451,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-25T16:31:25.542734-05:00",
+    "built_at_et": "2026-12-25T17:27:41.021648-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-25T21:31:25Z",
+    "generated_at": "2026-12-25T22:27:41Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
