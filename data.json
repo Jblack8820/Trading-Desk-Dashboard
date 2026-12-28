@@ -589,8 +589,8 @@
     "sha256": "145be124baa1a7c2ab7d428963b3e6301ee61941236628a320c542ce8670606e",
     "status": "ok"
   },
-  "built_at": "2026-12-28T07:33:17.518695-05:00",
-  "content_hash": "52cd2bd0b160bda9f5aed25b86fc50f9fccabd4efd72d85ba1cb9f3100214136",
+  "built_at": "2026-12-28T08:05:05.739751-05:00",
+  "content_hash": "e4fb89a23d7e30febbdca65e832561bb2d35e14653909b012cbd2b447e992d3d",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7451,9 +7451,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-28T07:33:17.518695-05:00",
+    "built_at_et": "2026-12-28T08:05:05.739751-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-28T12:33:17Z",
+    "generated_at": "2026-12-28T13:05:05Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7547,9 +7547,9 @@
         "status": "ok"
       },
       {
-        "bytes": 59770,
+        "bytes": 61941,
         "path": "research/queue.md",
-        "sha256": "1c79366cce93e2b039acfb8745cae8c938ca2200ee7042002827e5284f8622c0",
+        "sha256": "e3af26167143028c29289442aa9b3f3c7667c457693b26dc90e86658272da760",
         "status": "ok"
       },
       {
@@ -15003,7 +15003,7 @@
       "prescreen_fail": 20,
       "prescreen_other": 1,
       "prescreen_pass": 0,
-      "queued_for_friday": 6
+      "queued_for_friday": 8
     },
     "issues": [],
     "paper_approved": [
@@ -15492,6 +15492,32 @@
         "queued_at": "2026-12-25 08:03 ET",
         "source": "research/queue.md",
         "spec": "research/specs/SE80.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: Calendar_Halloween_SellInMay_ETF (N=14 + prior NB10 variants). International Halloween / Sell-in-May (Bouman-Jacobsen 2002 AER; Jacobsen-Zhang SSRN 2154873) on 16 ex-burned ETFs (VTI + 15 cou…",
+        "family": "Calendar_Halloween_SellInMay_ETF",
+        "id": "SE81",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-28 08:01 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE81.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: Equity_SectorMomentum_Rotation_ETF (N=14 + prior NB02/NM14 variants). Industry momentum (Moskowitz-Grinblatt 1999 JF; Antonacci abs filter) on 11 ex-burned Vanguard sector ETFs (VGT/VHT/VFH/V…",
+        "family": "Equity_SectorMomentum_Rotation_ETF",
+        "id": "SE82",
+        "prescreen_check": "PASS",
+        "queued_at": "2026-12-28 08:01 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE82.md",
         "status": "QUEUED",
         "tag": "RUN_LIGHT",
         "target": "STOCKS_ETF_TESTER"
