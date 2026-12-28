@@ -246,7 +246,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-28T16:28:38.297996-05:00",
+        "fetched_at": "2026-12-28T17:15:02.930198-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -412,10 +412,10 @@
           },
           {
             "bar_date": "2026-12-28",
-            "close": 48810.730469,
+            "close": 48636.738281,
             "date": "2026-12-28",
-            "index": 63.2278,
-            "return_pct": -36.7722
+            "index": 63.0024,
+            "return_pct": -36.9976
           }
         ],
         "status": "ok",
@@ -426,7 +426,7 @@
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-28T16:28:38.297996-05:00",
+        "fetched_at": "2026-12-28T17:15:02.930198-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -592,10 +592,10 @@
           },
           {
             "bar_date": "2026-12-28",
-            "close": 738.640015,
+            "close": 738.580017,
             "date": "2026-12-28",
-            "index": 98.0586,
-            "return_pct": -1.9414
+            "index": 98.0506,
+            "return_pct": -1.9494
           }
         ],
         "status": "ok",
@@ -612,8 +612,8 @@
     "sha256": "a24be99f4270ef1bcfc599c5c0961b812c53b420ac96ddcc7f6470c108ff6caf",
     "status": "ok"
   },
-  "built_at": "2026-12-28T16:45:06.733644-05:00",
-  "content_hash": "161822f0ab53ce765621e4391c7bd241be4ae6301da267335143c55bbeb0b8c6",
+  "built_at": "2026-12-28T17:15:02.930198-05:00",
+  "content_hash": "7909b94e5d0d128dab00dbb0ec9d462d2e5c1f8e7467308722bb6905c5f42999",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7464,9 +7464,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-28T16:45:06.733644-05:00",
+    "built_at_et": "2026-12-28T17:15:02.930198-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-28T21:45:06Z",
+    "generated_at": "2026-12-28T22:15:02Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
