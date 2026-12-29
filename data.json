@@ -246,7 +246,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-29T07:29:56.632279-05:00",
+        "fetched_at": "2026-12-29T08:15:22.410225-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -426,7 +426,7 @@
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-29T07:29:56.632279-05:00",
+        "fetched_at": "2026-12-29T08:15:22.410225-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -607,13 +607,13 @@
     "start_date": "2026-10-30"
   },
   "briefing_head": {
-    "head": "# Daily Briefing — Mon Dec 28, 2026 (written ~8:30 AM ET)\nSources: prefetch cache (built 08:21 ET, live/no errors) for completed Dec 24 bars; Yahoo chart API (fetched ~8:25 ET, ~10m delayed) for live futures/VIX; Reuters, Yahoo Finance, IBD, AP; Bent Pine and Newsquawk calendars.\n\n## ES/NQ bias, levels, overnight\n- **Bias: bearish-to-neutral.** Futures gapped down on the overnight US \"precision strike\" on Cuba and chip curbs (Trump will let the Export Controls Modernization Act become law unsigned; China weighing rare-earth retaliation per Reuters).\n- ES=F **7451** (-0.58% vs 7494.25), range since midnight 7443.5–7471.5. NQ=F **28009.75** (-0.93% vs 28272.5), range 27861–28096.25. VIX **17.17** (+15.9%). Prices as of ~8:12 ET.\n- ES levels: R 7471.5 / 7494–7500 (Thu close/high) · S 7457.75 (Thu RTH low) / 7443.5 (ON low). NQ: R 28096 / 28272–28390 · S 27861.\n\n## Prior day recap (Thu Dec 24, half day)\n- S&P +0.7% (AP), 2nd straight weekly gain, within 5% of its ATH. ES RTH O 7461.5 H 7499.75 L 7457.75 C 7496.5. NQ RTH C 28277 (H 28389.5).\n- Closes (cache obs Dec 24): SPY $740.23 (+0.79%), TLT $79.67 (-0.28%), GLD $332.44 (+0.34%), VIX 14.82 (-5.5%). BTC daily close Dec 27: $48,567 (-1.4%).\n\n## Desk activity\n- No new trades since Dec 23 (NC06 auto-logger TLT long, $100 paper). Open: SB29 (SPY/TLT/GLD basket), NC06 TLT. No real orders.\n\n## Strategy recap",
+    "head": "# Daily Briefing — Tue Dec 29, 2026 (written ~8:30 AM ET)\nSources: prefetch cache (built 08:15 ET, live, no errors) for the completed Dec 28 session; Yahoo chart API (fetched ~8:12 ET, ~10m delayed) for live futures and VIX; Yahoo Finance live blog (7:46 AM ET), AP; ApeWisdom API; desk events_calendar.md.\n\n## ES/NQ bias, levels, overnight\n- **Bias: neutral, slight downside lean.** Futures are little changed (Yahoo: ES -0.1%, NQ -0.3%). Trump called the Cuba strike \"phase one\", and Brent is near $90. The chip-export law is still weighing on AI names. Jan hike odds are ~82% (CME FedWatch via Yahoo).\n- ES=F **7478** (-0.03% vs 7480.25). The overnight range is 7467.25–7488. NQ=F **28134.25** (-0.18% vs 28184.75), overnight range 28064.5–28262.25. VIX **15.79** (+2.3%). Prices as of ~8:07–8:12 ET.\n- ES levels: R 7488 (ON high) / 7494–7500 · S 7467.25 (ON low) / 7441 (Mon low). NQ levels: R 28262 / 28283 · S 28064.5 / 27918.\n\n## Prior day recap (Mon Dec 28)\n- Stocks gave back some gains as Big Tech and travel names fell after the Cuba strikes (AP). ES RTH: O 7459.75, H 7485.5, L 7441, C 7481.5, so it recovered from the gap. NQ RTH: O 28085.5, H 28216.75, L 27918.25, C 28186.5.\n- Closes (cache obs Dec 28): SPY $738.58 (-0.22%), TLT $79.67 (flat), GLD $329.02 (-1.03%), VIX 15.43 (+4.1%). BTC daily close Dec 28: $48,283 (-1.4%).\n\n## Desk activity\n- No new trades since Dec 23. Open positions: SB29 (SPY/TLT/GLD basket) and NC06 TLT. No real orders.\n\n## Strategy recap",
     "path": "desk/daily_briefing.md",
-    "sha256": "a24be99f4270ef1bcfc599c5c0961b812c53b420ac96ddcc7f6470c108ff6caf",
+    "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2026-12-29T08:00:03.127174-05:00",
-  "content_hash": "f63aa02f9cc1e8de6e001f788d4db4c2d6cf8ba6752d64958917ba87af20e0a4",
+  "built_at": "2026-12-29T08:25:01.947821-05:00",
+  "content_hash": "a49f9ff84df2ad3f8d75fab15feadefca89c4a56d5ded8357ca9b59b51307b97",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -6377,7 +6377,7 @@
       }
     ],
     "regime": {
-      "briefing_head": "# Daily Briefing — Mon Dec 28, 2026 (written ~8:30 AM ET)\nSources: prefetch cache (built 08:21 ET, live/no errors) for completed Dec 24 bars; Yahoo chart API (fetched ~8:25 ET, ~10m delayed) for live futures/VIX; Reuters, Yahoo Finance, IBD, AP; Bent Pine and Newsquawk calendars.\n\n## ES/NQ bias, levels, overnight\n- **Bias: bearish-to-neutral.** Futures gapped down on the overnight US \"precision strike\" on Cuba and chip curbs (Trump will let the Export Controls Modernization Act become law unsigned; China weighing rare-earth retaliation per Reuters).\n- ES=F **7451** (-0.58% vs 7494.25), range since midnight 7443.5–7471.5. NQ=F **28009.75** (-0.93% vs 28272.5), range 27861–28096.25. VIX **17.17** (+15.9%). Prices as of ~8:12 ET.\n- ES levels: R 7471.5 / 7494–7500 (Thu close/high) · S 7457.75 (Thu RTH low) / 7443.5 (ON low). NQ: R 28096 / 28272–28390 · S 27861.\n\n## Prior day recap (Thu Dec 24, half day)\n- S&P +0.7% (AP), 2nd straight weekly gain, within 5% of its ATH. ES RTH O 7461.5 H 7499.75 L 7457.75 C 7496.5. NQ RTH C 28277 (H 28389.5).\n- Closes (cache obs Dec 24): SPY $740.23 (+0.79%), TLT $79.67 (-0.28%), GLD $332.44 (+0.34%), VIX 14.82 (-5.5%). BTC daily close Dec 27: $48,567 (-1.4%).\n\n## Desk activity\n- No new trades since Dec 23 (NC06 auto-logger TLT long, $100 paper). Open: SB29 (SPY/TLT/GLD basket), NC06 TLT. No real orders.\n\n## Strategy recap\n| Strategy | Mode | Trades | W/L | Realized | Unrealized | Flag |\n|---|---|---|---|---|---|---|\n| SB29 risk-premia | paper | 1 open | 0/0 | -$0.30 | -$2.17 (mark Dec 24) | None. Basket ~$77.5 vs $72 stop. Rebalance Dec 31 close |\n| NC06_AUTO TLT | paper | 1 open | 0/0 | $0 | -$0.33 | None. Time exit Dec 31 close |\n| SB11 | paper | 1 closed | 0/1 | -$0.47 | — | Closed. Too few trades to judge |\n| SE01 (tester only) | paper | 1 closed | 1/0 | +$3.51 | — | Closed. Never desk-approved |\n- Win rate on closed trades: **1/2 (50%)**, sample too small. No pause or retire flags. None are proven.\n",
+      "briefing_head": "# Daily Briefing — Tue Dec 29, 2026 (written ~8:30 AM ET)\nSources: prefetch cache (built 08:15 ET, live, no errors) for the completed Dec 28 session; Yahoo chart API (fetched ~8:12 ET, ~10m delayed) for live futures and VIX; Yahoo Finance live blog (7:46 AM ET), AP; ApeWisdom API; desk events_calendar.md.\n\n## ES/NQ bias, levels, overnight\n- **Bias: neutral, slight downside lean.** Futures are little changed (Yahoo: ES -0.1%, NQ -0.3%). Trump called the Cuba strike \"phase one\", and Brent is near $90. The chip-export law is still weighing on AI names. Jan hike odds are ~82% (CME FedWatch via Yahoo).\n- ES=F **7478** (-0.03% vs 7480.25). The overnight range is 7467.25–7488. NQ=F **28134.25** (-0.18% vs 28184.75), overnight range 28064.5–28262.25. VIX **15.79** (+2.3%). Prices as of ~8:07–8:12 ET.\n- ES levels: R 7488 (ON high) / 7494–7500 · S 7467.25 (ON low) / 7441 (Mon low). NQ levels: R 28262 / 28283 · S 28064.5 / 27918.\n\n## Prior day recap (Mon Dec 28)\n- Stocks gave back some gains as Big Tech and travel names fell after the Cuba strikes (AP). ES RTH: O 7459.75, H 7485.5, L 7441, C 7481.5, so it recovered from the gap. NQ RTH: O 28085.5, H 28216.75, L 27918.25, C 28186.5.\n- Closes (cache obs Dec 28): SPY $738.58 (-0.22%), TLT $79.67 (flat), GLD $329.02 (-1.03%), VIX 15.43 (+4.1%). BTC daily close Dec 28: $48,283 (-1.4%).\n\n## Desk activity\n- No new trades since Dec 23. Open positions: SB29 (SPY/TLT/GLD basket) and NC06 TLT. No real orders.\n\n## Strategy recap\n| Strategy | Mode | Trades | W/L | Realized | Unrealized | Flag |\n|---|---|---|---|---|---|---|\n| SB29 risk-premia | paper | 1 open | 0/0 | -$0.30 | -$2.40 (mark Dec 28) | None. Basket $77.30 vs $72 stop. Rebalance Dec 31 close |\n| NC06_AUTO TLT | paper | 1 open | 0/0 | $0 | -$0.33 | None. Time exit Dec 31 close |\n| SB11 | paper | 1 closed | 0/1 | -$0.47 | — | Closed |\n| SE01 (tester only) | paper | 1 closed | 1/0 | +$3.51 | — | Closed. Never desk-approved |\n- Win rate on closed trades: **1/2 (50%)**. The sample is too small to judge. No pause or retire flags, and none are proven.\n",
       "briefing_source": "daily_briefing.md",
       "events": [
         {
@@ -6510,7 +6510,7 @@
         }
       ],
       "events_updated": "Mon Dec 28, 2026, ~8:30 AM ET (by BRIEFING). Next refresh: Mon Jan 4 (weekly).",
-      "head": "# Daily Regime: Mon Dec 28, 2026\nWritten ~8:30 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from Yahoo Finance chart API (~8:12 AM ET, ~10m delayed).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime (Mon Dec 28, 2026, ~8:30 AM ET, by BRIEFING)\n- Structure: **Risk-off gap lower into final week of 2026.** Thu Dec 24 half-day was strong (S&P +0.7% per AP; ES RTH close 7496.50 near 7499.75 high). Overnight, US strike on Cuba + Trump letting China AI-chip export bill become law hit semis (NVDA/INTC -2.7%, MU -3.3% pre, Reuters). ES=F 7451 (-0.58%), NQ=F 28009.75 (-0.93%) at ~8:12 ET (Yahoo, ~10m delayed).\n- Risk: VIX 17.17 (+15.9% vs 14.82). 10Y ~5.02% (IBD). Jan 27 hike odds ~82% (CME FedWatch via IBD). Light data; FOMC minutes Wed 2:00 PM ET. Thin holiday liquidity.\n- Leadership: Semis/hyperscalers weak; rare-earth miners (MP) bid. NQ underperforming ES.\n\n## Bias\n- **Bearish-to-neutral, low conviction.** ES below 7457.75 (Thu RTH low) keeps 7443.5 (overnight low), then gap-fill risk lower. Reclaiming 7471.5 (high since midnight) opens 7494–7500 (Thu close/high). NQ pivot 28096; 27861 overnight low is support.\n- Setup guidance for SETUP_FINDER: avoid fresh long semis until the chip-curb reaction settles. Size down for thin holiday tape. Month-end rebalances (SB29, NC06 exit) are at Dec 31 close.",
+      "head": "# Daily Regime: Tue Dec 29, 2026\nWritten ~8:30 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo Finance chart API (~8:12 AM ET, ~10m delayed).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime (Tue Dec 29, 2026, ~8:30 AM ET, by BRIEFING)\n- Structure: **Range-bound after Monday's gap recovery.** ES RTH Dec 28 went 7441 to 7485.5 and closed 7481.5. Overnight range is 7467.25–7488. ES=F 7478 (-0.03%), NQ=F 28134.25 (-0.18%).\n- Risk: VIX 15.79 (+2.3% vs 15.43). Cuba \"phase one\" escalation risk. Brent is near $90. Jan hike odds ~82% (CME FedWatch via Yahoo). Thin holiday liquidity. 7Y auction 1:00 PM. FOMC minutes Wed.\n- Leadership: NQ is lagging ES because chip-export jitters persist. GLD was weak Monday (-1.0%).\n\n## Bias\n- **Neutral, slight downside lean.** Above 7488, ES targets 7494–7500. Below 7467, it targets 7441. NQ pivot is 28064–28262.\n- Setup guidance: stay cautious on fresh long semis. Size down for the thin tape. The SB29 rebalance and NC06 exit happen at the Dec 31 close.",
       "source": "daily_regime.md"
     },
     "rejected_high_score": [
@@ -7464,9 +7464,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-29T08:00:03.127174-05:00",
+    "built_at_et": "2026-12-29T08:25:01.947821-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-29T13:00:03Z",
+    "generated_at": "2026-12-29T13:25:01Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7512,15 +7512,15 @@
         "status": "ok"
       },
       {
-        "bytes": 4377,
+        "bytes": 3945,
         "path": "daily_briefing.md",
-        "sha256": "a24be99f4270ef1bcfc599c5c0961b812c53b420ac96ddcc7f6470c108ff6caf",
+        "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
         "status": "ok"
       },
       {
-        "bytes": 1945,
+        "bytes": 1642,
         "path": "daily_regime.md",
-        "sha256": "6a98b9dfa73453a526b41835cf5e22e0b4b08ba8407c78c808e4e0667bbd6cbf",
+        "sha256": "1ea215da7c4f8626dd73fcdcd3527d871e35c1316aebc469dd60a106f1f44231",
         "status": "ok"
       },
       {
@@ -15649,9 +15649,9 @@
   "publish_blocker": "No non-AI publish path: pages.grok.bot Pages are updated only by a Bot (official docs: https://cursor.com/help/grok-bot/pages). No wrangler/CLI or stored publish credential found on this box. Live URL is login-gated (HTTP 302 apps-gate). Canvas a875f485 is private and must not be modified. Local generator is ready; republish remains a parent/Bot-in-chat step.",
   "publish_status": "blocked_no_non_ai_path",
   "regime_head": {
-    "head": "# Daily Regime: Mon Dec 28, 2026\nWritten ~8:30 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from Yahoo Finance chart API (~8:12 AM ET, ~10m delayed).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime (Mon Dec 28, 2026, ~8:30 AM ET, by BRIEFING)\n- Structure: **Risk-off gap lower into final week of 2026.** Thu Dec 24 half-day was strong (S&P +0.7% per AP; ES RTH close 7496.50 near 7499.75 high). Overnight, US strike on Cuba + Trump letting China AI-chip export bill become law hit semis (NVDA/INTC -2.7%, MU -3.3% pre, Reuters). ES=F 7451 (-0.58%), NQ=F 28009.75 (-0.93%) at ~8:12 ET (Yahoo, ~10m delayed).\n- Risk: VIX 17.17 (+15.9% vs 14.82). 10Y ~5.02% (IBD). Jan 27 hike odds ~82% (CME FedWatch via IBD). Light data; FOMC minutes Wed 2:00 PM ET. Thin holiday liquidity.\n- Leadership: Semis/hyperscalers weak; rare-earth miners (MP) bid. NQ underperforming ES.\n\n## Bias\n- **Bearish-to-neutral, low conviction.** ES below 7457.75 (Thu RTH low) keeps 7443.5 (overnight low), then gap-fill risk lower. Reclaiming 7471.5 (high since midnight) opens 7494–7500 (Thu close/high). NQ pivot 28096; 27861 overnight low is support.\n- Setup guidance for SETUP_FINDER: avoid fresh long semis until the chip-curb reaction settles. Size down for thin holiday tape. Month-end rebalances (SB29, NC06 exit) are at Dec 31 close.",
+    "head": "# Daily Regime: Tue Dec 29, 2026\nWritten ~8:30 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo Finance chart API (~8:12 AM ET, ~10m delayed).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime (Tue Dec 29, 2026, ~8:30 AM ET, by BRIEFING)\n- Structure: **Range-bound after Monday's gap recovery.** ES RTH Dec 28 went 7441 to 7485.5 and closed 7481.5. Overnight range is 7467.25–7488. ES=F 7478 (-0.03%), NQ=F 28134.25 (-0.18%).\n- Risk: VIX 15.79 (+2.3% vs 15.43). Cuba \"phase one\" escalation risk. Brent is near $90. Jan hike odds ~82% (CME FedWatch via Yahoo). Thin holiday liquidity. 7Y auction 1:00 PM. FOMC minutes Wed.\n- Leadership: NQ is lagging ES because chip-export jitters persist. GLD was weak Monday (-1.0%).\n\n## Bias\n- **Neutral, slight downside lean.** Above 7488, ES targets 7494–7500. Below 7467, it targets 7441. NQ pivot is 28064–28262.\n- Setup guidance: stay cautious on fresh long semis. Size down for the thin tape. The SB29 rebalance and NC06 exit happen at the Dec 31 close.",
     "path": "desk/daily_regime.md",
-    "sha256": "6a98b9dfa73453a526b41835cf5e22e0b4b08ba8407c78c808e4e0667bbd6cbf",
+    "sha256": "1ea215da7c4f8626dd73fcdcd3527d871e35c1316aebc469dd60a106f1f44231",
     "status": "ok"
   },
   "risk_exposure": {
