@@ -612,8 +612,8 @@
     "sha256": "a24be99f4270ef1bcfc599c5c0961b812c53b420ac96ddcc7f6470c108ff6caf",
     "status": "ok"
   },
-  "built_at": "2026-12-29T07:29:56.632279-05:00",
-  "content_hash": "a3088601a730a1d239f1d09aa11fe973feb65c29cc8dd4807634cb3bbbf31e04",
+  "built_at": "2026-12-29T08:00:03.127174-05:00",
+  "content_hash": "f63aa02f9cc1e8de6e001f788d4db4c2d6cf8ba6752d64958917ba87af20e0a4",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7464,9 +7464,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-29T07:29:56.632279-05:00",
+    "built_at_et": "2026-12-29T08:00:03.127174-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-29T12:29:56Z",
+    "generated_at": "2026-12-29T13:00:03Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7560,9 +7560,9 @@
         "status": "ok"
       },
       {
-        "bytes": 61941,
+        "bytes": 64882,
         "path": "research/queue.md",
-        "sha256": "e3af26167143028c29289442aa9b3f3c7667c457693b26dc90e86658272da760",
+        "sha256": "5c9d0193a146a190fe1aece2c4623d68d65acf8663228bacec2349ee2accffb0",
         "status": "ok"
       },
       {
@@ -15016,7 +15016,7 @@
       "prescreen_fail": 20,
       "prescreen_other": 1,
       "prescreen_pass": 0,
-      "queued_for_friday": 8
+      "queued_for_friday": 11
     },
     "issues": [],
     "paper_approved": [
@@ -15531,6 +15531,45 @@
         "queued_at": "2026-12-28 08:01 ET",
         "source": "research/queue.md",
         "spec": "research/specs/SE82.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "crypto",
+        "description": "Family: Crypto_MomentumTurningPoints_DynamicSpeed (N=14; related CX01/CX09/CX41/NE08 TSMOM flagged). Momentum Turning Points / dynamic-speed trend (Goulding-Harvey-Mazzoleni 2023 JFE, SSRN 3489539) o…",
+        "family": "Crypto_MomentumTurningPoints_DynamicSpeed",
+        "id": "CX43",
+        "prescreen_check": null,
+        "queued_at": "2026-12-29 07:58 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/CX43.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "CRYPTO_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: Calendar_ReturnSeasonality_CrossSection_ETF (N=14). Cross-country same-calendar-month return seasonality (Keloharju-Linnainmaa-Nyberg 2016 JF, SSRN 2224246; Heston-Sadka 2008/2010) on 15 ex-b…",
+        "family": "Calendar_ReturnSeasonality_CrossSection_ETF",
+        "id": "SE83",
+        "prescreen_check": null,
+        "queued_at": "2026-12-29 07:58 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE83.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: Equity_SectorResidualMomentum_ETF (N=14; related SE82/NB02/NM14 sector momentum flagged). Sector Residual Momentum (Blitz-Huij-Martens 2011 JEF, SSRN 2319861) on 11 ex-burned Vanguard sector…",
+        "family": "Equity_SectorResidualMomentum_ETF",
+        "id": "SE84",
+        "prescreen_check": null,
+        "queued_at": "2026-12-29 07:58 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE84.md",
         "status": "QUEUED",
         "tag": "RUN_LIGHT",
         "target": "STOCKS_ETF_TESTER"
