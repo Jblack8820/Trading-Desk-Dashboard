@@ -253,9 +253,9 @@
     "series": {
       "BTC": {
         "base_close": 77198.210938,
-        "carried_forward_points": 0,
+        "carried_forward_points": 1,
         "error": null,
-        "fetched_at": "2026-12-29T18:10:12.953237-05:00",
+        "fetched_at": "2026-12-29T19:28:20.568267-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -427,22 +427,24 @@
             "return_pct": -36.5723
           },
           {
-            "bar_date": "2026-12-29",
-            "close": 48109.140625,
+            "bar_date": "2026-12-28",
+            "close": 48965.03125,
             "date": "2026-12-29",
-            "index": 62.319,
-            "return_pct": -37.681
+            "index": 63.4277,
+            "return_pct": -36.5723
           }
         ],
         "status": "ok",
         "symbol": "BTC-USD",
-        "validation_issues": []
+        "validation_issues": [
+          "BTC-USD: dropped 1 bars with missing/non-finite/non-positive close or bad timestamp"
+        ]
       },
       "SPY": {
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-29T18:10:12.953237-05:00",
+        "fetched_at": "2026-12-29T19:28:20.568267-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -635,8 +637,8 @@
     "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2026-12-29T18:10:12.953237-05:00",
-  "content_hash": "2444fd0674e67542e92510a2e989fa13c6edce5bbf9d101a91c579b2b9b6d98d",
+  "built_at": "2026-12-29T19:28:20.568267-05:00",
+  "content_hash": "24b510a4c4d113ae061306e774b6060c5a9e3b437c97df3e71983691d5985598",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7487,9 +7489,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-29T18:10:12.953237-05:00",
+    "built_at_et": "2026-12-29T19:28:20.568267-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-29T23:10:12Z",
+    "generated_at": "2026-12-30T00:28:20Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
