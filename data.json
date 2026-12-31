@@ -255,7 +255,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-30T19:33:58.851168-05:00",
+        "fetched_at": "2026-12-30T20:27:10.073928-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -444,7 +444,7 @@
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-30T19:33:58.851168-05:00",
+        "fetched_at": "2026-12-30T20:27:10.073928-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -625,7 +625,9 @@
         ],
         "status": "ok",
         "symbol": "SPY",
-        "validation_issues": []
+        "validation_issues": [
+          "SPY: 2026-12-30 close was null in daily bars; used meta.regularMarketPrice for that session"
+        ]
       }
     },
     "source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com), daily bars, adjusted close when present; cached under routinize/cache/dashboard_benchmarks with a 45-minute TTL",
@@ -637,8 +639,8 @@
     "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2026-12-30T19:33:58.851168-05:00",
-  "content_hash": "76593bb31f20add448d044762d2cc477627bf5dc75d7f6eddf8e5cacb0fcb5b5",
+  "built_at": "2026-12-30T20:27:10.073928-05:00",
+  "content_hash": "a82457e5011b852bb0ff9edd0ead781b49587974edd93eec1d37be9ae9480527",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7490,9 +7492,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-30T19:33:58.851168-05:00",
+    "built_at_et": "2026-12-30T20:27:10.073928-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-31T00:33:58Z",
+    "generated_at": "2026-12-31T01:27:10Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
