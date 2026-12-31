@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31 14:00:54 ET",
+  "as_of": "2026-12-31 16:00:00 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -255,7 +255,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-31T15:33:50.038577-05:00",
+        "fetched_at": "2026-12-31T16:30:44.267453-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -442,7 +442,7 @@
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-31T15:33:50.038577-05:00",
+        "fetched_at": "2026-12-31T16:30:44.267453-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -635,8 +635,8 @@
     "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2026-12-31T15:33:50.038577-05:00",
-  "content_hash": "a5b62c38bfdbb63134e9d875b0e93bd3d2724d005b9f035a0e3104c86719fd07",
+  "built_at": "2026-12-31T16:30:44.267453-05:00",
+  "content_hash": "5fabc6c75a63e736a45717818b40562729efdc821c6c9dad5bc393d165c9d81a",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -644,9 +644,9 @@
       "cash_usd": 120.0,
       "current_tier": {},
       "deployed_usd": 80.0,
-      "mark_adjusted_equity": 195.8744,
+      "mark_adjusted_equity": 195.9091,
       "max_open_risk": null,
-      "open_unrealized_pnl": -4.1256,
+      "open_unrealized_pnl": -4.0909,
       "recorded_equity": 200.0,
       "recorded_equity_source": "risk_decisions.json account_equity",
       "total_open_risk": 8.0,
@@ -2267,8 +2267,8 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-31 14:00:54 ET",
-    "as_of_source": "mark PT-SB29-2026-10-30-001",
+    "as_of": "2026-12-31 16:00:00 ET",
+    "as_of_source": "mark PT-AUTO-NC06-2026-12-23-001",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
@@ -2367,13 +2367,13 @@
         "format": "money",
         "hint": "Recorded equity plus open production-book unrealized P&L from the freshest sourced mark. Not a brokerage stream.",
         "label": "Mark-adjusted equity",
-        "value": 195.8744
+        "value": 195.9091
       },
       {
         "format": "pnl",
         "hint": "Open production paper trades only",
         "label": "Open unrealized P&L",
-        "value": -4.1256
+        "value": -4.0909
       },
       {
         "format": "money",
@@ -2443,9 +2443,9 @@
           "id": "SB29",
           "losses": 0,
           "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
-          "open_mark_as_of": "2026-12-31 14:00:54 ET",
+          "open_mark_as_of": "2026-12-31 15:40:01 ET",
           "open_trades": 1,
-          "open_unrealized_pnl_usd": -4.1256,
+          "open_unrealized_pnl_usd": -4.0909,
           "reachable_by_trade_50": true,
           "realized_pnl_usd": 0,
           "score": 3,
@@ -2457,22 +2457,22 @@
           "wins_needed_for_80pct": 40
         },
         {
-          "closed_trades": 0,
-          "closed_trades_auto_logger": 0,
+          "closed_trades": 1,
+          "closed_trades_auto_logger": 1,
           "closed_trades_trade_manager": 0,
           "gate_met": false,
           "id": "NC06",
-          "losses": 0,
+          "losses": 1,
           "name": "Treasury end-of-month effect (TLT last 5 trading days, T-bills otherwise)",
-          "open_trades": 1,
-          "open_unrealized_pnl_usd": -0.9508,
+          "open_trades": 0,
+          "open_unrealized_pnl_usd": null,
           "reachable_by_trade_50": true,
-          "realized_pnl_usd": 0,
+          "realized_pnl_usd": -2.726,
           "score": 5,
           "score_ok": true,
-          "status": "50 more trades, 40 more wins",
-          "trades_to_50": 50,
-          "win_rate": null,
+          "status": "49 more trades, 40 more wins",
+          "trades_to_50": 49,
+          "win_rate": 0.0,
           "wins": 0,
           "wins_needed_for_80pct": 40
         },
@@ -2543,9 +2543,9 @@
         "executed_at": null,
         "legs": [
           {
-            "change_pct": -4.08864405990326,
+            "change_pct": -3.772894503988438,
             "fill_price": 751.545,
-            "last_price": 720.817,
+            "last_price": 723.19,
             "notional_usd": 33.68,
             "price_time": "2026-10-30T14:43:21-04:00 (latest available Yahoo print; feed stale)",
             "shares": 0.044814,
@@ -2554,9 +2554,9 @@
             "weight_pct": 42.1
           },
           {
-            "change_pct": -4.491421568627441,
+            "change_pct": -4.515931372549005,
             "fill_price": 81.6,
-            "last_price": 77.935,
+            "last_price": 77.915,
             "notional_usd": 31.76,
             "price_time": "2026-10-30T15:44:57-04:00",
             "shares": 0.389216,
@@ -2565,9 +2565,9 @@
             "weight_pct": 39.7
           },
           {
-            "change_pct": -7.697507393324879,
+            "change_pct": -7.841149133924807,
             "fill_price": 355.05,
-            "last_price": 327.72,
+            "last_price": 327.21,
             "notional_usd": 14.56,
             "price_time": "2026-10-30T15:44:04-04:00",
             "shares": 0.041008,
@@ -2577,12 +2577,12 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-31 14:00:54 ET",
-          "basket_value_usd": 75.8744,
+          "as_of": "2026-12-31 15:40:01 ET",
+          "basket_value_usd": 75.9091,
           "freshness": "recent",
           "mark_source": "alerts/poll.log",
           "realized_pnl_net_fees_usd": null,
-          "unrealized_pnl_usd": -4.1256
+          "unrealized_pnl_usd": -4.0909
         },
         "mode": "paper",
         "name": null,
@@ -7290,12 +7290,12 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-30T16:00:00-05:00",
+          "as_of": "2026-12-31T16:00:00-05:00",
           "basket_value_usd": null,
           "freshness": "recent",
-          "mark_source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com)",
+          "mark_source": "paper_trades.json",
           "realized_pnl_net_fees_usd": null,
-          "unrealized_pnl_usd": -0.9508
+          "unrealized_pnl_usd": 0.0
         },
         "mode": "paper",
         "name": null,
@@ -7304,7 +7304,7 @@
         "reporting_group": "tester_only",
         "risk_budget_usd": 10.0,
         "risk_model": null,
-        "status": "OPEN",
+        "status": "CLOSED",
         "stop": null,
         "strategy_id": "NC06",
         "time_exits": [],
@@ -7488,9 +7488,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-31T15:33:50.038577-05:00",
+    "built_at_et": "2026-12-31T16:30:44.267453-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-31T20:33:50Z",
+    "generated_at": "2026-12-31T21:30:44Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7500,9 +7500,9 @@
   "input_fingerprint": {
     "files": [
       {
-        "bytes": 23594,
+        "bytes": 24176,
         "path": "paper_trades.json",
-        "sha256": "b79692049a6ab64038d9206e10991ab0ff29e423e8b74401afa731a7f72e6012",
+        "sha256": "36763d4692669016e53b2ca2e07e8301bd9213479454d3abe470785b777ee32e",
         "status": "ok"
       },
       {
@@ -7524,9 +7524,9 @@
         "status": "ok"
       },
       {
-        "bytes": 3135,
+        "bytes": 3139,
         "path": "strategy_performance.json",
-        "sha256": "9ec76e88b601f0b8b3b32f9457060072cf9a132e1f50cfb357ccc1cdd96a2d90",
+        "sha256": "e8ed2dd8c6c91c0c84c4f1641d360708ee867aef8ac52d4eb28051684e415534",
         "status": "ok"
       },
       {
@@ -7696,25 +7696,25 @@
         }
       ],
       "mark": {
-        "as_of": "2026-12-31 14:00:54 ET",
-        "basket_value_usd": 75.8744,
+        "as_of": "2026-12-31 15:40:01 ET",
+        "basket_value_usd": 75.9091,
         "leg_prices": {
-          "GLD": 327.72,
-          "SPY": 720.817,
-          "TLT": 77.935
+          "GLD": 327.21,
+          "SPY": 723.19,
+          "TLT": 77.915
         },
-        "mark_as_of": "2026-12-31 14:00:54 ET",
+        "mark_as_of": "2026-12-31 15:40:01 ET",
         "mark_source": "alerts/poll.log",
         "price_kind": "official_close",
         "price_source": "alerts poller output",
         "realized_pnl_usd": -0.2963,
         "total_pnl_pct": -3.9051,
         "total_pnl_usd": -3.1241,
-        "unrealized_pnl_usd": -4.1256
+        "unrealized_pnl_usd": -4.0909
       },
       "mark_freshness": {
-        "et": "2026-12-31T14:00:54-05:00",
-        "source": "2026-12-31 14:00:54 ET",
+        "et": "2026-12-31T15:40:01-05:00",
+        "source": "2026-12-31 15:40:01 ET",
         "status": "recent"
       },
       "mode": "paper",
@@ -15804,21 +15804,21 @@
       {
         "asset_class": "stocks_etf",
         "backtest_oos_sharpe": 0.4772944963369736,
-        "closed_trades": 0,
+        "closed_trades": 1,
         "decision": "PAPER_APPROVED",
-        "distance_to_pause_pct": 100.0,
-        "drawdown_pct": 0.0,
+        "distance_to_pause_pct": 87.78,
+        "drawdown_pct": -2.726,
         "health_note": "100 = furthest from the auto-pause trip, 0 = at or past it; minimum across evaluated rules.",
-        "health_score": 100.0,
+        "health_score": 87.78,
         "id": "NC06",
-        "max_drawdown_pct": 0.0,
-        "open_trades": 1,
-        "realized_pnl_usd": null,
+        "max_drawdown_pct": -2.726,
+        "open_trades": 0,
+        "realized_pnl_usd": -2.726,
         "rules": [
           {
             "backtest_oos_maxdd_pct": -11.1577,
-            "current_drawdown_pct": 0.0,
-            "distance_to_pause_pct": 100.0,
+            "current_drawdown_pct": -2.726,
+            "distance_to_pause_pct": 87.78,
             "limit_drawdown_pct": -22.3155,
             "rule": "paper_drawdown_vs_2x_backtest_maxdd",
             "source": "PAPER_INCUBATION.md exit rules ('Paper drawdown beyond 2x the backtest MaxDD'); backtest OOS_MaxDD from research/results_table.csv"
@@ -15827,15 +15827,15 @@
             "risk_limit_usd": 10.0,
             "rule": "single_trade_worse_than_risk_limit",
             "source": "PAPER_INCUBATION.md exit rules; limit from risk_decisions.json limits.current_tier.max_risk_per_trade_usd_unproven",
-            "tripped": null,
-            "worst_closed_trade_usd": null
+            "tripped": false,
+            "worst_closed_trade_usd": -2.726
           }
         ],
         "sharpe": null,
         "sharpe_note": "null: fewer than 2 closed paper trades",
         "trade_count": 1,
         "unrealized_pnl_usd": null,
-        "win_rate_pct": null
+        "win_rate_pct": 0.0
       },
       {
         "asset_class": "crypto",
@@ -15942,15 +15942,7 @@
   },
   "schedule": {
     "issues": [],
-    "next_expected_trade": {
-      "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
-      "kind": "monthly_rebalance_window",
-      "scheduled_at": "2026-12-31T16:00:00-05:00",
-      "scheduled_at_utc": "2026-12-31T21:00:00Z",
-      "source": "watch_levels.json SB29-SPY-REBALANCE-20261231",
-      "strategy_id": "SB29",
-      "symbol": "SPY"
-    },
+    "next_expected_trade": null,
     "next_expected_trade_note": "Earliest future calendar-scheduled paper event recorded on the desk (watch_levels.json calendar windows, scheduled rebalances). Price-triggered entries (breakout/band levels) have no scheduled time and are not treated as scheduled trades. null = nothing scheduled.",
     "next_testing_window": {
       "end_iso": "2027-01-01T07:20:00-05:00",
@@ -15962,44 +15954,7 @@
       "start_utc": "2027-01-01T11:00:00Z",
       "timezone": "America/New_York"
     },
-    "upcoming_scheduled": [
-      {
-        "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
-        "kind": "monthly_rebalance_window",
-        "scheduled_at": "2026-12-31T16:00:00-05:00",
-        "scheduled_at_utc": "2026-12-31T21:00:00Z",
-        "source": "watch_levels.json SB29-SPY-REBALANCE-20261231",
-        "strategy_id": "SB29",
-        "symbol": "SPY"
-      },
-      {
-        "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
-        "kind": "monthly_rebalance_window",
-        "scheduled_at": "2026-12-31T16:00:00-05:00",
-        "scheduled_at_utc": "2026-12-31T21:00:00Z",
-        "source": "watch_levels.json SB29-TLT-REBALANCE-20261231",
-        "strategy_id": "SB29",
-        "symbol": "TLT"
-      },
-      {
-        "condition": "2026-12-31 16:00 ET close; monthly inverse-vol rebalance for open SB29 basket. Not a new entry or trade instruction.",
-        "kind": "monthly_rebalance_window",
-        "scheduled_at": "2026-12-31T16:00:00-05:00",
-        "scheduled_at_utc": "2026-12-31T21:00:00Z",
-        "source": "watch_levels.json SB29-GLD-REBALANCE-20261231",
-        "strategy_id": "SB29",
-        "symbol": "GLD"
-      },
-      {
-        "condition": "2026-12-31 16:00 ET close; PAPER_INCUBATION monthly trend-gated inverse-vol rotation across 12 ex-burned ETFs (top 2/4: ITA, IBB); fills at next trading day Open (t+1).",
-        "kind": "monthly_rebalance_window",
-        "scheduled_at": "2026-12-31T16:00:00-05:00",
-        "scheduled_at_utc": "2026-12-31T21:00:00Z",
-        "source": "watch_levels.json SD05-REBALANCE-20261231",
-        "strategy_id": "SD05",
-        "symbol": "ITA,IBB"
-      }
-    ]
+    "upcoming_scheduled": []
   },
   "schema_version": 2,
   "snapshot": {
@@ -17454,25 +17409,25 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-31 14:00:54 ET",
-          "basket_value_usd": 75.8744,
+          "as_of": "2026-12-31 15:40:01 ET",
+          "basket_value_usd": 75.9091,
           "leg_prices": {
-            "GLD": 327.72,
-            "SPY": 720.817,
-            "TLT": 77.935
+            "GLD": 327.21,
+            "SPY": 723.19,
+            "TLT": 77.915
           },
-          "mark_as_of": "2026-12-31 14:00:54 ET",
+          "mark_as_of": "2026-12-31 15:40:01 ET",
           "mark_source": "alerts/poll.log",
           "price_kind": "official_close",
           "price_source": "alerts poller output",
           "realized_pnl_usd": -0.2963,
           "total_pnl_pct": -3.9051,
           "total_pnl_usd": -3.1241,
-          "unrealized_pnl_usd": -4.1256
+          "unrealized_pnl_usd": -4.0909
         },
         "mark_freshness": {
-          "et": "2026-12-31T14:00:54-05:00",
-          "source": "2026-12-31 14:00:54 ET",
+          "et": "2026-12-31T15:40:01-05:00",
+          "source": "2026-12-31 15:40:01 ET",
           "status": "recent"
         },
         "mode": "paper",
@@ -17608,15 +17563,16 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-30T16:00:00-05:00",
-          "price": 79.17,
+          "as_of": "2026-12-31T16:00:00-05:00",
+          "mark_source": "paper_trades.json",
+          "price": 77.79,
           "price_source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com)",
-          "unrealized_pnl_usd": -0.9508,
-          "value_usd": 99.0492
+          "unrealized_pnl_usd": 0.0,
+          "value_usd": 97.3227
         },
         "mark_freshness": {
-          "et": "2026-12-30T16:00:00-05:00",
-          "source": "2026-12-30T16:00:00-05:00",
+          "et": "2026-12-31T16:00:00-05:00",
+          "source": "2026-12-31T16:00:00-05:00",
           "status": "recent"
         },
         "mode": "paper",
@@ -17624,7 +17580,7 @@
         "production": false,
         "reporting_group": "tester_only",
         "risk_budget_usd": 10,
-        "status": "OPEN",
+        "status": "CLOSED",
         "strategy_id": "NC06",
         "total_notional_usd": 100,
         "trade_id": "PT-AUTO-NC06-2026-12-23-001"
@@ -17633,23 +17589,23 @@
     "performance": {
       "NC06_AUTO": {
         "book": "AUTO_LOGGER",
-        "closed_trades": 0,
+        "closed_trades": 1,
         "initialized_at": "2026-12-23T16:32:23-05:00",
-        "last_marked_at": "2026-12-30T16:29:25-05:00",
-        "losses": 0,
+        "last_marked_at": "2026-12-31T16:30:41-05:00",
+        "losses": 1,
         "mode": "paper",
         "notes": "Mechanical paper record by scripts/auto_paper_logger.py (production=false, no RISK_MANAGER per-setup PASS). Separate from TRADE_MANAGER's production rows.",
-        "open_trades": 1,
+        "open_trades": 0,
         "owner": "TRADE_MANAGER (auto_paper_logger.py)",
         "production": false,
         "proven": false,
-        "realized_pnl_usd": 0.0,
+        "realized_pnl_usd": -2.726,
         "source": "auto_logger",
         "strategy": "Treasury end-of-month effect (TLT last 5 trading days, T-bills otherwise)",
         "strategy_id": "NC06",
-        "sum_R": 0,
+        "sum_R": -0.273,
         "trades": 1,
-        "unrealized_pnl_usd": -0.9508,
+        "unrealized_pnl_usd": 0.0,
         "wins": 0
       },
       "SB11": {
@@ -18030,8 +17986,8 @@
       },
       "NC06": {
         "asset_class": "stocks_etf",
-        "closed_trades": 0,
-        "current_drawdown_pct": 0.0,
+        "closed_trades": 1,
+        "current_drawdown_pct": -2.726,
         "decision": "PAPER_APPROVED",
         "drawdown_series": [
           {
@@ -18040,13 +17996,20 @@
             "drawdown_pct": 0.0,
             "drawdown_usd": 0.0,
             "value_usd": 100.0
+          },
+          {
+            "cum_pnl_usd": -2.726,
+            "date": "2026-12-31",
+            "drawdown_pct": -2.726,
+            "drawdown_usd": -2.726,
+            "value_usd": 97.274
           }
         ],
         "id": "NC06",
-        "max_drawdown_pct": 0.0,
+        "max_drawdown_pct": -2.726,
         "name": "Treasury end-of-month effect (TLT last 5 trading days, T-bills otherwise)",
         "notes": null,
-        "open_trades": 1,
+        "open_trades": 0,
         "trade_count": 1,
         "trades": [
           {
@@ -18060,30 +18023,46 @@
             "shares": 1.25109526,
             "side": "BUY",
             "slippage_bps": null,
-            "status": "open",
+            "status": "closed",
             "symbol": "TLT",
             "timestamp": "2026-12-23T16:32:23-05:00",
             "trade_id": "PT-AUTO-NC06-2026-12-23-001",
-            "trade_status": "OPEN"
+            "trade_status": "CLOSED"
           },
           {
             "book": "TESTER_ONLY",
-            "date": "2026-12-30",
+            "date": "2026-12-31",
+            "fill_price": 77.79,
+            "leg": "exit",
+            "notional_usd": null,
+            "planned_price": null,
+            "pnl": null,
+            "shares": 1.25109526,
+            "side": "SELL",
+            "slippage_bps": null,
+            "status": "closed",
+            "symbol": "TLT",
+            "timestamp": "2026-12-31T16:30:41-05:00",
+            "trade_id": "PT-AUTO-NC06-2026-12-23-001",
+            "trade_status": "CLOSED"
+          },
+          {
+            "book": "TESTER_ONLY",
+            "date": "2026-12-31",
             "fill_price": null,
             "leg": "trade_summary",
-            "mark_basket_value_usd": null,
             "notional_usd": 100.0,
             "planned_price": null,
-            "pnl": -0.9508,
-            "pnl_basis": "mark unrealized_pnl_usd",
+            "pnl": -2.726,
+            "pnl_basis": "recorded realized P&L of the closed trade",
             "shares": null,
             "side": "LONG",
             "slippage_bps": null,
-            "status": "open",
+            "status": "closed",
             "symbol": "TLT",
-            "timestamp": "2026-12-30T16:00:00-05:00",
+            "timestamp": "2026-12-31T16:30:41-05:00",
             "trade_id": "PT-AUTO-NC06-2026-12-23-001",
-            "trade_status": "OPEN"
+            "trade_status": "CLOSED"
           }
         ]
       },
@@ -18774,15 +18753,16 @@
         }
       ],
       "mark": {
-        "as_of": "2026-12-30T16:00:00-05:00",
-        "price": 79.17,
+        "as_of": "2026-12-31T16:00:00-05:00",
+        "mark_source": "paper_trades.json",
+        "price": 77.79,
         "price_source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com)",
-        "unrealized_pnl_usd": -0.9508,
-        "value_usd": 99.0492
+        "unrealized_pnl_usd": 0.0,
+        "value_usd": 97.3227
       },
       "mark_freshness": {
-        "et": "2026-12-30T16:00:00-05:00",
-        "source": "2026-12-30T16:00:00-05:00",
+        "et": "2026-12-31T16:00:00-05:00",
+        "source": "2026-12-31T16:00:00-05:00",
         "status": "recent"
       },
       "mode": "paper",
@@ -18790,7 +18770,7 @@
       "production": false,
       "reporting_group": "tester_only",
       "risk_budget_usd": 10,
-      "status": "OPEN",
+      "status": "CLOSED",
       "strategy_id": "NC06",
       "total_notional_usd": 100,
       "trade_id": "PT-AUTO-NC06-2026-12-23-001"
