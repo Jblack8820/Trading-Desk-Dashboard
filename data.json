@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30 16:00:00 ET",
+  "as_of": "2026-12-31 08:32:52 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -635,8 +635,8 @@
     "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2026-12-31T08:25:47.501171-05:00",
-  "content_hash": "ce1286f644971d458294a3a0bdfffed7af46bba366d71dfddae7978973aee288",
+  "built_at": "2026-12-31T08:32:55.942885-05:00",
+  "content_hash": "761573ba15f1d2d0eee6ea291da93c35c78d539e96a7a2684809fd0bdc419012",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -2267,8 +2267,8 @@
         "score": 1
       }
     ],
-    "as_of": "2026-12-30 16:00:00 ET",
-    "as_of_source": "mark PT-AUTO-NC06-2026-12-23-001",
+    "as_of": "2026-12-31 08:32:52 ET",
+    "as_of_source": "watch_levels.json generated_at",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
@@ -2304,7 +2304,7 @@
         "source": "risk_decisions.json"
       },
       {
-        "as_of": "2026-12-30T10:39:38.022522-05:00",
+        "as_of": "2026-12-31T08:32:52.826334-05:00",
         "label": "Watch levels",
         "source": "watch_levels.json"
       },
@@ -7322,7 +7322,7 @@
     "usage_source": "USAGE_RULES.md",
     "watcher": {
       "freshness": "recent",
-      "generated_at": "2026-12-30T10:39:38.022522-05:00",
+      "generated_at": "2026-12-31T08:32:52.826334-05:00",
       "level_count": 9,
       "levels": [
         {
@@ -7330,9 +7330,9 @@
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-BTC-USD-ENTRY-20261229",
+          "id": "CX06B-BTC-USD-ENTRY-20261230",
           "kind": "entry",
-          "level": 80405.289,
+          "level": 75942.125,
           "strategy_id": "CX06B",
           "ticker": "BTC-USD",
           "trigger": "cross_above"
@@ -7342,9 +7342,9 @@
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-ETH-USD-ENTRY-20261229",
+          "id": "CX06B-ETH-USD-ENTRY-20261230",
           "kind": "entry",
-          "level": 2422.312,
+          "level": 2236.315,
           "strategy_id": "CX06B",
           "ticker": "ETH-USD",
           "trigger": "cross_above"
@@ -7488,9 +7488,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-31T08:25:47.501171-05:00",
+    "built_at_et": "2026-12-31T08:32:55.942885-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2026-12-31T13:25:47Z",
+    "generated_at": "2026-12-31T13:32:55Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7518,9 +7518,9 @@
         "status": "ok"
       },
       {
-        "bytes": 15632,
+        "bytes": 15636,
         "path": "watch_levels.json",
-        "sha256": "6766ad9f8e032db98032e73d5a0f5a3869178022ae1c43c3759c209a5c8d3453",
+        "sha256": "22cc3eb5db8ea533b11626ce8d0a93042187ddcf3aa7c19cde9211b8755214df",
         "status": "ok"
       },
       {
@@ -17787,52 +17787,52 @@
     "watch": {
       "coverage_complete": null,
       "freshness": {
-        "et": "2026-12-30T10:39:38.022522-05:00",
-        "source": "2026-12-30T10:39:38.022522-05:00",
+        "et": "2026-12-31T08:32:52.826334-05:00",
+        "source": "2026-12-31T08:32:52.826334-05:00",
         "status": "recent"
       },
       "gaps": null,
-      "generated_at": "2026-12-30T10:39:38.022522-05:00",
+      "generated_at": "2026-12-31T08:32:52.826334-05:00",
       "levels": [
         {
           "bar": "daily_close",
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-BTC-USD-ENTRY-20261229",
+          "id": "CX06B-BTC-USD-ENTRY-20261230",
           "invalidation_rule": "After a genuine entry, daily close below entry close - 2*N (N = 20-day mean absolute daily change), or below prior-20-day close low",
           "kind": "entry",
-          "last_full_close_utc": "2026-12-29T00:00:00+00:00",
-          "level": 80405.289,
+          "last_full_close_utc": "2026-12-30T00:00:00+00:00",
+          "level": 75942.125,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1083.38,
+          "reference_atr": 1001.462,
           "strategy_id": "CX06B",
           "target_rule": "None; exit uses closing stop or channel exit. 25% per coin cap.",
           "ticker": "BTC-USD",
           "trigger": "cross_above",
-          "valid_from_utc": "2026-12-29T00:00:00+00:00"
+          "valid_from_utc": "2026-12-30T00:00:00+00:00"
         },
         {
           "bar": "daily_close",
           "condition": "A completed 00:00 UTC daily close strictly above prior 55 complete daily closes",
           "direction": "LONG",
           "enabled": true,
-          "id": "CX06B-ETH-USD-ENTRY-20261229",
+          "id": "CX06B-ETH-USD-ENTRY-20261230",
           "invalidation_rule": "After a genuine entry, daily close below entry close - 2*N (N = 20-day mean absolute daily change), or below prior-20-day close low",
           "kind": "entry",
-          "last_full_close_utc": "2026-12-29T00:00:00+00:00",
-          "level": 2422.312,
+          "last_full_close_utc": "2026-12-30T00:00:00+00:00",
+          "level": 2236.315,
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 33.572,
+          "reference_atr": 33.411,
           "strategy_id": "CX06B",
           "target_rule": "None; exit uses closing stop or channel exit. 25% per coin cap.",
           "ticker": "ETH-USD",
           "trigger": "cross_above",
-          "valid_from_utc": "2026-12-29T00:00:00+00:00"
+          "valid_from_utc": "2026-12-30T00:00:00+00:00"
         },
         {
           "bar": "weekly_close",
@@ -17846,7 +17846,7 @@
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1083.38,
+          "reference_atr": 1001.462,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_above"
@@ -17863,7 +17863,7 @@
           "near_atr_multiple": 0.5,
           "near_pct": 0.01,
           "price_source": "Yahoo",
-          "reference_atr": 1083.38,
+          "reference_atr": 1001.462,
           "strategy_id": "SB26",
           "ticker": "BTC-USD",
           "trigger": "cross_below"
