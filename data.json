@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31 16:00:00 ET",
+  "as_of": "2027-01-01 08:35:00 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -36,10 +36,12 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
     ],
     "alignment": "For each desk equity-curve date, the last benchmark daily close on or before that date (bar_date shows the bar used; BTC trades on weekends/holidays).",
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-31",
     "cache_ttl_minutes": 45,
     "desk_equity_curve": {
       "method": "recorded account equity (risk_decisions.json) + realized P&L of closed production paper trades + each open production trade's latest recorded daily basket close on or before the date (paper_trades.json stop_checks / mark) minus its entry notional. Dates: production trade entry dates, recorded daily close dates, recorded close dates. TESTER_ONLY books excluded. The dashboard previously had no equity-curve series, so this is the reference curve the benchmarks align to.",
@@ -243,11 +245,27 @@
           "open_pnl_vs_entry_usd": -3.1238,
           "realized_pnl_usd": -0.4671,
           "return_pct": -1.7954
+        },
+        {
+          "date": "2026-12-30",
+          "equity_usd": 195.9711,
+          "index": 97.9856,
+          "open_pnl_vs_entry_usd": -3.5618,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -2.0145
+        },
+        {
+          "date": "2026-12-31",
+          "equity_usd": 195.3718,
+          "index": 97.6859,
+          "open_pnl_vs_entry_usd": -4.1611,
+          "realized_pnl_usd": -0.4671,
+          "return_pct": -2.3141
         }
       ],
       "start_equity_usd": 200.0
     },
-    "end_date": "2026-12-29",
+    "end_date": "2026-12-31",
     "issues": [],
     "normalization": "return_pct = (close / close on first aligned date - 1) * 100; index = close / base close * 100. Raw close is included so the UI can re-baseline for 7D / 30D / All.",
     "series": {
@@ -255,7 +273,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2027-01-01T07:31:56.959396-05:00",
+        "fetched_at": "2027-01-01T08:20:03.216975-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -432,6 +450,20 @@
             "date": "2026-12-29",
             "index": 62.2205,
             "return_pct": -37.7795
+          },
+          {
+            "bar_date": "2026-12-30",
+            "close": 49938.203125,
+            "date": "2026-12-30",
+            "index": 64.6883,
+            "return_pct": -35.3117
+          },
+          {
+            "bar_date": "2026-12-31",
+            "close": 49323.1875,
+            "date": "2026-12-31",
+            "index": 63.8916,
+            "return_pct": -36.1084
           }
         ],
         "status": "ok",
@@ -442,7 +474,7 @@
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2027-01-01T07:31:56.959396-05:00",
+        "fetched_at": "2027-01-01T08:20:03.216975-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -619,6 +651,20 @@
             "date": "2026-12-29",
             "index": 97.7439,
             "return_pct": -2.2561
+          },
+          {
+            "bar_date": "2026-12-30",
+            "close": 729.609985,
+            "date": "2026-12-30",
+            "index": 96.8598,
+            "return_pct": -3.1402
+          },
+          {
+            "bar_date": "2026-12-31",
+            "close": 723.409973,
+            "date": "2026-12-31",
+            "index": 96.0367,
+            "return_pct": -3.9633
           }
         ],
         "status": "ok",
@@ -635,8 +681,8 @@
     "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2027-01-01T08:15:04.536357-05:00",
-  "content_hash": "1e5c773375462cc657a2c95bc5973891e86a2ce8e76e52bf9eea1feb835c1930",
+  "built_at": "2027-01-01T08:25:03.192026-05:00",
+  "content_hash": "2aabefcf56c8e20647058ee127e9bc994802453bb733dac8b0533c81557c058c",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -644,19 +690,19 @@
       "cash_usd": 120.0,
       "current_tier": {},
       "deployed_usd": 80.0,
-      "mark_adjusted_equity": 195.9091,
+      "mark_adjusted_equity": 196.2024,
       "max_open_risk": null,
-      "open_unrealized_pnl": -4.0909,
+      "open_unrealized_pnl": -3.7976,
       "recorded_equity": 200.0,
       "recorded_equity_source": "risk_decisions.json account_equity",
       "total_open_risk": 8.0,
-      "updated_at": "2026-12-28T10:35:00-05:00"
+      "updated_at": "2027-01-01T08:35:00-05:00"
     },
     "approval_counts": {
       "PAPER_APPROVED": 4,
       "PAPER_INCUBATION": 1,
       "PAUSED": 1,
-      "REJECT": 167
+      "REJECT": 178
     },
     "approval_status": [
       {
@@ -2265,10 +2311,109 @@
         "live_eligible": false,
         "name": "Pre-earnings drift long call, 12 S&P 500 equities (single-leg options)",
         "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2027-01-01T08:18:27-05:00",
+        "decision": "REJECT",
+        "id": "CX42",
+        "live_eligible": false,
+        "name": "Vol-Adaptive KAMA Trend, BTC/ETH",
+        "score": 1
+      },
+      {
+        "category": "Crypto",
+        "decided_at": "2027-01-01T08:18:27-05:00",
+        "decision": "REJECT",
+        "id": "CX43",
+        "live_eligible": false,
+        "name": "Momentum Turning Points, BTC/ETH weekly (100/50/0 states)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2027-01-01T08:23:28-05:00",
+        "decision": "REJECT",
+        "id": "SE78",
+        "live_eligible": false,
+        "name": "SE78 3-ETF strategy (see research/se78/SCORECARD.md)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2027-01-01T08:24:16-05:00",
+        "decision": "REJECT",
+        "id": "SE79",
+        "live_eligible": false,
+        "name": "Vol-scaled factor momentum on 6 smart-beta ETFs (MTUM/QUAL/VLUE/USMV/SIZE/SCHD)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2027-01-01T08:24:16-05:00",
+        "decision": "REJECT",
+        "id": "SE80",
+        "live_eligible": false,
+        "name": "VTI single-ETF timing rule",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2027-01-01T08:24:16-05:00",
+        "decision": "REJECT",
+        "id": "SE81",
+        "live_eligible": false,
+        "name": "International Halloween / Sell-in-May seasonal on 15 ex-burned country ETFs + VTI (hold Nov-Apr, T-bills May-Oct)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2027-01-01T08:24:16-05:00",
+        "decision": "REJECT",
+        "id": "SE82",
+        "live_eligible": false,
+        "name": "Moskowitz-Grinblatt sector momentum, top-3 of 11 Vanguard sector ETFs with T-bill filter",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2027-01-01T08:24:16-05:00",
+        "decision": "REJECT",
+        "id": "SE84",
+        "live_eligible": false,
+        "name": "Blitz-Huij-Martens sector residual momentum, top-3 of 11 Vanguard sector ETFs",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2027-01-01T08:24:48-05:00",
+        "decision": "REJECT",
+        "id": "SE83",
+        "live_eligible": false,
+        "name": "Country ETF strategy on 15 ex-burned country ETFs (same universe as SE81)",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2027-01-01T08:24:48-05:00",
+        "decision": "REJECT",
+        "id": "SE85",
+        "live_eligible": false,
+        "name": "Sector strategy on 10 iShares US sector ETFs",
+        "score": 1
+      },
+      {
+        "category": "Stocks & ETFs",
+        "decided_at": "2027-01-01T08:24:48-05:00",
+        "decision": "REJECT",
+        "id": "SE86",
+        "live_eligible": false,
+        "name": "Barroso-Santa-Clara risk-managed sector momentum, top-3 of 10 iShares sector ETFs scaled to target vol",
+        "score": 1
       }
     ],
-    "as_of": "2026-12-31 16:00:00 ET",
-    "as_of_source": "mark PT-AUTO-NC06-2026-12-23-001",
+    "as_of": "2027-01-01 08:35:00 ET",
+    "as_of_source": "risk_decisions.json updated_at",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
       "eyebrow": "Trading team",
@@ -2285,11 +2430,11 @@
       "paper_approved_total": 4,
       "rule": "results_table.csv has no category column. Classification used here: Crypto if the strategy id letter-prefix is CX or NH, or the name contains crypto/bitcoin/btc/eth/coin keywords; Options if the letter-prefix is NO or OP, or the name contains 'option'; everything else is Stocks & ETFs.",
       "tested": {
-        "Crypto": 102,
+        "Crypto": 104,
         "Options": 31,
-        "Stocks & ETFs": 251
+        "Stocks & ETFs": 260
       },
-      "tested_total": 384
+      "tested_total": 395
     },
     "deterioration": {
       "flagged": [],
@@ -2299,7 +2444,7 @@
     "event_flags": [],
     "file_freshness": [
       {
-        "as_of": "2026-12-28T10:35:00-05:00",
+        "as_of": "2027-01-01T08:35:00-05:00",
         "label": "Risk file",
         "source": "risk_decisions.json"
       },
@@ -2326,12 +2471,12 @@
     ],
     "funnel": [
       {
-        "count": 384,
+        "count": 395,
         "label": "Tested (results_table.csv)",
         "source": "research/results_table.csv"
       },
       {
-        "count": 173,
+        "count": 184,
         "label": "Reviewed (approved_strategies.json)",
         "source": "approved_strategies.json"
       },
@@ -2352,7 +2497,6 @@
       }
     ],
     "issues": [
-      "mark_stale · PT-SB29-2026-10-30-001 · source paper_trades.json",
       "mark_stale · PT-SE01-2026-11-02-001 · source paper_trades.json",
       "mark_missing · PT-SB11-2026-11-18-001 · source paper_trades.json"
     ],
@@ -2367,13 +2511,13 @@
         "format": "money",
         "hint": "Recorded equity plus open production-book unrealized P&L from the freshest sourced mark. Not a brokerage stream.",
         "label": "Mark-adjusted equity",
-        "value": 195.9091
+        "value": 196.2024
       },
       {
         "format": "pnl",
         "hint": "Open production paper trades only",
         "label": "Open unrealized P&L",
-        "value": -4.0909
+        "value": -3.7976
       },
       {
         "format": "money",
@@ -2390,7 +2534,7 @@
       },
       {
         "format": "int",
-        "hint": "167 rejected in approved_strategies.json",
+        "hint": "178 rejected in approved_strategies.json",
         "label": "Paper approved",
         "value": 4
       },
@@ -2443,9 +2587,9 @@
           "id": "SB29",
           "losses": 0,
           "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
-          "open_mark_as_of": "2026-12-31 15:40:01 ET",
+          "open_mark_as_of": "2026-12-31 16:00:00 ET (Yahoo regular-session official close)",
           "open_trades": 1,
-          "open_unrealized_pnl_usd": -4.0909,
+          "open_unrealized_pnl_usd": -3.7976,
           "reachable_by_trade_50": true,
           "realized_pnl_usd": 0,
           "score": 3,
@@ -2501,7 +2645,7 @@
     },
     "min_account": [
       {
-        "count": 317,
+        "count": 328,
         "label": "Under $500",
         "tier": "under_500"
       },
@@ -2543,9 +2687,9 @@
         "executed_at": null,
         "legs": [
           {
-            "change_pct": -3.772894503988438,
+            "change_pct": -3.7436250464667733,
             "fill_price": 751.545,
-            "last_price": 723.19,
+            "last_price": 723.4099731445312,
             "notional_usd": 33.68,
             "price_time": "2026-10-30T14:43:21-04:00 (latest available Yahoo print; feed stale)",
             "shares": 0.044814,
@@ -2554,9 +2698,9 @@
             "weight_pct": 42.1
           },
           {
-            "change_pct": -4.515931372549005,
+            "change_pct": -4.6691165250890325,
             "fill_price": 81.6,
-            "last_price": 77.915,
+            "last_price": 77.79000091552734,
             "notional_usd": 31.76,
             "price_time": "2026-10-30T15:44:57-04:00",
             "shares": 0.389216,
@@ -2565,9 +2709,9 @@
             "weight_pct": 39.7
           },
           {
-            "change_pct": -7.841149133924807,
+            "change_pct": -7.934092414360657,
             "fill_price": 355.05,
-            "last_price": 327.21,
+            "last_price": 326.8800048828125,
             "notional_usd": 14.56,
             "price_time": "2026-10-30T15:44:04-04:00",
             "shares": 0.041008,
@@ -2577,12 +2721,12 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-31 15:40:01 ET",
-          "basket_value_usd": 75.9091,
+          "as_of": "2026-12-31 16:00:00 ET (Yahoo regular-session official close)",
+          "basket_value_usd": 75.8389,
           "freshness": "recent",
-          "mark_source": "alerts/poll.log",
+          "mark_source": "paper_trades.json",
           "realized_pnl_net_fees_usd": null,
-          "unrealized_pnl_usd": -4.0909
+          "unrealized_pnl_usd": -3.7976
         },
         "mode": "paper",
         "name": null,
@@ -2601,7 +2745,7 @@
         "time_exits": [
           {
             "action": "month-end rebalance",
-            "date": "2026-12-31",
+            "date": "2027-01-29",
             "time": "16:00"
           }
         ],
@@ -2667,11 +2811,11 @@
         "oos_win": 1.0,
         "paper": {
           "closed_trades": 0,
-          "notes": "Initial month-end allocation Oct 30 2026 at $80. Rebalanced Nov 30 2026 official close to inverse-60d-vol weights SPY 28.0 / TLT 49.7 / GLD 22.3 on current equity $78.14 (not topped up; unproven, $80/$8 cap and $72 stop unchanged). Next rebalance Dec 31 2026 close.",
+          "notes": "Initial month-end allocation Oct 30 2026 at $80. Rebalanced Nov 30 2026 official close to inverse-60d-vol weights SPY 28.0 / TLT 49.7 / GLD 22.3 on current equity $78.14 (not topped up; unproven, $80/$8 cap and $72 stop unchanged). Next rebalance Dec 31 2026 close. Rebalanced Dec 31 2026 official close to inverse-60d-vol allocation SPY 26.25 / TLT 51.16 / GLD 22.59 on current equity 75.84 USD (not topped up; $80/$8 cap and $72 stop unchanged). GLD unchanged because its adjustment was below $1. Logged late on Jan 1, 2027 using Dec 31 close prices. Next rebalance Jan 29 2027 close.",
           "open_trades": 1,
-          "realized_pnl_usd": -0.2963,
+          "realized_pnl_usd": -0.3637,
           "trades": 1,
-          "unrealized_pnl_usd": -2.8278,
+          "unrealized_pnl_usd": -3.7976,
           "wins": 0
         },
         "replay_cagr_pct": 2.68,
@@ -6877,6 +7021,10 @@
         "count": 2
       },
       {
+        "batch": "2027-01-01_light",
+        "count": 2
+      },
+      {
         "batch": "2026-10-31e",
         "count": 1
       },
@@ -7159,13 +7307,49 @@
       {
         "batch": "2026-12-25_OPT03",
         "count": 1
+      },
+      {
+        "batch": "2027-01-01_SE78",
+        "count": 1
+      },
+      {
+        "batch": "2027-01-01_SE79",
+        "count": 1
+      },
+      {
+        "batch": "2027-01-01_SE81",
+        "count": 1
+      },
+      {
+        "batch": "2027-01-01_SE82",
+        "count": 1
+      },
+      {
+        "batch": "2027-01-01_SE84",
+        "count": 1
+      },
+      {
+        "batch": "2027-01-01_SE83",
+        "count": 1
+      },
+      {
+        "batch": "2027-01-01_SE85",
+        "count": 1
+      },
+      {
+        "batch": "2027-01-01_SE86",
+        "count": 1
+      },
+      {
+        "batch": "2027-01-01_SE80",
+        "count": 1
       }
     ],
     "score_counts": {
-      "1": 189,
-      "2": 159,
-      "3": 22,
-      "4": 5,
+      "1": 193,
+      "2": 164,
+      "3": 23,
+      "4": 6,
       "5": 5
     },
     "sources": [
@@ -7488,9 +7672,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2027-01-01T08:15:04.536357-05:00",
+    "built_at_et": "2027-01-01T08:25:03.192026-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2027-01-01T13:15:04Z",
+    "generated_at": "2027-01-01T13:25:03Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7500,21 +7684,21 @@
   "input_fingerprint": {
     "files": [
       {
-        "bytes": 24176,
+        "bytes": 29113,
         "path": "paper_trades.json",
-        "sha256": "36763d4692669016e53b2ca2e07e8301bd9213479454d3abe470785b777ee32e",
+        "sha256": "f601eada534952cb5ebc79d3a80a8f76062de8397738a6db441934824fcbb12a",
         "status": "ok"
       },
       {
-        "bytes": 2043,
+        "bytes": 2044,
         "path": "live_positions.json",
-        "sha256": "cfb6fbb6dda83bc76e5694abdf6a8bb130751723cd0045a08a160ae6032ff27d",
+        "sha256": "7b6aaf651ece930510ee7e9ed4e52be5d9d078784896b1e6e0cd5cf4b4107328",
         "status": "ok"
       },
       {
-        "bytes": 148501,
+        "bytes": 157892,
         "path": "approved_strategies.json",
-        "sha256": "89f239fe43df633515308e9242efdd471a1353e0a65486ce50acf8674eb7f931",
+        "sha256": "58ad6c9411452a057c2b07960073f4d573f28fa1ff92b685c11742451951b0d2",
         "status": "ok"
       },
       {
@@ -7524,15 +7708,15 @@
         "status": "ok"
       },
       {
-        "bytes": 3139,
+        "bytes": 3511,
         "path": "strategy_performance.json",
-        "sha256": "e8ed2dd8c6c91c0c84c4f1641d360708ee867aef8ac52d4eb28051684e415534",
+        "sha256": "ac862f591436508cb52618bba20b71148bc00838900c2fc9dde0c50b0c07ffe9",
         "status": "ok"
       },
       {
-        "bytes": 13260,
+        "bytes": 15660,
         "path": "risk_decisions.json",
-        "sha256": "4ff5f8bef5dea0eb9621c1957f9b95e3a548e49d64e098d95d32aa9bab30bdec",
+        "sha256": "3cd4d6c92071114dc0ae4e7baa727f3eb2cfabe55bf52382fe041f0cdec35589",
         "status": "ok"
       },
       {
@@ -7578,15 +7762,15 @@
         "status": "ok"
       },
       {
-        "bytes": 265102,
+        "bytes": 271485,
         "path": "research/results_table.csv",
-        "sha256": "bf9d4673d479842a507471a639178a5b5a574e53ee9d89f619e207b9f9546c10",
+        "sha256": "4194b3018d502ff71c4bff045c1e0745782a3eea1fc6c7b9aaa7d9fb3e0db02d",
         "status": "ok"
       },
       {
-        "bytes": 66881,
+        "bytes": 72472,
         "path": "research/queue.md",
-        "sha256": "b99964522786465e0bb084b95cf72f3e66adea8495613dad533451c884c5299d",
+        "sha256": "05224348c618b15f7b2b5430bd611b4e227162108d8c3734dabeaf5a94039d48",
         "status": "ok"
       },
       {
@@ -7602,9 +7786,9 @@
         "status": "ok"
       },
       {
-        "bytes": 5617,
+        "bytes": 6198,
         "path": "PAPER_INCUBATION.md",
-        "sha256": "bde095fdb0b1a085a9c9a581342b39e55d502a761a9b9a529793d8a519128761",
+        "sha256": "232e870dc6116d675950793ef5b5b54c5914b868bf18fbe22f5e0efa4ea20291",
         "status": "ok"
       },
       {
@@ -7634,7 +7818,7 @@
       {
         "bytes": 662,
         "path": "alerts/alert_levels.json",
-        "sha256": "5649a6a41aa4eff0239d865b1d4598c2778b53399ba51a545b70f282aac8749e",
+        "sha256": "cf8ce5a6e7aa48c786512034d556751e513831804569750c172bcc2333479175",
         "status": "ok"
       }
     ]
@@ -7696,25 +7880,25 @@
         }
       ],
       "mark": {
-        "as_of": "2026-12-31 15:40:01 ET",
-        "basket_value_usd": 75.9091,
+        "as_of": "2026-12-31 16:00:00 ET (Yahoo regular-session official close)",
+        "basket_value_usd": 75.8389,
         "leg_prices": {
-          "GLD": 327.21,
-          "SPY": 723.19,
-          "TLT": 77.915
+          "GLD": 326.8800048828125,
+          "SPY": 723.4099731445312,
+          "TLT": 77.79000091552734
         },
-        "mark_as_of": "2026-12-31 15:40:01 ET",
-        "mark_source": "alerts/poll.log",
+        "mark_as_of": "2026-12-31 16:00:00 ET (Yahoo regular-session official close)",
+        "mark_source": "paper_trades.json",
         "price_kind": "official_close",
-        "price_source": "alerts poller output",
-        "realized_pnl_usd": -0.2963,
-        "total_pnl_pct": -3.9051,
-        "total_pnl_usd": -3.1241,
-        "unrealized_pnl_usd": -4.0909
+        "price_source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com) daily bars",
+        "realized_pnl_usd": -0.3637,
+        "total_pnl_pct": -5.2016,
+        "total_pnl_usd": -4.1613,
+        "unrealized_pnl_usd": -3.7976
       },
       "mark_freshness": {
-        "et": "2026-12-31T15:40:01-05:00",
-        "source": "2026-12-31 15:40:01 ET",
+        "et": "2026-12-31T16:00:00-05:00",
+        "source": "2026-12-31 16:00:00 ET (Yahoo regular-session official close)",
         "status": "recent"
       },
       "mode": "paper",
@@ -15040,7 +15224,7 @@
       "prescreen_fail": 20,
       "prescreen_other": 1,
       "prescreen_pass": 0,
-      "queued_for_friday": 13
+      "queued_for_friday": 4
     },
     "issues": [],
     "paper_approved": [
@@ -15495,71 +15679,6 @@
         "target": "CRYPTO_TESTER"
       },
       {
-        "asset_class": "stocks_etf",
-        "description": "Family: RiskParity_TrendFiltered_Core3_ETF (N=12). Trend-Filtered Inverse-Vol Risk Parity (Asness-Frazzini-Pedersen 2012 FAJ, SSRN 1986646 + Faber 2007 200d SMA) on 100% ex-burned VTI/IEF/IAU, monthl…",
-        "family": "RiskParity_TrendFiltered_Core3_ETF",
-        "id": "SE78",
-        "prescreen_check": "PASS",
-        "queued_at": "2026-12-25 08:03 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE78.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: Equity_FactorMomentum_SmartBeta_ETF (N=12). Smart-Beta Equity Factor Momentum Rotation (Gupta-Kelly 2019 JPM / AQR; Ehsani-Linnainmaa 2022 JF) on 100% ex-burned MTUM/QUAL/VLUE/USMV/SIZE/SCHD,…",
-        "family": "Equity_FactorMomentum_SmartBeta_ETF",
-        "id": "SE79",
-        "prescreen_check": "PASS",
-        "queued_at": "2026-12-25 08:03 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE79.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: Calendar_TurnOfMonth_Flow_ETF (N=11). Turn-of-the-Month Institutional Payday Flow Effect (Lakonishok-Smidt 1988 RFS; McConnell-Xu 2008 FAJ; Quantpedia) on 100% ex-burned VTI, long close T-2 t…",
-        "family": "Calendar_TurnOfMonth_Flow_ETF",
-        "id": "SE80",
-        "prescreen_check": "PASS",
-        "queued_at": "2026-12-25 08:03 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE80.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: Calendar_Halloween_SellInMay_ETF (N=14 + prior NB10 variants). International Halloween / Sell-in-May (Bouman-Jacobsen 2002 AER; Jacobsen-Zhang SSRN 2154873) on 16 ex-burned ETFs (VTI + 15 cou…",
-        "family": "Calendar_Halloween_SellInMay_ETF",
-        "id": "SE81",
-        "prescreen_check": "PASS",
-        "queued_at": "2026-12-28 08:01 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE81.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: Equity_SectorMomentum_Rotation_ETF (N=14 + prior NB02/NM14 variants). Industry momentum (Moskowitz-Grinblatt 1999 JF; Antonacci abs filter) on 11 ex-burned Vanguard sector ETFs (VGT/VHT/VFH/V…",
-        "family": "Equity_SectorMomentum_Rotation_ETF",
-        "id": "SE82",
-        "prescreen_check": "PASS",
-        "queued_at": "2026-12-28 08:01 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE82.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
-      },
-      {
         "asset_class": "crypto",
         "description": "Family: Crypto_MomentumTurningPoints_DynamicSpeed (N=14; related CX01/CX09/CX41/NE08 TSMOM flagged). Momentum Turning Points / dynamic-speed trend (Goulding-Harvey-Mazzoleni 2023 JFE, SSRN 3489539) o…",
         "family": "Crypto_MomentumTurningPoints_DynamicSpeed",
@@ -15571,58 +15690,6 @@
         "status": "QUEUED",
         "tag": "RUN_LIGHT",
         "target": "CRYPTO_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: Calendar_ReturnSeasonality_CrossSection_ETF (N=14). Cross-country same-calendar-month return seasonality (Keloharju-Linnainmaa-Nyberg 2016 JF, SSRN 2224246; Heston-Sadka 2008/2010) on 15 ex-b…",
-        "family": "Calendar_ReturnSeasonality_CrossSection_ETF",
-        "id": "SE83",
-        "prescreen_check": null,
-        "queued_at": "2026-12-29 07:58 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE83.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: Equity_SectorResidualMomentum_ETF (N=14; related SE82/NB02/NM14 sector momentum flagged). Sector Residual Momentum (Blitz-Huij-Martens 2011 JEF, SSRN 2319861) on 11 ex-burned Vanguard sector…",
-        "family": "Equity_SectorResidualMomentum_ETF",
-        "id": "SE84",
-        "prescreen_check": null,
-        "queued_at": "2026-12-29 07:58 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE84.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: Equity_LowRiskAnomaly_SectorETF (N=11; NB03 factor rotation related, flagged). Low-volatility sector rotation (Blitz-van Vliet 2007 JPM, SSRN 980865; Baker-Bradley-Wurgler 2011 FAJ) on 10 ex-…",
-        "family": "Equity_LowRiskAnomaly_SectorETF",
-        "id": "SE85",
-        "prescreen_check": null,
-        "queued_at": "2027-01-01 08:04 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE85.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
-      },
-      {
-        "asset_class": "stocks_etf",
-        "description": "Family: Equity_SectorMomentum_RiskManaged_ETF (N=12; same core hypothesis as SE82/SE84/NB02/NM14 sector momentum - fold into N at tester's judgment). Risk-managed sector momentum (Barroso-Santa-Clara…",
-        "family": "Equity_SectorMomentum_RiskManaged_ETF",
-        "id": "SE86",
-        "prescreen_check": null,
-        "queued_at": "2027-01-01 08:04 ET",
-        "source": "research/queue.md",
-        "spec": "research/specs/SE86.md",
-        "status": "QUEUED",
-        "tag": "RUN_LIGHT",
-        "target": "STOCKS_ETF_TESTER"
       }
     ],
     "sources": [
@@ -15636,13 +15703,13 @@
   "position_legs_paper_or_unspecified": [
     {
       "avg_price": 751.545,
-      "cost_basis_usd": 22.482,
-      "last_rebalance_at": "2026-11-30T16:00:00-05:00",
+      "cost_basis_usd": 20.6805,
+      "last_rebalance_at": "2026-12-31T16:00:00-05:00",
       "mode": "paper",
-      "next_action": "Rebalance at Dec 31 2026 month-end close",
+      "next_action": "Rebalance at Jan 29 2027 month-end close",
       "opened_at": "2026-10-30T15:52:52-04:00",
       "setup_id": "SB29-2026-10-30-MONTHEND",
-      "shares": 0.029914,
+      "shares": 0.027517,
       "stop": {
         "level_usd": 72.0,
         "rule": "Close all three SB29 legs if combined basket value at the daily close is <= $72.00 (-10%, = $8 risk)",
@@ -15655,14 +15722,14 @@
       "trade_id": "PT-SB29-2026-10-30-001"
     },
     {
-      "avg_price": 81.5835,
-      "cost_basis_usd": 38.8749,
-      "last_rebalance_at": "2026-11-30T16:00:00-05:00",
+      "avg_price": 81.4139,
+      "cost_basis_usd": 40.6088,
+      "last_rebalance_at": "2026-12-31T16:00:00-05:00",
       "mode": "paper",
-      "next_action": "Rebalance at Dec 31 2026 month-end close",
+      "next_action": "Rebalance at Jan 29 2027 month-end close",
       "opened_at": "2026-10-30T15:52:52-04:00",
       "setup_id": "SB29-2026-10-30-MONTHEND",
-      "shares": 0.476505,
+      "shares": 0.498795,
       "stop": {
         "level_usd": 72.0,
         "rule": "Close all three SB29 legs if combined basket value at the daily close is <= $72.00 (-10%, = $8 risk)",
@@ -15677,9 +15744,9 @@
     {
       "avg_price": 350.0748,
       "cost_basis_usd": 18.3471,
-      "last_rebalance_at": "2026-11-30T16:00:00-05:00",
+      "last_rebalance_at": "2026-12-31T16:00:00-05:00",
       "mode": "paper",
-      "next_action": "Rebalance at Dec 31 2026 month-end close",
+      "next_action": "Rebalance at Jan 29 2027 month-end close",
       "opened_at": "2026-10-30T15:52:52-04:00",
       "setup_id": "SB29-2026-10-30-MONTHEND",
       "shares": 0.052409,
@@ -15715,10 +15782,10 @@
         "symbols": []
       },
       "stocks_etf": {
-        "cost_usd": 79.704,
-        "market_value_usd": 76.8762,
+        "cost_usd": 79.6364,
+        "market_value_usd": 75.8388,
         "open_positions": 3,
-        "pct_of_equity": 39.08,
+        "pct_of_equity": 38.75,
         "symbols": [
           "SPY",
           "TLT",
@@ -15728,13 +15795,13 @@
     },
     "by_asset_class_basis": "open production legs from live_positions.json (shares x latest recorded leg price from the paper_trades.json mark; falls back to recorded value_usd). open_positions counts legs.",
     "cash_basis": "recorded account equity + realized P&L of closed production paper trades - entry notional of OPEN production paper trades",
-    "cash_pct": 60.77,
+    "cash_pct": 61.07,
     "cash_usd": 119.5329,
     "deployed_basis": "sum of total_notional_usd of OPEN production paper trades (same basis as dashboard.account.deployed_usd)",
-    "deployed_pct": 40.67,
+    "deployed_pct": 40.87,
     "deployed_usd": 80.0,
     "issues": [],
-    "open_unrealized_pnl_usd": -2.8278,
+    "open_unrealized_pnl_usd": -3.7976,
     "paused_strategies": [
       {
         "decision": "PAUSED",
@@ -15796,19 +15863,19 @@
         "backtest_oos_sharpe": 0.7770023878724202,
         "closed_trades": 0,
         "decision": "PAPER_APPROVED",
-        "distance_to_pause_pct": 90.24,
-        "drawdown_pct": -4.3233,
+        "distance_to_pause_pct": 87.32,
+        "drawdown_pct": -5.6143,
         "health_note": "100 = furthest from the auto-pause trip, 0 = at or past it; minimum across evaluated rules.",
-        "health_score": 90.24,
+        "health_score": 87.32,
         "id": "SB29",
-        "max_drawdown_pct": -4.3233,
+        "max_drawdown_pct": -5.6143,
         "open_trades": 1,
-        "realized_pnl_usd": -0.2963,
+        "realized_pnl_usd": -0.3637,
         "rules": [
           {
             "backtest_oos_maxdd_pct": -22.1406,
-            "current_drawdown_pct": -4.3233,
-            "distance_to_pause_pct": 90.24,
+            "current_drawdown_pct": -5.6143,
+            "distance_to_pause_pct": 87.32,
             "limit_drawdown_pct": -44.2812,
             "rule": "paper_drawdown_vs_2x_backtest_maxdd",
             "source": "PAPER_INCUBATION.md exit rules ('Paper drawdown beyond 2x the backtest MaxDD'); backtest OOS_MaxDD from research/results_table.csv"
@@ -15824,7 +15891,7 @@
         "sharpe": null,
         "sharpe_note": "null: fewer than 2 closed paper trades",
         "trade_count": 1,
-        "unrealized_pnl_usd": -2.8278,
+        "unrealized_pnl_usd": -3.7976,
         "win_rate_pct": null
       },
       {
@@ -15964,11 +16031,19 @@
       "total_open_risk_usd": 8.0
     },
     "total_equity_basis": "recorded account equity (risk_decisions.json) + realized P&L of closed production paper trades + open production unrealized P&L (latest mark in paper_trades.json)",
-    "total_equity_usd": 196.7051
+    "total_equity_usd": 195.7353
   },
   "schedule": {
     "issues": [],
-    "next_expected_trade": null,
+    "next_expected_trade": {
+      "condition": "Month-end rebalance of the open basket (paper_trades.json rebalances[].next_rebalance).",
+      "kind": "scheduled_rebalance",
+      "scheduled_at": "2027-01-29T16:00:00-05:00",
+      "scheduled_at_utc": "2027-01-29T21:00:00Z",
+      "source": "paper_trades.json PT-SB29-2026-10-30-001",
+      "strategy_id": "SB29",
+      "symbol": null
+    },
     "next_expected_trade_note": "Earliest future calendar-scheduled paper event recorded on the desk (watch_levels.json calendar windows, scheduled rebalances). Price-triggered entries (breakout/band levels) have no scheduled time and are not treated as scheduled trades. null = nothing scheduled.",
     "next_testing_window": {
       "end_iso": "2027-01-08T07:20:00-05:00",
@@ -15980,7 +16055,17 @@
       "start_utc": "2027-01-08T11:00:00Z",
       "timezone": "America/New_York"
     },
-    "upcoming_scheduled": []
+    "upcoming_scheduled": [
+      {
+        "condition": "Month-end rebalance of the open basket (paper_trades.json rebalances[].next_rebalance).",
+        "kind": "scheduled_rebalance",
+        "scheduled_at": "2027-01-29T16:00:00-05:00",
+        "scheduled_at_utc": "2027-01-29T21:00:00Z",
+        "source": "paper_trades.json PT-SB29-2026-10-30-001",
+        "strategy_id": "SB29",
+        "symbol": null
+      }
+    ]
   },
   "schema_version": 2,
   "snapshot": {
@@ -15988,7 +16073,7 @@
       "PAPER_APPROVED": 4,
       "PAPER_INCUBATION": 1,
       "PAUSED": 1,
-      "REJECT": 167
+      "REJECT": 178
     },
     "approvals": [
       {
@@ -17374,6 +17459,94 @@
         "id": "OPT04",
         "live_eligible": false,
         "name": "Pre-earnings drift long call, 12 S&P 500 equities (single-leg options)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2027-01-01T08:18:27-05:00",
+        "decision": "REJECT",
+        "id": "CX42",
+        "live_eligible": false,
+        "name": "Vol-Adaptive KAMA Trend, BTC/ETH"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2027-01-01T08:18:27-05:00",
+        "decision": "REJECT",
+        "id": "CX43",
+        "live_eligible": false,
+        "name": "Momentum Turning Points, BTC/ETH weekly (100/50/0 states)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2027-01-01T08:23:28-05:00",
+        "decision": "REJECT",
+        "id": "SE78",
+        "live_eligible": false,
+        "name": "SE78 3-ETF strategy (see research/se78/SCORECARD.md)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2027-01-01T08:24:16-05:00",
+        "decision": "REJECT",
+        "id": "SE79",
+        "live_eligible": false,
+        "name": "Vol-scaled factor momentum on 6 smart-beta ETFs (MTUM/QUAL/VLUE/USMV/SIZE/SCHD)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2027-01-01T08:24:16-05:00",
+        "decision": "REJECT",
+        "id": "SE80",
+        "live_eligible": false,
+        "name": "VTI single-ETF timing rule"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2027-01-01T08:24:16-05:00",
+        "decision": "REJECT",
+        "id": "SE81",
+        "live_eligible": false,
+        "name": "International Halloween / Sell-in-May seasonal on 15 ex-burned country ETFs + VTI (hold Nov-Apr, T-bills May-Oct)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2027-01-01T08:24:16-05:00",
+        "decision": "REJECT",
+        "id": "SE82",
+        "live_eligible": false,
+        "name": "Moskowitz-Grinblatt sector momentum, top-3 of 11 Vanguard sector ETFs with T-bill filter"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2027-01-01T08:24:16-05:00",
+        "decision": "REJECT",
+        "id": "SE84",
+        "live_eligible": false,
+        "name": "Blitz-Huij-Martens sector residual momentum, top-3 of 11 Vanguard sector ETFs"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2027-01-01T08:24:48-05:00",
+        "decision": "REJECT",
+        "id": "SE83",
+        "live_eligible": false,
+        "name": "Country ETF strategy on 15 ex-burned country ETFs (same universe as SE81)"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2027-01-01T08:24:48-05:00",
+        "decision": "REJECT",
+        "id": "SE85",
+        "live_eligible": false,
+        "name": "Sector strategy on 10 iShares US sector ETFs"
+      },
+      {
+        "backtest_score": 1,
+        "decided_at": "2027-01-01T08:24:48-05:00",
+        "decision": "REJECT",
+        "id": "SE86",
+        "live_eligible": false,
+        "name": "Barroso-Santa-Clara risk-managed sector momentum, top-3 of 10 iShares sector ETFs scaled to target vol"
       }
     ],
     "calculation_notes": [
@@ -17385,11 +17558,6 @@
       "pending_strategies.json entries that already appear in approved_strategies.json (or a rejected/decided file) are shown with their decided status, not as pending."
     ],
     "issues": [
-      {
-        "issue": "mark_stale",
-        "source": "paper_trades.json",
-        "trade_id": "PT-SB29-2026-10-30-001"
-      },
       {
         "issue": "mark_stale",
         "source": "paper_trades.json",
@@ -17435,25 +17603,25 @@
           }
         ],
         "mark": {
-          "as_of": "2026-12-31 15:40:01 ET",
-          "basket_value_usd": 75.9091,
+          "as_of": "2026-12-31 16:00:00 ET (Yahoo regular-session official close)",
+          "basket_value_usd": 75.8389,
           "leg_prices": {
-            "GLD": 327.21,
-            "SPY": 723.19,
-            "TLT": 77.915
+            "GLD": 326.8800048828125,
+            "SPY": 723.4099731445312,
+            "TLT": 77.79000091552734
           },
-          "mark_as_of": "2026-12-31 15:40:01 ET",
-          "mark_source": "alerts/poll.log",
+          "mark_as_of": "2026-12-31 16:00:00 ET (Yahoo regular-session official close)",
+          "mark_source": "paper_trades.json",
           "price_kind": "official_close",
-          "price_source": "alerts poller output",
-          "realized_pnl_usd": -0.2963,
-          "total_pnl_pct": -3.9051,
-          "total_pnl_usd": -3.1241,
-          "unrealized_pnl_usd": -4.0909
+          "price_source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com) daily bars",
+          "realized_pnl_usd": -0.3637,
+          "total_pnl_pct": -5.2016,
+          "total_pnl_usd": -4.1613,
+          "unrealized_pnl_usd": -3.7976
         },
         "mark_freshness": {
-          "et": "2026-12-31T15:40:01-05:00",
-          "source": "2026-12-31 15:40:01 ET",
+          "et": "2026-12-31T16:00:00-05:00",
+          "source": "2026-12-31 16:00:00 ET (Yahoo regular-session official close)",
           "status": "recent"
         },
         "mode": "paper",
@@ -17655,18 +17823,19 @@
       "SB29": {
         "closed_trades": 0,
         "initialized_at": "2026-10-30T15:52:52-04:00",
-        "last_marked_at": "2026-12-29T16:00:00-05:00",
-        "last_rebalance_at": "2026-11-30T16:00:00-05:00",
+        "last_marked_at": "2026-12-31T16:00:00-05:00",
+        "last_rebalance_at": "2026-12-31T16:00:00-05:00",
         "losses": 0,
         "mode": "paper",
-        "notes": "Initial month-end allocation Oct 30 2026 at $80. Rebalanced Nov 30 2026 official close to inverse-60d-vol weights SPY 28.0 / TLT 49.7 / GLD 22.3 on current equity $78.14 (not topped up; unproven, $80/$8 cap and $72 stop unchanged). Next rebalance Dec 31 2026 close.",
+        "next_rebalance": "2027-01-29T16:00:00-05:00",
+        "notes": "Initial month-end allocation Oct 30 2026 at $80. Rebalanced Nov 30 2026 official close to inverse-60d-vol weights SPY 28.0 / TLT 49.7 / GLD 22.3 on current equity $78.14 (not topped up; unproven, $80/$8 cap and $72 stop unchanged). Next rebalance Dec 31 2026 close. Rebalanced Dec 31 2026 official close to inverse-60d-vol allocation SPY 26.25 / TLT 51.16 / GLD 22.59 on current equity 75.84 USD (not topped up; $80/$8 cap and $72 stop unchanged). GLD unchanged because its adjustment was below $1. Logged late on Jan 1, 2027 using Dec 31 close prices. Next rebalance Jan 29 2027 close.",
         "open_trades": 1,
         "proven": false,
-        "realized_pnl_usd": -0.2963,
+        "realized_pnl_usd": -0.3637,
         "starting_notional_usd": 80,
         "strategy": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
         "trades": 1,
-        "unrealized_pnl_usd": -2.8278,
+        "unrealized_pnl_usd": -3.7976,
         "wins": 0
       },
       "SE01": {
@@ -17696,13 +17865,13 @@
     "positions": [
       {
         "avg_price": 751.545,
-        "cost_basis_usd": 22.482,
-        "last_rebalance_at": "2026-11-30T16:00:00-05:00",
+        "cost_basis_usd": 20.6805,
+        "last_rebalance_at": "2026-12-31T16:00:00-05:00",
         "mode": "paper",
-        "next_action": "Rebalance at Dec 31 2026 month-end close",
+        "next_action": "Rebalance at Jan 29 2027 month-end close",
         "opened_at": "2026-10-30T15:52:52-04:00",
         "setup_id": "SB29-2026-10-30-MONTHEND",
-        "shares": 0.029914,
+        "shares": 0.027517,
         "stop": {
           "level_usd": 72.0,
           "rule": "Close all three SB29 legs if combined basket value at the daily close is <= $72.00 (-10%, = $8 risk)",
@@ -17715,14 +17884,14 @@
         "trade_id": "PT-SB29-2026-10-30-001"
       },
       {
-        "avg_price": 81.5835,
-        "cost_basis_usd": 38.8749,
-        "last_rebalance_at": "2026-11-30T16:00:00-05:00",
+        "avg_price": 81.4139,
+        "cost_basis_usd": 40.6088,
+        "last_rebalance_at": "2026-12-31T16:00:00-05:00",
         "mode": "paper",
-        "next_action": "Rebalance at Dec 31 2026 month-end close",
+        "next_action": "Rebalance at Jan 29 2027 month-end close",
         "opened_at": "2026-10-30T15:52:52-04:00",
         "setup_id": "SB29-2026-10-30-MONTHEND",
-        "shares": 0.476505,
+        "shares": 0.498795,
         "stop": {
           "level_usd": 72.0,
           "rule": "Close all three SB29 legs if combined basket value at the daily close is <= $72.00 (-10%, = $8 risk)",
@@ -17737,9 +17906,9 @@
       {
         "avg_price": 350.0748,
         "cost_basis_usd": 18.3471,
-        "last_rebalance_at": "2026-11-30T16:00:00-05:00",
+        "last_rebalance_at": "2026-12-31T16:00:00-05:00",
         "mode": "paper",
-        "next_action": "Rebalance at Dec 31 2026 month-end close",
+        "next_action": "Rebalance at Jan 29 2027 month-end close",
         "opened_at": "2026-10-30T15:52:52-04:00",
         "setup_id": "SB29-2026-10-30-MONTHEND",
         "shares": 0.052409,
@@ -17759,12 +17928,12 @@
       "account_equity": 200,
       "account_mode": "paper",
       "freshness": {
-        "et": "2026-12-28T10:35:00-05:00",
-        "source": "2026-12-28T10:35:00-05:00",
-        "status": "stale"
+        "et": "2027-01-01T08:35:00-05:00",
+        "source": "2027-01-01T08:35:00-05:00",
+        "status": "future"
       },
       "total_open_risk": 8.0,
-      "updated_at": "2026-12-28T10:35:00-05:00"
+      "updated_at": "2027-01-01T08:35:00-05:00"
     },
     "watch": {
       "coverage_complete": null,
@@ -18184,7 +18353,7 @@
       "SB29": {
         "asset_class": "stocks_etf",
         "closed_trades": 0,
-        "current_drawdown_pct": -4.3233,
+        "current_drawdown_pct": -5.6143,
         "decision": "PAPER_APPROVED",
         "drawdown_series": [
           {
@@ -18354,10 +18523,24 @@
             "drawdown_pct": -4.3233,
             "drawdown_usd": -3.4738,
             "value_usd": 76.8762
+          },
+          {
+            "cum_pnl_usd": -3.5618,
+            "date": "2026-12-30",
+            "drawdown_pct": -4.8685,
+            "drawdown_usd": -3.9118,
+            "value_usd": 76.4382
+          },
+          {
+            "cum_pnl_usd": -4.1611,
+            "date": "2026-12-31",
+            "drawdown_pct": -5.6143,
+            "drawdown_usd": -4.5111,
+            "value_usd": 75.8389
           }
         ],
         "id": "SB29",
-        "max_drawdown_pct": -4.3233,
+        "max_drawdown_pct": -5.6143,
         "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
         "notes": null,
         "open_trades": 1,
@@ -18416,20 +18599,20 @@
           },
           {
             "book": "production_paper",
-            "date": "2026-12-29",
+            "date": "2026-12-31",
             "fill_price": null,
             "leg": "trade_summary",
-            "mark_basket_value_usd": 76.8762,
+            "mark_basket_value_usd": 75.8389,
             "notional_usd": 80.0,
             "planned_price": null,
-            "pnl": -3.1241,
+            "pnl": -4.1613,
             "pnl_basis": "mark total_pnl_usd (realized + unrealized)",
             "shares": null,
             "side": "LONG",
             "slippage_bps": null,
             "status": "open",
             "symbol": "SPY+TLT+GLD",
-            "timestamp": "2026-12-29 16:00:00 ET (Yahoo regular-session official close)",
+            "timestamp": "2026-12-31 16:00:00 ET (Yahoo regular-session official close)",
             "trade_id": "PT-SB29-2026-10-30-001",
             "trade_status": "OPEN"
           }
