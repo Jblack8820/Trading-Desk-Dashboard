@@ -255,7 +255,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-31T21:26:09.888498-05:00",
+        "fetched_at": "2027-01-01T02:25:46.947558-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -436,15 +436,13 @@
         ],
         "status": "ok",
         "symbol": "BTC-USD",
-        "validation_issues": [
-          "BTC-USD: dropped 1 bars with missing/non-finite/non-positive close or bad timestamp"
-        ]
+        "validation_issues": []
       },
       "SPY": {
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2026-12-31T21:26:09.888498-05:00",
+        "fetched_at": "2027-01-01T02:25:46.947558-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -625,9 +623,7 @@
         ],
         "status": "ok",
         "symbol": "SPY",
-        "validation_issues": [
-          "SPY: 2026-12-31 close was null in daily bars; used meta.regularMarketPrice for that session"
-        ]
+        "validation_issues": []
       }
     },
     "source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com), daily bars, adjusted close when present; cached under routinize/cache/dashboard_benchmarks with a 45-minute TTL",
@@ -639,8 +635,8 @@
     "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2026-12-31T21:26:09.888498-05:00",
-  "content_hash": "29ac6736890a576a343fc60605313ef2c1e25a4e12a5be2bf478f1f454ae9c7f",
+  "built_at": "2027-01-01T02:25:46.947558-05:00",
+  "content_hash": "2b52227d5700d494a6a8533c050520695f7e0cc7911bc6004726615c38f090d4",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -6410,7 +6406,7 @@
       "events": [
         {
           "date": "Mon Dec 28",
-          "date_iso": "2026-12-28",
+          "date_iso": "2027-12-28",
           "event": "UK/Canada/Australia closed (Boxing Day sub)",
           "impact": "Low",
           "source": "Newsquawk",
@@ -6418,7 +6414,7 @@
         },
         {
           "date": "Mon Dec 28",
-          "date_iso": "2026-12-28",
+          "date_iso": "2027-12-28",
           "event": "US strike on Cuba. China AI-chip export bill becoming law unsigned",
           "impact": "High",
           "source": "Reuters / Yahoo Finance",
@@ -6426,7 +6422,7 @@
         },
         {
           "date": "Mon Dec 28",
-          "date_iso": "2026-12-28",
+          "date_iso": "2027-12-28",
           "event": "Advance goods trade balance (Nov)",
           "impact": "Med",
           "source": "Bent Pine",
@@ -6434,7 +6430,7 @@
         },
         {
           "date": "Mon Dec 28",
-          "date_iso": "2026-12-28",
+          "date_iso": "2027-12-28",
           "event": "Dallas Fed manufacturing (Dec)",
           "impact": "Low",
           "source": "Bent Pine",
@@ -6442,7 +6438,7 @@
         },
         {
           "date": "Mon Dec 28",
-          "date_iso": "2026-12-28",
+          "date_iso": "2027-12-28",
           "event": "$69bn 2Y note auction / $70bn 5Y note auction",
           "impact": "Med",
           "source": "Bent Pine",
@@ -6450,7 +6446,7 @@
         },
         {
           "date": "Tue Dec 29",
-          "date_iso": "2026-12-29",
+          "date_iso": "2027-12-29",
           "event": "S&P Case-Shiller and FHFA home prices (Oct)",
           "impact": "Low/Med",
           "source": "Bent Pine / Newsquawk",
@@ -6458,7 +6454,7 @@
         },
         {
           "date": "Tue Dec 29",
-          "date_iso": "2026-12-29",
+          "date_iso": "2027-12-29",
           "event": "Dallas Fed services (Dec)",
           "impact": "Low",
           "source": "Bent Pine",
@@ -6466,7 +6462,7 @@
         },
         {
           "date": "Tue Dec 29",
-          "date_iso": "2026-12-29",
+          "date_iso": "2027-12-29",
           "event": "$44bn 7Y note auction",
           "impact": "Med",
           "source": "Bent Pine",
@@ -6474,7 +6470,7 @@
         },
         {
           "date": "Wed Dec 30",
-          "date_iso": "2026-12-30",
+          "date_iso": "2027-12-30",
           "event": "Chicago PMI (Dec)",
           "impact": "Med",
           "source": "Bent Pine",
@@ -6482,7 +6478,7 @@
         },
         {
           "date": "Wed Dec 30",
-          "date_iso": "2026-12-30",
+          "date_iso": "2027-12-30",
           "event": "EIA crude inventories",
           "impact": "Med",
           "source": "Bent Pine",
@@ -6490,7 +6486,7 @@
         },
         {
           "date": "Wed Dec 30",
-          "date_iso": "2026-12-30",
+          "date_iso": "2027-12-30",
           "event": "FOMC minutes (Dec 8–9 meeting)",
           "impact": "High",
           "source": "Bent Pine / Newsquawk",
@@ -6498,7 +6494,7 @@
         },
         {
           "date": "Wed Dec 30",
-          "date_iso": "2026-12-30",
+          "date_iso": "2027-12-30",
           "event": "China NBS PMIs (Dec)",
           "impact": "Med",
           "source": "Bent Pine",
@@ -6506,7 +6502,7 @@
         },
         {
           "date": "Thu Dec 31",
-          "date_iso": "2026-12-31",
+          "date_iso": "2027-12-31",
           "event": "Initial and continuing jobless claims",
           "impact": "Med",
           "source": "Bent Pine / Newsquawk",
@@ -6514,7 +6510,7 @@
         },
         {
           "date": "Thu Dec 31",
-          "date_iso": "2026-12-31",
+          "date_iso": "2027-12-31",
           "event": "US bond market early close (NYE)",
           "impact": "Med",
           "source": "Bent Pine",
@@ -6522,7 +6518,7 @@
         },
         {
           "date": "Thu Dec 31",
-          "date_iso": "2026-12-31",
+          "date_iso": "2027-12-31",
           "event": "Year-end close. Desk: SB29 rebalance, NC06 TLT exit",
           "impact": "High (desk)",
           "source": "Desk files",
@@ -6530,7 +6526,7 @@
         },
         {
           "date": "Fri Jan 1",
-          "date_iso": "2026-01-01",
+          "date_iso": "2027-01-01",
           "event": "New Year's Day: US and global markets closed",
           "impact": "—",
           "source": "Bent Pine / Newsquawk",
@@ -7492,9 +7488,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2026-12-31T21:26:09.888498-05:00",
+    "built_at_et": "2027-01-01T02:25:46.947558-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2027-01-01T02:26:09Z",
+    "generated_at": "2027-01-01T07:25:46Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7554,7 +7550,7 @@
       {
         "kind": "parsed_events",
         "path": "events_calendar.md",
-        "sha256": "4d685aad30a4a837acfa8b9b5e10041ee9e0dd844078c29ad5b5762ba474bcf5",
+        "sha256": "ed1e640fd179101ab21e4953558585297bc2d00e444b23e0a22ce42ebd8d8373",
         "status": "ok"
       },
       {
