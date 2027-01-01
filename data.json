@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01 10:00:00 ET",
+  "as_of": "2027-01-01 10:50:53 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -273,7 +273,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2027-01-01T09:54:16.177956-05:00",
+        "fetched_at": "2027-01-01T10:40:03.325373-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -474,7 +474,7 @@
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2027-01-01T09:54:16.177956-05:00",
+        "fetched_at": "2027-01-01T10:40:03.325373-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -681,8 +681,8 @@
     "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2027-01-01T10:00:05.230924-05:00",
-  "content_hash": "99819b5e9b997f7e9c032636cce90d14db283a35e4e7ed51db1b2733d4df88f9",
+  "built_at": "2027-01-01T10:50:54.746167-05:00",
+  "content_hash": "99abbbe31982bef1577f40bca16b0de3b0790e277c661a4cd7cc4d0c4e809bdb",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -2412,7 +2412,7 @@
         "score": 1
       }
     ],
-    "as_of": "2027-01-01 10:00:00 ET",
+    "as_of": "2027-01-01 10:50:53 ET",
     "as_of_source": "mark PT-SB29-2026-10-30-001",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
@@ -2449,7 +2449,7 @@
         "source": "risk_decisions.json"
       },
       {
-        "as_of": "2027-01-01T08:34:33.477810-05:00",
+        "as_of": "2027-01-01T10:47:01.052279-05:00",
         "label": "Watch levels",
         "source": "watch_levels.json"
       },
@@ -2587,7 +2587,7 @@
           "id": "SB29",
           "losses": 0,
           "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
-          "open_mark_as_of": "2027-01-01 10:00:00 ET",
+          "open_mark_as_of": "2027-01-01 10:50:53 ET",
           "open_trades": 1,
           "open_unrealized_pnl_usd": -4.1612,
           "reachable_by_trade_50": true,
@@ -2721,7 +2721,7 @@
           }
         ],
         "mark": {
-          "as_of": "2027-01-01 10:00:00 ET",
+          "as_of": "2027-01-01 10:50:53 ET",
           "basket_value_usd": 75.8388,
           "freshness": "recent",
           "mark_source": "alerts/poll.log",
@@ -7506,7 +7506,7 @@
     "usage_source": "USAGE_RULES.md",
     "watcher": {
       "freshness": "recent",
-      "generated_at": "2027-01-01T08:34:33.477810-05:00",
+      "generated_at": "2027-01-01T10:47:01.052279-05:00",
       "level_count": 9,
       "levels": [
         {
@@ -7564,7 +7564,7 @@
           "enabled": true,
           "id": "NC06-TLT-WINDOW-2027-01-22",
           "kind": "calendar_window",
-          "level": 79.17,
+          "level": 77.79,
           "strategy_id": "NC06",
           "ticker": "TLT",
           "trigger": "calendar"
@@ -7576,7 +7576,7 @@
           "enabled": true,
           "id": "SB29-SPY-REBALANCE-20270129",
           "kind": "monthly_rebalance_window",
-          "level": 729.609985,
+          "level": 723.409973,
           "strategy_id": "SB29",
           "ticker": "SPY",
           "trigger": "calendar"
@@ -7588,7 +7588,7 @@
           "enabled": true,
           "id": "SB29-TLT-REBALANCE-20270129",
           "kind": "monthly_rebalance_window",
-          "level": 79.169998,
+          "level": 77.790001,
           "strategy_id": "SB29",
           "ticker": "TLT",
           "trigger": "calendar"
@@ -7600,21 +7600,21 @@
           "enabled": true,
           "id": "SB29-GLD-REBALANCE-20270129",
           "kind": "monthly_rebalance_window",
-          "level": 322.230011,
+          "level": 326.880005,
           "strategy_id": "SB29",
           "ticker": "GLD",
           "trigger": "calendar"
         },
         {
           "bar": "scheduled_close",
-          "condition": "2027-01-29 16:00 ET close; PAPER_INCUBATION monthly trend-gated inverse-vol rotation across 12 ex-burned ETFs (top 2/4: ITA, IBB); fills at next trading day Open (t+1).",
+          "condition": "2027-01-29 16:00 ET close; PAPER_INCUBATION monthly trend-gated inverse-vol rotation across 12 ex-burned ETFs (top 2/4: IBB, ITA); fills at next trading day Open (t+1).",
           "direction": "LONG",
           "enabled": true,
           "id": "SD05-REBALANCE-20270129",
           "kind": "monthly_rebalance_window",
           "level": 0.5,
           "strategy_id": "SD05",
-          "ticker": "ITA,IBB",
+          "ticker": "IBB,ITA",
           "trigger": "calendar"
         }
       ],
@@ -7672,9 +7672,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2027-01-01T10:00:05.230924-05:00",
+    "built_at_et": "2027-01-01T10:50:54.746167-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2027-01-01T15:00:05Z",
+    "generated_at": "2027-01-01T15:50:54Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7702,9 +7702,9 @@
         "status": "ok"
       },
       {
-        "bytes": 15384,
+        "bytes": 15377,
         "path": "watch_levels.json",
-        "sha256": "ef89675da73c166243d0a7ee41138c3fa919548a8ded55df8ed10a724ca8edfc",
+        "sha256": "b3272c189eaa7df95c0418c050970d209cdab635e2c25457a32f039ac896ac63",
         "status": "ok"
       },
       {
@@ -7880,14 +7880,14 @@
         }
       ],
       "mark": {
-        "as_of": "2027-01-01 10:00:00 ET",
+        "as_of": "2027-01-01 10:50:53 ET",
         "basket_value_usd": 75.8388,
         "leg_prices": {
           "GLD": 326.88,
           "SPY": 723.41,
           "TLT": 77.79
         },
-        "mark_as_of": "2027-01-01 10:00:00 ET",
+        "mark_as_of": "2027-01-01 10:50:53 ET",
         "mark_source": "alerts/poll.log",
         "price_kind": "official_close",
         "price_source": "alerts poller output",
@@ -7897,8 +7897,8 @@
         "unrealized_pnl_usd": -4.1612
       },
       "mark_freshness": {
-        "et": "2027-01-01T10:00:00-05:00",
-        "source": "2027-01-01 10:00:00 ET",
+        "et": "2027-01-01T10:50:53-05:00",
+        "source": "2027-01-01 10:50:53 ET",
         "status": "recent"
       },
       "mode": "paper",
@@ -16093,13 +16093,13 @@
         "symbol": "GLD"
       },
       {
-        "condition": "2027-01-29 16:00 ET close; PAPER_INCUBATION monthly trend-gated inverse-vol rotation across 12 ex-burned ETFs (top 2/4: ITA, IBB); fills at next trading day Open (t+1).",
+        "condition": "2027-01-29 16:00 ET close; PAPER_INCUBATION monthly trend-gated inverse-vol rotation across 12 ex-burned ETFs (top 2/4: IBB, ITA); fills at next trading day Open (t+1).",
         "kind": "monthly_rebalance_window",
         "scheduled_at": "2027-01-29T16:00:00-05:00",
         "scheduled_at_utc": "2027-01-29T21:00:00Z",
         "source": "watch_levels.json SD05-REBALANCE-20270129",
         "strategy_id": "SD05",
-        "symbol": "ITA,IBB"
+        "symbol": "IBB,ITA"
       }
     ]
   },
@@ -17639,14 +17639,14 @@
           }
         ],
         "mark": {
-          "as_of": "2027-01-01 10:00:00 ET",
+          "as_of": "2027-01-01 10:50:53 ET",
           "basket_value_usd": 75.8388,
           "leg_prices": {
             "GLD": 326.88,
             "SPY": 723.41,
             "TLT": 77.79
           },
-          "mark_as_of": "2027-01-01 10:00:00 ET",
+          "mark_as_of": "2027-01-01 10:50:53 ET",
           "mark_source": "alerts/poll.log",
           "price_kind": "official_close",
           "price_source": "alerts poller output",
@@ -17656,8 +17656,8 @@
           "unrealized_pnl_usd": -4.1612
         },
         "mark_freshness": {
-          "et": "2027-01-01T10:00:00-05:00",
-          "source": "2027-01-01 10:00:00 ET",
+          "et": "2027-01-01T10:50:53-05:00",
+          "source": "2027-01-01 10:50:53 ET",
           "status": "recent"
         },
         "mode": "paper",
@@ -17974,12 +17974,12 @@
     "watch": {
       "coverage_complete": null,
       "freshness": {
-        "et": "2027-01-01T08:34:33.477810-05:00",
-        "source": "2027-01-01T08:34:33.477810-05:00",
+        "et": "2027-01-01T10:47:01.052279-05:00",
+        "source": "2027-01-01T10:47:01.052279-05:00",
         "status": "recent"
       },
       "gaps": null,
-      "generated_at": "2027-01-01T08:34:33.477810-05:00",
+      "generated_at": "2027-01-01T10:47:01.052279-05:00",
       "levels": [
         {
           "bar": "daily_close",
@@ -18064,7 +18064,7 @@
           "id": "NC06-TLT-WINDOW-2027-01-22",
           "invalidation_rule": "Always-invested calendar strategy; official last-five-session timing. No fabricated price stop.",
           "kind": "calendar_window",
-          "level": 79.17,
+          "level": 77.79,
           "near_pct": 0,
           "price_source": "Yahoo",
           "start": "2027-01-22T16:00:00-05:00",
@@ -18081,11 +18081,11 @@
           "id": "SB29-SPY-REBALANCE-20270129",
           "invalidation_rule": "Existing allocation weight check; $72 daily-close basket stop.",
           "kind": "monthly_rebalance_window",
-          "level": 729.609985,
+          "level": 723.409973,
           "level_note": "Reference last price; inverse 60d vol monthly rebalance. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=729.61; TLT=79.17; GLD=322.23",
+          "reference_leg_prices_soft": "SPY=723.41; TLT=77.79; GLD=326.88",
           "start": "2027-01-29T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "SPY",
@@ -18100,11 +18100,11 @@
           "id": "SB29-TLT-REBALANCE-20270129",
           "invalidation_rule": "Existing allocation weight check; $72 daily-close basket stop.",
           "kind": "monthly_rebalance_window",
-          "level": 79.169998,
+          "level": 77.790001,
           "level_note": "Reference last price; inverse 60d vol monthly rebalance. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=729.61; TLT=79.17; GLD=322.23",
+          "reference_leg_prices_soft": "SPY=723.41; TLT=77.79; GLD=326.88",
           "start": "2027-01-29T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "TLT",
@@ -18119,11 +18119,11 @@
           "id": "SB29-GLD-REBALANCE-20270129",
           "invalidation_rule": "Existing allocation weight check; $72 daily-close basket stop.",
           "kind": "monthly_rebalance_window",
-          "level": 322.230011,
+          "level": 326.880005,
           "level_note": "Reference last price; inverse 60d vol monthly rebalance. No basket sum or price entry trigger.",
           "near_pct": 0,
           "price_source": "Yahoo",
-          "reference_leg_prices_soft": "SPY=729.61; TLT=79.17; GLD=322.23",
+          "reference_leg_prices_soft": "SPY=723.41; TLT=77.79; GLD=326.88",
           "start": "2027-01-29T16:00:00-05:00",
           "strategy_id": "SB29",
           "ticker": "GLD",
@@ -18131,7 +18131,7 @@
         },
         {
           "bar": "scheduled_close",
-          "condition": "2027-01-29 16:00 ET close; PAPER_INCUBATION monthly trend-gated inverse-vol rotation across 12 ex-burned ETFs (top 2/4: ITA, IBB); fills at next trading day Open (t+1).",
+          "condition": "2027-01-29 16:00 ET close; PAPER_INCUBATION monthly trend-gated inverse-vol rotation across 12 ex-burned ETFs (top 2/4: IBB, ITA); fills at next trading day Open (t+1).",
           "direction": "LONG",
           "enabled": true,
           "end": "2027-01-29T16:05:00-05:00",
@@ -18143,7 +18143,7 @@
           "price_source": "Yahoo",
           "start": "2027-01-29T16:00:00-05:00",
           "strategy_id": "SD05",
-          "ticker": "ITA,IBB",
+          "ticker": "IBB,ITA",
           "trigger": "calendar"
         }
       ],
