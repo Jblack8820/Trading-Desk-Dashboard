@@ -255,7 +255,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2027-01-01T04:26:51.132989-05:00",
+        "fetched_at": "2027-01-01T07:31:56.959396-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -442,7 +442,7 @@
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2027-01-01T04:26:51.132989-05:00",
+        "fetched_at": "2027-01-01T07:31:56.959396-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -635,8 +635,8 @@
     "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2027-01-01T04:26:51.132989-05:00",
-  "content_hash": "280e1c348ef0a56bce137d7bba14878a23387bafad1576bf9471c9a18db51043",
+  "built_at": "2027-01-01T07:31:56.959396-05:00",
+  "content_hash": "618e19d27ab40fd415abd9ccc4008a8fb7cf7986fbfae368a01d0ccc554929c3",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7488,9 +7488,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2027-01-01T04:26:51.132989-05:00",
+    "built_at_et": "2027-01-01T07:31:56.959396-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2027-01-01T09:26:51Z",
+    "generated_at": "2027-01-01T12:31:56Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -15945,13 +15945,13 @@
     "next_expected_trade": null,
     "next_expected_trade_note": "Earliest future calendar-scheduled paper event recorded on the desk (watch_levels.json calendar windows, scheduled rebalances). Price-triggered entries (breakout/band levels) have no scheduled time and are not treated as scheduled trades. null = nothing scheduled.",
     "next_testing_window": {
-      "end_iso": "2027-01-01T07:20:00-05:00",
-      "end_utc": "2027-01-01T12:20:00Z",
+      "end_iso": "2027-01-08T07:20:00-05:00",
+      "end_utc": "2027-01-08T12:20:00Z",
       "in_window_now": false,
-      "label": "Fri Jan 1, 6:00-7:20 AM EST",
+      "label": "Fri Jan 8, 6:00-7:20 AM EST",
       "source": "USAGE_RULES.md: testers run testing only starting Friday at 6:00 AM ET (before the ~7:29 AM ET weekly usage reset). 7:20 AM end as specified for the dashboard.",
-      "start_iso": "2027-01-01T06:00:00-05:00",
-      "start_utc": "2027-01-01T11:00:00Z",
+      "start_iso": "2027-01-08T06:00:00-05:00",
+      "start_utc": "2027-01-08T11:00:00Z",
       "timezone": "America/New_York"
     },
     "upcoming_scheduled": []
