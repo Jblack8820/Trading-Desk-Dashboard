@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01 14:35:01 ET",
+  "as_of": "2027-01-01 15:40:29 ET",
   "audience_bots": [
     "STRATEGY_SCANNER",
     "CRYPTO_TESTER",
@@ -273,7 +273,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2027-01-01T15:24:42.796606-05:00",
+        "fetched_at": "2027-01-01T16:30:48.332721-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -474,7 +474,7 @@
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2027-01-01T15:24:42.796606-05:00",
+        "fetched_at": "2027-01-01T16:30:48.332721-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -681,8 +681,8 @@
     "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2027-01-01T15:24:42.796606-05:00",
-  "content_hash": "7c18f51b6226b260b683c4f5b4d6d00a9599a192efe7b38374445d6d665a9f64",
+  "built_at": "2027-01-01T16:30:48.332721-05:00",
+  "content_hash": "a23eba46df12d01fc7030a4a5f74f2b1796761acb34d13750e2a4137e37fd48a",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -2412,7 +2412,7 @@
         "score": 1
       }
     ],
-    "as_of": "2027-01-01 14:35:01 ET",
+    "as_of": "2027-01-01 15:40:29 ET",
     "as_of_source": "mark PT-SB29-2026-10-30-001",
     "banner": {
       "desk_policy": "Paper-only $200 desk. No real orders. Safety controls, stops, and account constraints stay in force. This file is the role authority for strategy approval vs testing vs position sizing; older wording that conflicts is superseded by this document.",
@@ -2497,8 +2497,10 @@
       }
     ],
     "issues": [
+      "mark_stale · PT-SB29-2026-10-30-001 · source paper_trades.json",
       "mark_stale · PT-SE01-2026-11-02-001 · source paper_trades.json",
-      "mark_missing · PT-SB11-2026-11-18-001 · source paper_trades.json"
+      "mark_missing · PT-SB11-2026-11-18-001 · source paper_trades.json",
+      "mark_stale · PT-AUTO-NC06-2026-12-23-001 · source paper_trades.json"
     ],
     "kpis": [
       {
@@ -2587,7 +2589,7 @@
           "id": "SB29",
           "losses": 0,
           "name": "Robot Wealth risk-premia harvesting (inverse-vol SPY/TLT/GLD)",
-          "open_mark_as_of": "2027-01-01 14:35:01 ET",
+          "open_mark_as_of": "2027-01-01 15:40:29 ET",
           "open_trades": 1,
           "open_unrealized_pnl_usd": -4.1612,
           "reachable_by_trade_50": true,
@@ -2721,7 +2723,7 @@
           }
         ],
         "mark": {
-          "as_of": "2027-01-01 14:35:01 ET",
+          "as_of": "2027-01-01 15:40:29 ET",
           "basket_value_usd": 75.8388,
           "freshness": "recent",
           "mark_source": "alerts/poll.log",
@@ -7476,7 +7478,7 @@
         "mark": {
           "as_of": "2026-12-31T16:00:00-05:00",
           "basket_value_usd": null,
-          "freshness": "recent",
+          "freshness": "stale",
           "mark_source": "paper_trades.json",
           "realized_pnl_net_fees_usd": null,
           "unrealized_pnl_usd": 0.0
@@ -7672,9 +7674,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2027-01-01T15:24:42.796606-05:00",
+    "built_at_et": "2027-01-01T16:30:48.332721-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2027-01-01T20:24:42Z",
+    "generated_at": "2027-01-01T21:30:48Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7880,14 +7882,14 @@
         }
       ],
       "mark": {
-        "as_of": "2027-01-01 14:35:01 ET",
+        "as_of": "2027-01-01 15:40:29 ET",
         "basket_value_usd": 75.8388,
         "leg_prices": {
           "GLD": 326.88,
           "SPY": 723.41,
           "TLT": 77.79
         },
-        "mark_as_of": "2027-01-01 14:35:01 ET",
+        "mark_as_of": "2027-01-01 15:40:29 ET",
         "mark_source": "alerts/poll.log",
         "price_kind": "official_close",
         "price_source": "alerts poller output",
@@ -7897,8 +7899,8 @@
         "unrealized_pnl_usd": -4.1612
       },
       "mark_freshness": {
-        "et": "2027-01-01T14:35:01-05:00",
-        "source": "2027-01-01 14:35:01 ET",
+        "et": "2027-01-01T15:40:29-05:00",
+        "source": "2027-01-01 15:40:29 ET",
         "status": "recent"
       },
       "mode": "paper",
@@ -17597,12 +17599,22 @@
       {
         "issue": "mark_stale",
         "source": "paper_trades.json",
+        "trade_id": "PT-SB29-2026-10-30-001"
+      },
+      {
+        "issue": "mark_stale",
+        "source": "paper_trades.json",
         "trade_id": "PT-SE01-2026-11-02-001"
       },
       {
         "issue": "mark_missing",
         "source": "paper_trades.json",
         "trade_id": "PT-SB11-2026-11-18-001"
+      },
+      {
+        "issue": "mark_stale",
+        "source": "paper_trades.json",
+        "trade_id": "PT-AUTO-NC06-2026-12-23-001"
       }
     ],
     "paper_trades": [
@@ -17639,14 +17651,14 @@
           }
         ],
         "mark": {
-          "as_of": "2027-01-01 14:35:01 ET",
+          "as_of": "2027-01-01 15:40:29 ET",
           "basket_value_usd": 75.8388,
           "leg_prices": {
             "GLD": 326.88,
             "SPY": 723.41,
             "TLT": 77.79
           },
-          "mark_as_of": "2027-01-01 14:35:01 ET",
+          "mark_as_of": "2027-01-01 15:40:29 ET",
           "mark_source": "alerts/poll.log",
           "price_kind": "official_close",
           "price_source": "alerts poller output",
@@ -17656,8 +17668,8 @@
           "unrealized_pnl_usd": -4.1612
         },
         "mark_freshness": {
-          "et": "2027-01-01T14:35:01-05:00",
-          "source": "2027-01-01 14:35:01 ET",
+          "et": "2027-01-01T15:40:29-05:00",
+          "source": "2027-01-01 15:40:29 ET",
           "status": "recent"
         },
         "mode": "paper",
@@ -17803,7 +17815,7 @@
         "mark_freshness": {
           "et": "2026-12-31T16:00:00-05:00",
           "source": "2026-12-31T16:00:00-05:00",
-          "status": "recent"
+          "status": "stale"
         },
         "mode": "paper",
         "owner": "TRADE_MANAGER (auto_paper_logger.py)",
@@ -19008,7 +19020,7 @@
       "mark_freshness": {
         "et": "2026-12-31T16:00:00-05:00",
         "source": "2026-12-31T16:00:00-05:00",
-        "status": "recent"
+        "status": "stale"
       },
       "mode": "paper",
       "owner": "TRADE_MANAGER (auto_paper_logger.py)",
