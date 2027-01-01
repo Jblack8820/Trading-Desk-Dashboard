@@ -635,8 +635,8 @@
     "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2027-01-01T07:31:56.959396-05:00",
-  "content_hash": "618e19d27ab40fd415abd9ccc4008a8fb7cf7986fbfae368a01d0ccc554929c3",
+  "built_at": "2027-01-01T08:05:03.302719-05:00",
+  "content_hash": "29eb327a14f3b635efbadcdcd2c8a2c356993b1cd6906778fc9ec898801ba58f",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7488,9 +7488,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2027-01-01T07:31:56.959396-05:00",
+    "built_at_et": "2027-01-01T08:05:03.302719-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2027-01-01T12:31:56Z",
+    "generated_at": "2027-01-01T13:05:03Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7584,9 +7584,9 @@
         "status": "ok"
       },
       {
-        "bytes": 64882,
+        "bytes": 66881,
         "path": "research/queue.md",
-        "sha256": "5c9d0193a146a190fe1aece2c4623d68d65acf8663228bacec2349ee2accffb0",
+        "sha256": "b99964522786465e0bb084b95cf72f3e66adea8495613dad533451c884c5299d",
         "status": "ok"
       },
       {
@@ -15040,7 +15040,7 @@
       "prescreen_fail": 20,
       "prescreen_other": 1,
       "prescreen_pass": 0,
-      "queued_for_friday": 11
+      "queued_for_friday": 13
     },
     "issues": [],
     "paper_approved": [
@@ -15594,6 +15594,32 @@
         "queued_at": "2026-12-29 07:58 ET",
         "source": "research/queue.md",
         "spec": "research/specs/SE84.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: Equity_LowRiskAnomaly_SectorETF (N=11; NB03 factor rotation related, flagged). Low-volatility sector rotation (Blitz-van Vliet 2007 JPM, SSRN 980865; Baker-Bradley-Wurgler 2011 FAJ) on 10 ex-…",
+        "family": "Equity_LowRiskAnomaly_SectorETF",
+        "id": "SE85",
+        "prescreen_check": null,
+        "queued_at": "2027-01-01 08:04 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE85.md",
+        "status": "QUEUED",
+        "tag": "RUN_LIGHT",
+        "target": "STOCKS_ETF_TESTER"
+      },
+      {
+        "asset_class": "stocks_etf",
+        "description": "Family: Equity_SectorMomentum_RiskManaged_ETF (N=12; same core hypothesis as SE82/SE84/NB02/NM14 sector momentum - fold into N at tester's judgment). Risk-managed sector momentum (Barroso-Santa-Clara…",
+        "family": "Equity_SectorMomentum_RiskManaged_ETF",
+        "id": "SE86",
+        "prescreen_check": null,
+        "queued_at": "2027-01-01 08:04 ET",
+        "source": "research/queue.md",
+        "spec": "research/specs/SE86.md",
         "status": "QUEUED",
         "tag": "RUN_LIGHT",
         "target": "STOCKS_ETF_TESTER"
