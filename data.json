@@ -681,8 +681,8 @@
     "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2027-01-01T16:30:48.332721-05:00",
-  "content_hash": "a23eba46df12d01fc7030a4a5f74f2b1796761acb34d13750e2a4137e37fd48a",
+  "built_at": "2027-01-01T16:55:05.212065-05:00",
+  "content_hash": "25041aefb63284372a4e1284bdfa9650f0776c682613cb55fdb56fa8621cd96d",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7674,9 +7674,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2027-01-01T16:30:48.332721-05:00",
+    "built_at_et": "2027-01-01T16:55:05.212065-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2027-01-01T21:30:48Z",
+    "generated_at": "2027-01-01T21:55:05Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7698,9 +7698,9 @@
         "status": "ok"
       },
       {
-        "bytes": 157892,
+        "bytes": 162174,
         "path": "approved_strategies.json",
-        "sha256": "58ad6c9411452a057c2b07960073f4d573f28fa1ff92b685c11742451951b0d2",
+        "sha256": "84ae12d17e0d854314c6e6ff0e1b1be2a9e42a79018fa40bc33e728f48004ea3",
         "status": "ok"
       },
       {
@@ -15293,8 +15293,8 @@
         "id": "SB11",
         "live_eligible": false,
         "name": "TJR NY-open liquidity sweep + 5m BOS reversal with ES/NQ SMT gate",
-        "reason": "2026-12-01 monthly recheck (research/rechecks.md) tripped all four degradation thresholds on pinned OOS 2026-10-02..2026-11-30: Sharpe 3.61->0.39, MaxDD -0.09%->-2.75%, CAGR 17.7%->6.7%, win 50%->40% (10 trades). Unpinned 60% split gives OOS Sharpe -0.69, win…",
-        "reason_source": "approved_strategies.json reviews[] (2026-12-01T09:00:00-05:00)",
+        "reason": "2027-01-01 monthly recheck. SB11 remains PAUSED from 2026-12-01. The Jan 1 recheck excluded it by status and did not produce a fresh full scorecard. Paper record is still 1 closed trade, -0.681R / -$0.4671. No basis to retire it or return it to paper. Stays P…",
+        "reason_source": "approved_strategies.json reviews[] (2027-01-01T16:52:37-05:00)",
         "source": "approved_strategies.json"
       }
     ],
