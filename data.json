@@ -635,8 +635,8 @@
     "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2027-01-01T08:05:03.302719-05:00",
-  "content_hash": "29eb327a14f3b635efbadcdcd2c8a2c356993b1cd6906778fc9ec898801ba58f",
+  "built_at": "2027-01-01T08:15:04.536357-05:00",
+  "content_hash": "1e5c773375462cc657a2c95bc5973891e86a2ce8e76e52bf9eea1feb835c1930",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -6534,7 +6534,7 @@
         }
       ],
       "events_updated": "Mon Dec 28, 2026, ~8:30 AM ET (by BRIEFING). Next refresh: Mon Jan 4 (weekly).",
-      "head": "# Daily Regime: Tue Dec 29, 2026\nWritten ~8:30 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo Finance chart API (~8:12 AM ET, ~10m delayed).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime (Tue Dec 29, 2026, ~8:30 AM ET, by BRIEFING)\n- Structure: **Range-bound after Monday's gap recovery.** ES RTH Dec 28 went 7441 to 7485.5 and closed 7481.5. Overnight range is 7467.25–7488. ES=F 7478 (-0.03%), NQ=F 28134.25 (-0.18%).\n- Risk: VIX 15.79 (+2.3% vs 15.43). Cuba \"phase one\" escalation risk. Brent is near $90. Jan hike odds ~82% (CME FedWatch via Yahoo). Thin holiday liquidity. 7Y auction 1:00 PM. FOMC minutes Wed.\n- Leadership: NQ is lagging ES because chip-export jitters persist. GLD was weak Monday (-1.0%).\n\n## Bias\n- **Neutral, slight downside lean.** Above 7488, ES targets 7494–7500. Below 7467, it targets 7441. NQ pivot is 28064–28262.\n- Setup guidance: stay cautious on fresh long semis. Size down for the thin tape. The SB29 rebalance and NC06 exit happen at the Dec 31 close.",
+      "head": "# Daily Regime: Tue Dec 29, 2026\nWritten ~8:30 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo Finance chart API (~8:12 AM ET, ~10m delayed).\n\n## Month-end regime (Dec 2026)\nQQQ regime: last month-end close $662.52 vs 10-month SMA $687.53, BELOW (cushion -3.6%)\nCompute breadth: 6/22 above 10-month SMA (above: AMD, MSFT, ANET, AVGO, AMZN, META)\nNote: Recorded Fri Jan 1, 2027 (~8:15 AM ET) by BRIEFING from scripts/month_end_regime.py 2026-12-31 (yfinance auto_adjust=False Close, split-adjusted, not dividend-adjusted; desk 22-symbol universe; Dec 31 completed month-end close). Still BELOW, as in Nov (BELOW, -3.5%, 4/22). Rerun: python3 scripts/month_end_regime.py 2026-12-31\n\n## Regime (Tue Dec 29, 2026, ~8:30 AM ET, by BRIEFING)\n- Structure: **Range-bound after Monday's gap recovery.** ES RTH Dec 28 went 7441 to 7485.5 and closed 7481.5. Overnight range is 7467.25–7488. ES=F 7478 (-0.03%), NQ=F 28134.25 (-0.18%).\n- Risk: VIX 15.79 (+2.3% vs 15.43). Cuba \"phase one\" escalation risk. Brent is near $90. Jan hike odds ~82% (CME FedWatch via Yahoo). Thin holiday liquidity. 7Y auction 1:00 PM. FOMC minutes Wed.\n- Leadership: NQ is lagging ES because chip-export jitters persist. GLD was weak Monday (-1.0%).\n\n## Bias\n- **Neutral, slight downside lean.** Above 7488, ES targets 7494–7500. Below 7467, it targets 7441. NQ pivot is 28064–28262.\n- Setup guidance: stay cautious on fresh long semis. Size down for the thin tape. The SB29 rebalance and NC06 exit happen at the Dec 31 close.",
       "source": "daily_regime.md"
     },
     "rejected_high_score": [
@@ -7488,9 +7488,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2027-01-01T08:05:03.302719-05:00",
+    "built_at_et": "2027-01-01T08:15:04.536357-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2027-01-01T13:05:03Z",
+    "generated_at": "2027-01-01T13:15:04Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
@@ -7542,9 +7542,9 @@
         "status": "ok"
       },
       {
-        "bytes": 1642,
+        "bytes": 1524,
         "path": "daily_regime.md",
-        "sha256": "1ea215da7c4f8626dd73fcdcd3527d871e35c1316aebc469dd60a106f1f44231",
+        "sha256": "59fe4bc63111067caf22e2cd216e13121edfc051315a0dd98ab97e973a794e07",
         "status": "ok"
       },
       {
@@ -15699,9 +15699,9 @@
   "publish_blocker": "No non-AI publish path: pages.grok.bot Pages are updated only by a Bot (official docs: https://cursor.com/help/grok-bot/pages). No wrangler/CLI or stored publish credential found on this box. Live URL is login-gated (HTTP 302 apps-gate). Canvas a875f485 is private and must not be modified. Local generator is ready; republish remains a parent/Bot-in-chat step.",
   "publish_status": "blocked_no_non_ai_path",
   "regime_head": {
-    "head": "# Daily Regime: Tue Dec 29, 2026\nWritten ~8:30 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo Finance chart API (~8:12 AM ET, ~10m delayed).\n\n## Month-end regime (Nov 2026)\nQQQ regime: last month-end close $658.15 vs 10-month SMA $682.01, BELOW (cushion -3.5%)\nCompute breadth: 4/22 above 10-month SMA (above: MSFT, ANET, AMZN, META)\nNote: The source is the prefetch cache (built 2026-12-01 8:15 AM ET; status live; price_adjustment yahoo_chart_quote_close_split_adjusted, the same convention as the desk script's auto_adjust=False Close). It uses the desk's 22-symbol universe, last_month_bucket_date 2026-11-30, and completed-month closes. All 22 have 10 months of history, with no short histories. This flips from Oct (ABOVE, +1.8%, 8/22). Rerun: python3 scripts/month_end_regime.py 2026-11-30\n\n## Regime (Tue Dec 29, 2026, ~8:30 AM ET, by BRIEFING)\n- Structure: **Range-bound after Monday's gap recovery.** ES RTH Dec 28 went 7441 to 7485.5 and closed 7481.5. Overnight range is 7467.25–7488. ES=F 7478 (-0.03%), NQ=F 28134.25 (-0.18%).\n- Risk: VIX 15.79 (+2.3% vs 15.43). Cuba \"phase one\" escalation risk. Brent is near $90. Jan hike odds ~82% (CME FedWatch via Yahoo). Thin holiday liquidity. 7Y auction 1:00 PM. FOMC minutes Wed.\n- Leadership: NQ is lagging ES because chip-export jitters persist. GLD was weak Monday (-1.0%).\n\n## Bias\n- **Neutral, slight downside lean.** Above 7488, ES targets 7494–7500. Below 7467, it targets 7441. NQ pivot is 28064–28262.\n- Setup guidance: stay cautious on fresh long semis. Size down for the thin tape. The SB29 rebalance and NC06 exit happen at the Dec 31 close.",
+    "head": "# Daily Regime: Tue Dec 29, 2026\nWritten ~8:30 AM ET by BRIEFING, for SETUP_FINDER. Live ES/NQ/VIX come from the Yahoo Finance chart API (~8:12 AM ET, ~10m delayed).\n\n## Month-end regime (Dec 2026)\nQQQ regime: last month-end close $662.52 vs 10-month SMA $687.53, BELOW (cushion -3.6%)\nCompute breadth: 6/22 above 10-month SMA (above: AMD, MSFT, ANET, AVGO, AMZN, META)\nNote: Recorded Fri Jan 1, 2027 (~8:15 AM ET) by BRIEFING from scripts/month_end_regime.py 2026-12-31 (yfinance auto_adjust=False Close, split-adjusted, not dividend-adjusted; desk 22-symbol universe; Dec 31 completed month-end close). Still BELOW, as in Nov (BELOW, -3.5%, 4/22). Rerun: python3 scripts/month_end_regime.py 2026-12-31\n\n## Regime (Tue Dec 29, 2026, ~8:30 AM ET, by BRIEFING)\n- Structure: **Range-bound after Monday's gap recovery.** ES RTH Dec 28 went 7441 to 7485.5 and closed 7481.5. Overnight range is 7467.25–7488. ES=F 7478 (-0.03%), NQ=F 28134.25 (-0.18%).\n- Risk: VIX 15.79 (+2.3% vs 15.43). Cuba \"phase one\" escalation risk. Brent is near $90. Jan hike odds ~82% (CME FedWatch via Yahoo). Thin holiday liquidity. 7Y auction 1:00 PM. FOMC minutes Wed.\n- Leadership: NQ is lagging ES because chip-export jitters persist. GLD was weak Monday (-1.0%).\n\n## Bias\n- **Neutral, slight downside lean.** Above 7488, ES targets 7494–7500. Below 7467, it targets 7441. NQ pivot is 28064–28262.\n- Setup guidance: stay cautious on fresh long semis. Size down for the thin tape. The SB29 rebalance and NC06 exit happen at the Dec 31 close.",
     "path": "desk/daily_regime.md",
-    "sha256": "1ea215da7c4f8626dd73fcdcd3527d871e35c1316aebc469dd60a106f1f44231",
+    "sha256": "59fe4bc63111067caf22e2cd216e13121edfc051315a0dd98ab97e973a794e07",
     "status": "ok"
   },
   "risk_exposure": {
