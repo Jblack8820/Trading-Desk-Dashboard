@@ -273,7 +273,7 @@
         "base_close": 77198.210938,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2027-01-01T18:10:46.866648-05:00",
+        "fetched_at": "2027-01-01T19:30:38.292418-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -468,13 +468,15 @@
         ],
         "status": "ok",
         "symbol": "BTC-USD",
-        "validation_issues": []
+        "validation_issues": [
+          "BTC-USD: dropped 1 bars with missing/non-finite/non-positive close or bad timestamp"
+        ]
       },
       "SPY": {
         "base_close": 753.264099,
         "carried_forward_points": 0,
         "error": null,
-        "fetched_at": "2027-01-01T18:10:46.866648-05:00",
+        "fetched_at": "2027-01-01T19:30:38.292418-05:00",
         "missing_points": 0,
         "points": [
           {
@@ -681,8 +683,8 @@
     "sha256": "86a4af8952c136ba02225bf7774ecdd5e3931f2caedb7cfe742c2fac6a5d9e0e",
     "status": "ok"
   },
-  "built_at": "2027-01-01T18:10:46.866648-05:00",
-  "content_hash": "49a5835f9b1b456424f02b1854a17db16fc0406a0505081df9676529a0eb40e7",
+  "built_at": "2027-01-01T19:30:38.292418-05:00",
+  "content_hash": "c4172e20f8ba6feebcaa7e1ee035501553af3209b121ba407f8a6f0c84f1bf0d",
   "dashboard": {
     "account": {
       "account_mode": "paper",
@@ -7674,9 +7676,9 @@
   ],
   "freshness": {
     "amber_after_minutes": 40,
-    "built_at_et": "2027-01-01T18:10:46.866648-05:00",
+    "built_at_et": "2027-01-01T19:30:38.292418-05:00",
     "cadence_source": "jobs/github_pages_publish: real changes push after a 5-minute floor; marks-only (price) changes at most every 30 minutes. Scheduler tick is 5 minutes.",
-    "generated_at": "2027-01-01T23:10:46Z",
+    "generated_at": "2027-01-02T00:30:38Z",
     "generated_at_note": "UTC ISO-8601 time when this data.json was written. The file is rewritten only when dashboard content changes.",
     "marks_only_cadence_minutes": 30,
     "publish_cadence_minutes": 5,
